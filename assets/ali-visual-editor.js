@@ -163,6 +163,7 @@ $("image-file").addEventListener("change",async e=>{
    }
   },{rerenderImages:true});
   fillFields();toast("Đã thêm ảnh vào bản nháp. Hãy xem trước trước khi xuất bản.");
+  setTimeout(()=>{$("preview-frame").contentDocument?.querySelector("#ali-cms-media")?.scrollIntoView({behavior:"smooth",block:"center"});},180);
  }catch(err){toast("Không đọc được ảnh: "+err.message,true);}
 });
 function compressImage(file){
@@ -203,7 +204,7 @@ $("photo-items").addEventListener("click",e=>{
 });
 $("photo-items").addEventListener("change",e=>{
  const input=e.target.closest("input[data-caption-id]");if(!input)return;
- update(data=>{const item=data.gallery.items.find(x=>x.id===input.dataset.captionId);if(item)item.caption=input.value;});
+ update(data=>{const item=data.gallery.items.find(x=>x.id===input.dataset.captionId);if(item){item.caption=input.value;item.alt=input.value||"Hình ảnh hoạt động ALI English";}});
 });
 const fields=[
  ["hero-description",d=>d.hero.description],
