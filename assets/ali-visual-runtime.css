@@ -1,0 +1,30 @@
+/* ALI Visual Editor public storefront sections. Does not affect default homepage until published. */
+.ali-cms-media{padding:64px 0;background:linear-gradient(125deg,#fff9f2,#fff,#f6fbff);color:#273342;font-family:'Be Vietnam Pro',sans-serif}
+.ali-cms-media *{box-sizing:border-box}
+.ali-cms-container{width:min(1260px,calc(100% - 60px));margin:auto}
+.ali-cms-eyebrow{display:block;color:#ed7136;font:900 11px 'Nunito Sans',sans-serif;letter-spacing:.16em;margin-bottom:11px}
+.ali-cms-spotlight{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);align-items:center;gap:42px;background:#fff;border:1px solid #f2dac6;border-radius:30px;box-shadow:0 18px 45px #6d5f4b1d;padding:17px;margin-bottom:39px;overflow:hidden}
+.ali-cms-spotlight-picture{min-height:260px;border-radius:22px;overflow:hidden;background:repeating-linear-gradient(-45deg,#f6ede1,#f6ede1 16px,#fcf8ee 16px,#fcf8ee 32px);display:flex;align-items:center;justify-content:center;color:#b8784b;font-weight:800}
+.ali-cms-spotlight-picture img{width:100%;height:365px;object-fit:cover;display:block}
+.ali-cms-spotlight-copy{padding:18px 20px 18px 0}
+.ali-cms-spotlight-copy h2,.ali-cms-gallery-head h2{font:1000 clamp(25px,3.3vw,40px)/1.15 'Nunito Sans',sans-serif;letter-spacing:-.05em;color:#283647;margin:0 0 10px}
+.ali-cms-spotlight-copy p,.ali-cms-gallery-head p{color:#76808a;font-size:13px;line-height:1.8}
+.ali-cms-gallery-head{margin:0 0 22px}
+.ali-cms-gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.ali-cms-gallery-card{overflow:hidden;border-radius:19px;background:#fff;border:1px solid #eee1d5;box-shadow:0 8px 26px #816b5b16;margin:0}
+.ali-cms-gallery-card img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.ali-cms-gallery-card figcaption{padding:13px 17px;font-size:12px;font-weight:750;color:#59646d;min-height:48px}
+.ali-cms-empty-tile{display:grid;place-items:center;text-align:center;min-height:225px;border-radius:19px;border:2px dashed #eac4a9;color:#ad754f;font:900 16px 'Nunito Sans',sans-serif;background:#fff8ed;cursor:pointer}
+.ali-cms-edit-preview [data-ali-visual]{cursor:pointer!important;outline:2px dashed transparent;outline-offset:3px;transition:outline-color .15s}
+.ali-cms-edit-preview [data-ali-visual]:hover{outline-color:#f57a36!important}
+.ali-cms-edit-preview [data-ali-visual]:hover:after{pointer-events:none}
+@media(max-width:800px){
+ .ali-cms-media{padding:38px 0}.ali-cms-container{width:calc(100% - 26px)}
+ .ali-cms-spotlight{grid-template-columns:1fr;gap:15px;padding:12px}
+ .ali-cms-spotlight-picture{min-height:170px}.ali-cms-spotlight-picture img{height:225px}
+ .ali-cms-spotlight-copy{padding:4px 7px 14px}
+ .ali-cms-gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .ali-cms-gallery-card figcaption{font-size:10px;padding:10px}
+}
+@media(max-width:450px){.ali-cms-gallery-grid{grid-template-columns:1fr}.ali-cms-spotlight-picture img{height:210px}}
+@media(prefers-reduced-motion:reduce){.ali-cms-edit-preview [data-ali-visual]{transition:none!important}}
