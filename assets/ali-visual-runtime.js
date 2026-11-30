@@ -39,6 +39,7 @@ function clean(raw){
  };
 }
 function visual(node,key){if(EDIT)node.setAttribute("data-ali-visual",key);return node;}
+let announced=false;
 function render(raw){
  const data=clean(raw);
  const existing=document.getElementById("ali-cms-media");
@@ -87,7 +88,7 @@ function render(raw){
  if(content){section.appendChild(inside);root.insertAdjacentElement("afterend",section);}
  if(EDIT){
   document.documentElement.classList.add("ali-cms-edit-preview");
-  if(window.parent&&window.parent!==window)window.parent.postMessage({type:"ALI_EDITOR_READY"},"*");
+  if(!announced&&window.parent&&window.parent!==window){announced=true;window.parent.postMessage({type:"ALI_EDITOR_READY"},location.origin);}
  }
 }
 window.ALIVisualContent={render,clean};
@@ -100,11 +101,11 @@ if(EDIT){
   const node=ev.target.closest("[data-ali-visual]");
   if(!node)return;
   ev.preventDefault();ev.stopPropagation();
-  window.parent.postMessage({type:"ALI_EDITOR_SELECT",key:node.dataset.aliVisual},"*");
+  window.parent.postMessage({type:"ALI_EDITOR_SELECT",key:node.dataset.aliVisual},location.origin);
  },true);
 }
 fetch("/data/ali-visual-content.json?fetch="+Date.now(),{credentials:"same-origin",cache:"no-store"})
  .then(r=>{if(!r.ok)throw Error("content not found");return r.json();})
- .then(content=>{render(content);if(EDIT)window.parent.postMessage({type:"ALI_EDITOR_PUBLISHED",content},"*");})
- .catch(()=>{render(DEFAULT);if(EDIT)window.parent.postMessage({type:"ALI_EDITOR_PUBLISHED",content:DEFAULT},"*");});
+ .then(content=>{render(content);if(EDIT)window.parent.postMessage({type:"ALI_EDITOR_PUBLISHED",content},location.origin);})
+ .catch(()=>{render(DEFAULT);if(EDIT)window.parent.postMessage({type:"ALI_EDITOR_PUBLISHED",content:DEFAULT},location.origin);});
 })();
