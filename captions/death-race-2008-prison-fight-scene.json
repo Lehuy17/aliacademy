@@ -1,0 +1,746 @@
+{
+  "movieId": "death-race-2008-prison-fight-scene",
+  "duration": 574.881,
+  "status": "machine_transcript_bilingual_unreviewed",
+  "source": "Speech recognition from the user-supplied clip with Whisper small.en; offline automatic Vietnamese translation (Helsinki-NLP/opus-mt-en-vi). Requires human review.",
+  "cues": [
+    {
+      "start": 15.02,
+      "end": 19.92,
+      "en": "Never a dull day.",
+      "vi": "Không bao giờ là một ngày buồn tẻ."
+    },
+    {
+      "start": 34.82,
+      "end": 37.32,
+      "en": "Heads up. It's Pachinko.",
+      "vi": "Chú ý, Pachinko đây."
+    },
+    {
+      "start": 37.32,
+      "end": 42.22,
+      "en": "With a wife color.",
+      "vi": "Với màu sắc của vợ."
+    },
+    {
+      "start": 50.85,
+      "end": 54.88,
+      "en": "Takes a big man to kill a woman.",
+      "vi": "Cần một người đàn ông to lớn để giết một phụ nữ."
+    },
+    {
+      "start": 54.88,
+      "end": 61.54,
+      "en": "Spores you rape kiddies too.",
+      "vi": "Làm hại cả trẻ con nữa."
+    },
+    {
+      "start": 61.54,
+      "end": 64.86,
+      "en": "You hear that, everyone?",
+      "vi": "Mọi người nghe thấy không?"
+    },
+    {
+      "start": 64.86,
+      "end": 66.86,
+      "en": "Guy kills women.",
+      "vi": "Đàn ông giết phụ nữ."
+    },
+    {
+      "start": 66.86,
+      "end": 68.36,
+      "en": "Rapes kiddies.",
+      "vi": "cưỡng hiếp trẻ em."
+    },
+    {
+      "start": 68.36,
+      "end": 72.24,
+      "en": "What do you think we ought to do about that?",
+      "vi": "Anh nghĩ chúng ta nên làm gì?"
+    },
+    {
+      "start": 72.24,
+      "end": 80.74,
+      "en": "I guess he didn't like the old man either.",
+      "vi": "Tôi đoán anh ta cũng không thích ông già."
+    },
+    {
+      "start": 100.34,
+      "end": 103.84,
+      "en": "Prisoner 77119.",
+      "vi": "Tù nhân 77119."
+    },
+    {
+      "start": 107.82,
+      "end": 109.32,
+      "en": "Ma'am.",
+      "vi": "Thưa cô."
+    },
+    {
+      "start": 109.32,
+      "end": 112.32,
+      "en": "Thank you, Mr. Ulrich.",
+      "vi": "Cảm ơn, Mr. Ulrich."
+    },
+    {
+      "start": 112.32,
+      "end": 117.68,
+      "en": "This prison is the home to murderers, rapists, and violent offenders of every kind.",
+      "vi": "Nhà tù này là nhà của những kẻ giết người, hiếp dâm và tội phạm bạo lực thuộc mọi loại."
+    },
+    {
+      "start": 119.44,
+      "end": 122.8,
+      "en": "The United States penal system sends me the worst of the worst.",
+      "vi": "Hệ thống hình sự Hoa Kỳ gửi cho tôi những điều tồi tệ nhất trong những điều tồi tệ nhất."
+    },
+    {
+      "start": 123.84,
+      "end": 129.01,
+      "en": "But the man you provoked, let's just say, Mr. Ames,",
+      "vi": "Nhưng kẻ mà ông đã khiêu khích, cứ cho là, ông Ames,"
+    },
+    {
+      "start": 129.01,
+      "end": 132.05,
+      "en": "that the life term you've joined us for may be a lot shorter than you think.",
+      "vi": "rằng thuật ngữ cuộc sống mà anh đã tham gia với chúng tôi có thể ngắn hơn anh nghĩ nhiều."
+    },
+    {
+      "start": 133.33,
+      "end": 139.12,
+      "en": "I understand the tradition and our slapping good time had by all.",
+      "vi": "Tôi hiểu truyền thống và thời gian vui vẻ của chúng ta."
+    },
+    {
+      "start": 144.87,
+      "end": 149.35,
+      "en": "File language is an issue for me.",
+      "vi": "Ngôn ngữ tập tin là vấn đề đối với tôi."
+    },
+    {
+      "start": 149.35,
+      "end": 157.85,
+      "en": "Well, looking over your record, I couldn't help noticing your occupational history.",
+      "vi": "Xem qua hồ sơ của anh, tôi không thể không để ý tới lịch sử nghề nghiệp của anh."
+    },
+    {
+      "start": 167.64,
+      "end": 174.92,
+      "en": "It seems you have some talent behind the wheel.",
+      "vi": "Có vẻ như anh có một số tài năng đằng sau bánh xe."
+    },
+    {
+      "start": 174.92,
+      "end": 177.92,
+      "en": "Out of curiosity, when was the last time you raced?",
+      "vi": "Vì tò mò, lần cuối cùng anh đua là khi nào?"
+    },
+    {
+      "start": 177.92,
+      "end": 181.92,
+      "en": "It's been a while. I lost my license.",
+      "vi": "Cũng khá lâu rồi, tôi bị mất giấy phép lái xe."
+    },
+    {
+      "start": 181.92,
+      "end": 186.45,
+      "en": "What if I could help you?",
+      "vi": "Nếu tôi có thể giúp anh thì sao?"
+    },
+    {
+      "start": 186.45,
+      "end": 187.45,
+      "en": "My license back.",
+      "vi": "Bằng lái của tôi trở lại."
+    },
+    {
+      "start": 187.45,
+      "end": 191.44,
+      "en": "I had something else in mind.",
+      "vi": "Tôi có ý tưởng khác."
+    },
+    {
+      "start": 191.44,
+      "end": 199.84,
+      "en": "You're familiar with the death race and the driver the fans call Frankenstein.",
+      "vi": "Anh quen thuộc với cuộc đua tử thần và tài xế mà người hâm mộ gọi là Frankenstein."
+    },
+    {
+      "start": 199.84,
+      "end": 205.52,
+      "en": "A man so disfigured by crashes that he's forced to wear a mask.",
+      "vi": "Một người bị tai nạn đến nỗi buộc phải đeo mặt nạ."
+    },
+    {
+      "start": 205.52,
+      "end": 208.56,
+      "en": "His return to the track is highly anticipated.",
+      "vi": "Sự trở lại của anh ta là rất mong đợi."
+    },
+    {
+      "start": 208.56,
+      "end": 211.28,
+      "en": "And therein lies my problem.",
+      "vi": "Và đó là vấn đề của tôi."
+    },
+    {
+      "start": 211.28,
+      "end": 214.84,
+      "en": "No one knows yet, but poor Frank died on an operating table",
+      "vi": "Không ai biết, nhưng Frank tội nghiệp đã chết trên bàn mổ."
+    },
+    {
+      "start": 214.84,
+      "end": 217.96,
+      "en": "not long after his last race.",
+      "vi": "Không lâu sau cuộc đua cuối cùng."
+    },
+    {
+      "start": 217.96,
+      "end": 220.12,
+      "en": "Anyone can wear the mask.",
+      "vi": "Ai cũng có thể đeo mặt nạ."
+    },
+    {
+      "start": 220.12,
+      "end": 224.84,
+      "en": "But not just anyone can drive the car.",
+      "vi": "Nhưng không phải ai cũng có thể lái xe được."
+    },
+    {
+      "start": 224.84,
+      "end": 231.12,
+      "en": "You have the skills I require to keep the legend alive.",
+      "vi": "Anh có những kỹ năng tôi cần để giữ cho huyền thoại được sống."
+    },
+    {
+      "start": 231.12,
+      "end": 237.72,
+      "en": "I want you to become Frankenstein.",
+      "vi": "Tôi muốn anh trở thành Frankenstein."
+    },
+    {
+      "start": 243.32,
+      "end": 245.76,
+      "en": "The audience wants to see Frank again.",
+      "vi": "Khán giả muốn gặp lại Frank."
+    },
+    {
+      "start": 247.0,
+      "end": 250.8,
+      "en": "He moves them, inspires them.",
+      "vi": "Hắn di chuyển chúng, truyền cảm hứng cho chúng."
+    },
+    {
+      "start": 250.8,
+      "end": 258.68,
+      "en": "And in this world, that's not so easy to come by.",
+      "vi": "Và trong thế giới này, không dễ dàng gì để đi qua."
+    },
+    {
+      "start": 258.68,
+      "end": 262.18,
+      "en": "For a second.",
+      "vi": "Chỉ một giây thôi."
+    },
+    {
+      "start": 265.06,
+      "end": 270.32,
+      "en": "Win five races, you go free.",
+      "vi": "Thắng 5 cuộc đua, anh được tự do."
+    },
+    {
+      "start": 270.32,
+      "end": 274.28,
+      "en": "Those are the rules, and Frank has won four.",
+      "vi": "Đó là luật, và Frank đã thắng 4."
+    },
+    {
+      "start": 276.12,
+      "end": 281.72,
+      "en": "Win one more, you walk.",
+      "vi": "Thắng thêm một lần nữa, anh bước đi."
+    },
+    {
+      "start": 281.72,
+      "end": 288.7,
+      "en": "Call it intuition, but I don't think you belong in here",
+      "vi": "Gọi nó là trực giác, nhưng tôi không nghĩ rằng bạn thuộc về trong này"
+    },
+    {
+      "start": 288.7,
+      "end": 290.14,
+      "en": "with the rest of these animals.",
+      "vi": "Cùng với những con thú còn lại."
+    },
+    {
+      "start": 290.14,
+      "end": 298.64,
+      "en": "The race is Friday and I need your decision.",
+      "vi": "Cuộc đua hôm nay là thứ Sáu và tôi cần quyết định của anh."
+    },
+    {
+      "start": 312.42,
+      "end": 314.42,
+      "en": "You're a skilled driver.",
+      "vi": "Anh là một tài xế giỏi."
+    },
+    {
+      "start": 314.42,
+      "end": 317.42,
+      "en": "Your chances are good.",
+      "vi": "Cơ hội của anh rất tốt."
+    },
+    {
+      "start": 317.42,
+      "end": 320.42,
+      "en": "I'm offering you your freedom, Mr. Ames.",
+      "vi": "Tôi đang đề nghị tự do cho anh, Mr. Ames."
+    },
+    {
+      "start": 320.42,
+      "end": 325.99,
+      "en": "If it's not worth risking your life for, what is?",
+      "vi": "Nếu nó không đáng để mạo hiểm mạng sống của anh, thì nó là gì?"
+    },
+    {
+      "start": 325.99,
+      "end": 333.44,
+      "en": "You don't have to call me ma'am.",
+      "vi": "Cô không cần phải gọi tôi là ma'am."
+    },
+    {
+      "start": 349.88,
+      "end": 350.88,
+      "en": "You know that.",
+      "vi": "Anh biết mà."
+    },
+    {
+      "start": 350.88,
+      "end": 354.51,
+      "en": "This is Mr. Ames.",
+      "vi": "Đây là Mr. Ames."
+    },
+    {
+      "start": 354.51,
+      "end": 356.51,
+      "en": "You know why he's here.",
+      "vi": "Anh biết tại sao anh ta ở đây."
+    },
+    {
+      "start": 356.51,
+      "end": 358.51,
+      "en": "Oh, I do now.",
+      "vi": "Giờ thì có rồi."
+    },
+    {
+      "start": 358.51,
+      "end": 361.51,
+      "en": "The race is less than a week away.",
+      "vi": "Cuộc đua còn chưa đầy một tuần nữa."
+    },
+    {
+      "start": 361.51,
+      "end": 363.51,
+      "en": "Have great confidence in you",
+      "vi": "Hãy tin tưởng rất nhiều vào anh."
+    },
+    {
+      "start": 365.23,
+      "end": 367.23,
+      "en": "Well, then I'll leave you two to get acquainted",
+      "vi": "Vậy thì tôi sẽ để hai người làm quen với nhau."
+    },
+    {
+      "start": 372.4,
+      "end": 380.56,
+      "en": "Jensen Garner aims move to the States at 24 years old named after a car the Jensen interceptor of three-time local Speedway champion",
+      "vi": "Jensen Garner nhắm tới Mỹ khi 24 tuổi, được đặt tên theo một chiếc xe của nhà vô địch Speedway ba lần."
+    },
+    {
+      "start": 380.72,
+      "end": 383.4,
+      "en": "Then your homework. Do you just know everything?",
+      "vi": "Vậy thì bài tập về nhà của anh, anh có biết mọi thứ không?"
+    },
+    {
+      "start": 384.44,
+      "end": 387.24,
+      "en": "Jensen interceptor I had one",
+      "vi": "Jensen, người chặn bóng, tôi có một cái."
+    },
+    {
+      "start": 387.96,
+      "end": 389.96,
+      "en": "Handled like a school bus",
+      "vi": "Xử lý như một chiếc xe buýt trường học"
+    },
+    {
+      "start": 390.8,
+      "end": 392.8,
+      "en": "Call me coach",
+      "vi": "Gọi ta là huấn luyện viên."
+    },
+    {
+      "start": 393.0,
+      "end": 394.64,
+      "en": "Everyone does",
+      "vi": "Ai cũng vậy."
+    },
+    {
+      "start": 394.64,
+      "end": 399.38,
+      "en": "Gunner, list, this is Frank.",
+      "vi": "Pháo thủ, danh sách, đây là Frank."
+    },
+    {
+      "start": 399.38,
+      "end": 403.43,
+      "en": "Let's show you around.",
+      "vi": "Để tôi dẫn anh đi xem xung quanh."
+    },
+    {
+      "start": 403.43,
+      "end": 405.43,
+      "en": "We have a fully functioning auto shop,",
+      "vi": "Chúng tôi có một cửa hàng ô tô hoạt động đầy đủ,"
+    },
+    {
+      "start": 405.43,
+      "end": 407.73,
+      "en": "just like you'd find in the outside world.",
+      "vi": "Giống như anh tìm thấy ở thế giới bên ngoài."
+    },
+    {
+      "start": 407.73,
+      "end": 410.23,
+      "en": "Each team has their own shop.",
+      "vi": "Mỗi đội có một cửa hàng riêng."
+    },
+    {
+      "start": 410.23,
+      "end": 412.93,
+      "en": "We don't help them. They don't help us.",
+      "vi": "Chúng tôi không giúp họ, họ không giúp chúng tôi."
+    },
+    {
+      "start": 412.93,
+      "end": 415.93,
+      "en": "To the inmates, your gents and aims, new grease monkey.",
+      "vi": "Vì các tù nhân, các quý ông và các mục tiêu của các bạn, một con khỉ mỡ mới."
+    },
+    {
+      "start": 415.93,
+      "end": 418.43,
+      "en": "Nobody will know you're Frank, except us on the team",
+      "vi": "Sẽ không ai biết anh là Frank, ngoại trừ chúng tôi trong đội."
+    },
+    {
+      "start": 418.43,
+      "end": 420.43,
+      "en": "and a handful of the guards. Nobody will talk.",
+      "vi": "và một số lính canh, không ai chịu nói."
+    },
+    {
+      "start": 420.43,
+      "end": 421.93,
+      "en": "How can you be so sure?",
+      "vi": "Sao anh có thể chắc chắn như vậy?"
+    },
+    {
+      "start": 421.93,
+      "end": 423.43,
+      "en": "Hennessy.",
+      "vi": "[Tiếng Tây Ban Nha] Được rồi, thưa ông."
+    },
+    {
+      "start": 423.43,
+      "end": 427.77,
+      "en": "In here, she is judge, jury, and executioner.",
+      "vi": "Ở đây, cô ta là thẩm phán, bồi thẩm đoàn, và đao phủ."
+    },
+    {
+      "start": 427.77,
+      "end": 429.27,
+      "en": "The race is her baby.",
+      "vi": "Cuộc đua là con của cô ấy."
+    },
+    {
+      "start": 429.27,
+      "end": 431.77,
+      "en": "Anyone who threatens it, she kills.",
+      "vi": "Bất cứ ai đe dọa nó, cô ta sẽ giết."
+    },
+    {
+      "start": 431.77,
+      "end": 433.45,
+      "en": "The audience for the race is half",
+      "vi": "Khán giả của cuộc đua chỉ còn một nửa."
+    },
+    {
+      "start": 433.45,
+      "end": 434.95,
+      "en": "since Frank's been out of the game,",
+      "vi": "Kể từ khi Frank ra khỏi cuộc chơi,"
+    },
+    {
+      "start": 434.95,
+      "end": 436.99,
+      "en": "and so is the corporation's profit.",
+      "vi": "Và lợi nhuận của tập đoàn cũng vậy."
+    },
+    {
+      "start": 436.99,
+      "end": 440.49,
+      "en": "That's why she needs you.",
+      "vi": "Đó là lý do cô ấy cần anh."
+    },
+    {
+      "start": 440.49,
+      "end": 443.25,
+      "en": "What's back there?",
+      "vi": "Cái gì đằng sau đó?"
+    },
+    {
+      "start": 443.25,
+      "end": 445.33,
+      "en": "That's a good question.",
+      "vi": "Đó là một câu hỏi hay."
+    },
+    {
+      "start": 445.33,
+      "end": 447.75,
+      "en": "Hennessy's had a whole wing of the prison in isolation",
+      "vi": "Hennessy đã có cả một cánh của nhà tù trong sự cô lập."
+    },
+    {
+      "start": 447.75,
+      "end": 449.37,
+      "en": "for a month.",
+      "vi": "trong một tháng."
+    },
+    {
+      "start": 449.37,
+      "end": 451.87,
+      "en": "Working on something.",
+      "vi": "Đang làm gì đó."
+    },
+    {
+      "start": 451.87,
+      "end": 453.41,
+      "en": "Time to make the monster.",
+      "vi": "Đến lúc tạo ra quái vật rồi."
+    },
+    {
+      "start": 453.41,
+      "end": 456.91,
+      "en": "Mustang V8 Fastback.",
+      "vi": "Mustang V8 Fightback."
+    },
+    {
+      "start": 461.5,
+      "end": 465.34,
+      "en": "Took the best, made it better.",
+      "vi": "Lấy những thứ tốt nhất, làm cho nó tốt hơn."
+    },
+    {
+      "start": 465.34,
+      "end": 469.34,
+      "en": "That's a V8 Roush 5.4 liter with a Ford racing supercharger,",
+      "vi": "Đó là máy V8 Roush 5.4 lít với một máy gia tốc đua xe Ford,"
+    },
+    {
+      "start": 469.34,
+      "end": 473.18,
+      "en": "putting out 850 horsepower and close to 700 pounds of torque",
+      "vi": "Đưa ra 850 mã lực và gần 700 pound mô-men xoắn"
+    },
+    {
+      "start": 473.18,
+      "end": 476.68,
+      "en": "with sequential multi-port fuel injection.",
+      "vi": "với việc tiêm nhiên liệu đa nước."
+    },
+    {
+      "start": 476.68,
+      "end": 480.68,
+      "en": "Looks like there's a 250 HP NOS unit.",
+      "vi": "Có vẻ như có 250 chiếc HP NOS."
+    },
+    {
+      "start": 480.68,
+      "end": 482.3,
+      "en": "Just in case.",
+      "vi": "Đề phòng thôi."
+    },
+    {
+      "start": 482.3,
+      "end": 486.92,
+      "en": "Then we had some fun customizing",
+      "vi": "Sau đó chúng tôi đã có một số tùy biến thú vị"
+    },
+    {
+      "start": 486.92,
+      "end": 488.92,
+      "en": "a personal protection package.",
+      "vi": "một gói bảo vệ cá nhân."
+    },
+    {
+      "start": 488.92,
+      "end": 493.6,
+      "en": "Three-quarter-inch steel plate, front, and sides.",
+      "vi": "4 inch thép, mặt trước, và hai bên."
+    },
+    {
+      "start": 493.6,
+      "end": 497.8,
+      "en": "Bulletproof glass will be here, here, and there.",
+      "vi": "Kính chống đạn sẽ ở đây, đây và kia."
+    },
+    {
+      "start": 497.8,
+      "end": 502.6,
+      "en": "And in the rear, a six-inch solid steel shield",
+      "vi": "Và ở phía sau, một tấm khiên thép dày 6 inch."
+    },
+    {
+      "start": 502.6,
+      "end": 506.1,
+      "en": "we call Boomstone.",
+      "vi": "Chúng tôi gọi là Boomstone."
+    },
+    {
+      "start": 508.27,
+      "end": 513.61,
+      "en": "Oil, smoke, and napalm for defense.",
+      "vi": "Dầu, khói, và bom náp để tự vệ."
+    },
+    {
+      "start": 513.61,
+      "end": 518.19,
+      "en": "And twin 30-millimeter belt-fed machine guns for offense.",
+      "vi": "Và súng máy cỡ 30mm cho tội phạm."
+    },
+    {
+      "start": 518.19,
+      "end": 520.03,
+      "en": "So where's the ammo?",
+      "vi": "Vậy đạn đâu?"
+    },
+    {
+      "start": 520.03,
+      "end": 522.03,
+      "en": "We get that on race day.",
+      "vi": "Chúng tôi nhận được điều đó trong ngày đua."
+    },
+    {
+      "start": 522.03,
+      "end": 523.03,
+      "en": "Pitsy.",
+      "vi": "Pitsy."
+    },
+    {
+      "start": 523.03,
+      "end": 525.03,
+      "en": "Yeah, everyone thinks that.",
+      "vi": "Phải, ai cũng nghĩ vậy."
+    },
+    {
+      "start": 525.03,
+      "end": 526.03,
+      "en": "First time.",
+      "vi": "Lần đầu tiên."
+    },
+    {
+      "start": 526.03,
+      "end": 527.03,
+      "en": "Thinks what?",
+      "vi": "Nghĩ gì?"
+    },
+    {
+      "start": 527.03,
+      "end": 529.03,
+      "en": "About turning the guns on the guards,",
+      "vi": "Về việc chĩa súng vào lính gác,"
+    },
+    {
+      "start": 529.03,
+      "end": 531.03,
+      "en": "about escaping.",
+      "vi": "Về việc trốn thoát."
+    },
+    {
+      "start": 531.03,
+      "end": 533.03,
+      "en": "No, I wasn't thinking that.",
+      "vi": "Không, tôi không nghĩ vậy."
+    },
+    {
+      "start": 533.03,
+      "end": 535.03,
+      "en": "Well, I'm glad, because",
+      "vi": "Tôi rất vui, bởi vì"
+    },
+    {
+      "start": 535.03,
+      "end": 537.03,
+      "en": "Hennessy's got electric kill switches",
+      "vi": "Hennessy có công tắc ngắt điện."
+    },
+    {
+      "start": 537.03,
+      "end": 539.03,
+      "en": "in all the guns in all the cars.",
+      "vi": "Trong tất cả súng ống trong xe."
+    },
+    {
+      "start": 539.03,
+      "end": 541.03,
+      "en": "And all the guard towers are fortified,",
+      "vi": "Và tất cả các tháp canh được củng cố,"
+    },
+    {
+      "start": 541.03,
+      "end": 543.03,
+      "en": "and their guns are bigger than your guns.",
+      "vi": "Và súng của họ còn to hơn súng của anh."
+    },
+    {
+      "start": 543.03,
+      "end": 545.03,
+      "en": "Well, did I mention the helicopters?",
+      "vi": "Tôi có nhắc đến trực thăng chưa?"
+    },
+    {
+      "start": 545.03,
+      "end": 547.03,
+      "en": "And also the fact that we're on an island here",
+      "vi": "Và sự thật là chúng ta đang ở trên một hòn đảo ở đây."
+    },
+    {
+      "start": 547.03,
+      "end": 549.03,
+      "en": "a mile from the nearest shoreline.",
+      "vi": "Cách bờ biển gần nhất một dặm."
+    },
+    {
+      "start": 549.03,
+      "end": 553.03,
+      "en": "And the only way in, right here, is on that one skinny bridge you came in on.",
+      "vi": "Và cách duy nhất để vào, ngay đây, là trên cây cầu mỏng manh mà anh đã bước vào."
+    },
+    {
+      "start": 553.03,
+      "end": 557.03,
+      "en": "What's that?",
+      "vi": "Cái gì vậy?"
+    },
+    {
+      "start": 568.82,
+      "end": 570.82,
+      "en": "The most important part of the car?",
+      "vi": "Phần quan trọng nhất của chiếc xe?"
+    }
+  ]
+}
