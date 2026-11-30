@@ -214,6 +214,7 @@ const fields=[
  ["gallery-subtitle",d=>d.gallery.subtitle]
 ];
 fields.forEach(([id])=>{
+ $(id).addEventListener("focus",()=>snapshot());
  $(id).addEventListener("change",()=>{
   const val=$(id).value;
   update(d=>{
@@ -223,7 +224,7 @@ fields.forEach(([id])=>{
    else if(id==="spotlight-alt")d.spotlight.alt=val;
    else if(id==="gallery-title")d.gallery.title=val;
    else if(id==="gallery-subtitle")d.gallery.subtitle=val;
-  });
+  },{snapshotBefore:false});
  });
  $(id).addEventListener("input",()=>{
   // Feedback immediately, but history snapshot is taken on field change.
