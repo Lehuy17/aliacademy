@@ -54,7 +54,8 @@ function render(raw){
  const inside=el("div",{class:"ali-cms-container"});
  let content=false;
  if(data.spotlight.enabled||EDIT){
-  const hero=el("div",{class:"ali-cms-spotlight"});
+  const hero=el("div",{class:"ali-cms-spotlight"+(!data.spotlight.enabled?" ali-cms-disabled-preview":"")});
+  if(EDIT&&!data.spotlight.enabled)hero.appendChild(el("span",{class:"ali-cms-hidden-label"},"Đang ẩn khi xuất bản"));
   const media=el("div",{class:"ali-cms-spotlight-picture"});
   if(data.spotlight.image){
    const img=el("img",{src:data.spotlight.image,alt:data.spotlight.alt||"Hình ảnh ALI English",loading:"lazy",decoding:"async"});
