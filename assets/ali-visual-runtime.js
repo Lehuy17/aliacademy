@@ -100,9 +100,13 @@ if(EDIT){
  });
  document.addEventListener("click",ev=>{
   const node=ev.target.closest("[data-ali-visual]");
-  if(!node)return;
-  ev.preventDefault();ev.stopPropagation();
-  window.parent.postMessage({type:"ALI_EDITOR_SELECT",key:node.dataset.aliVisual},location.origin);
+  if(node){
+   ev.preventDefault();ev.stopPropagation();
+   window.parent.postMessage({type:"ALI_EDITOR_SELECT",key:node.dataset.aliVisual},location.origin);
+   return;
+  }
+  // Preview is not a live test session; do not navigate or submit from the iframe.
+  if(ev.target.closest("a,button,[data-open-exam]")){ev.preventDefault();ev.stopPropagation();}
  },true);
 }
 fetch("/data/ali-visual-content.json?fetch="+Date.now(),{credentials:"same-origin",cache:"no-store"})
