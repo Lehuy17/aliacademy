@@ -1,0 +1,48 @@
+{
+  "id": "death-race-2008-prison-fight-scene",
+  "title": "Prison Fight Scene | DEATH RACE (2008)",
+  "category": "PHIM SONG NGỮ · DEATH RACE (2008)",
+  "description": "Trích đoạn cảnh chiến đấu trong nhà tù từ bộ phim Death Race (2008).",
+  "driveId": "1u0Wgx5hZOmqY5kVRASNzhca2wPOX6n9K",
+  "driveFileName": "Prison Fight Scene  DEATH RACE (2008).mp4",
+  "mimeType": "video/mp4",
+  "bytes": 474201637,
+  "sourceUrl": "https://drive.google.com/file/d/1u0Wgx5hZOmqY5kVRASNzhca2wPOX6n9K/view?usp=drive_link",
+  "status": "source_verified_pending_conversion_subtitles_upload",
+  "plannedOutput": {
+    "video": "./media/death-race-2008-prison-fight-scene/video.mp4",
+    "poster": "./media/death-race-2008-prison-fight-scene/poster.jpg",
+    "captions": "./captions/death-race-2008-prison-fight-scene.json",
+    "bilingualCueRequirements": [
+      "start",
+      "end",
+      "en",
+      "vi"
+    ],
+    "quiz": "Generate from verified time-aligned captions; no invented dialogue"
+  },
+  "blockingItems": [
+    "Source video codec is HEVC: convert to H.264/AAC web-compatible MP4 before publication.",
+    "No verified time-aligned English and Vietnamese subtitles available.",
+    "Video/poster binary assets must be uploaded to media hosting; GitHub text-file connector cannot upload local binary.",
+    "Verify content usage rights and desktop/mobile behavior before adding to public ali-movies.json."
+  ],
+  "qa": {
+    "rightsConfirmed": false,
+    "englishReviewed": false,
+    "vietnameseReviewed": false,
+    "timingsReviewed": false,
+    "desktopMobileTested": false
+  },
+  "technical": {
+    "source": {
+      "durationSeconds": 574.88,
+      "width": 1920,
+      "height": 1080,
+      "videoCodec": "hevc",
+      "audioCodec": "aac",
+      "bytes": 474201637
+    }
+  },
+  "sourceMediaVerified": true
+}
