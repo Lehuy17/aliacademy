@@ -1,0 +1,14 @@
+name = "ali-visual-editor-api"
+main = "src/index.js"
+compatibility_date = "2026-11-30"
+workers_dev = true
+
+[vars]
+ALLOWED_ORIGIN = "https://anhnguali.com"
+FIREBASE_PROJECT = "ali-english"
+GITHUB_OWNER = "Lehuy17"
+GITHUB_REPO = "aliacademy"
+
+# Do NOT put secrets in this file. Configure these via Wrangler or Cloudflare dashboard:
+# GITHUB_TOKEN = GitHub fine-grained PAT, limited to Lehuy17/aliacademy, Contents: Read/Write
+# ADMIN_EMAILS = comma-separated verified Firebase Auth admin emails
