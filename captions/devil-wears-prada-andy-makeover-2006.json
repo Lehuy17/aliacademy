@@ -1,0 +1,434 @@
+{
+  "movieId": "devil-wears-prada-andy-makeover-2006",
+  "duration": 285.42,
+  "status": "machine_transcript_bilingual_unreviewed",
+  "source": "Speech recognition from the user-supplied clip with Whisper small.en; offline automatic Vietnamese translation (Helsinki-NLP/opus-mt-en-vi). Requires human review.",
+  "cues": [
+    {
+      "start": 0.82,
+      "end": 5.96,
+      "en": "Excuse me, where do you think you're going?",
+      "vi": "Xin lỗi, anh nghĩ anh đang đi đâu vậy?"
+    },
+    {
+      "start": 5.96,
+      "end": 11.71,
+      "en": "And that's my problem because...",
+      "vi": "Và đó là vấn đề của tôi bởi vì..."
+    },
+    {
+      "start": 30.42,
+      "end": 32.42,
+      "en": "Oh, wait, no. It's not my problem.",
+      "vi": "Không, đó không phải vấn đề của tôi."
+    },
+    {
+      "start": 32.42,
+      "end": 37.42,
+      "en": "I don't know what else I can do, because if I do something right, it's unacknowledged.",
+      "vi": "Tôi không biết tôi có thể làm gì khác, bởi vì nếu tôi làm điều gì đó đúng đắn, nó không được biết đến."
+    },
+    {
+      "start": 37.42,
+      "end": 44.42,
+      "en": "She doesn't even say thank you. But if I do something wrong, she is vicious.",
+      "vi": "Cô ấy thậm chí còn không nói cảm ơn anh. cô ấy rất xấu xa."
+    },
+    {
+      "start": 44.42,
+      "end": 46.42,
+      "en": "So quit.",
+      "vi": "Vậy thì thôi đi."
+    },
+    {
+      "start": 46.42,
+      "end": 48.42,
+      "en": "What?",
+      "vi": "Cái gì?"
+    },
+    {
+      "start": 48.42,
+      "end": 50.42,
+      "en": "Quit.",
+      "vi": "Bỏ đi."
+    },
+    {
+      "start": 50.42,
+      "end": 54.42,
+      "en": "I can get another girl to take your job in five minutes. One who really wants it.",
+      "vi": "Tôi có thể nhờ một cô gái khác nhận việc của anh trong 5 phút."
+    },
+    {
+      "start": 54.42,
+      "end": 57.42,
+      "en": "No, I don't want to quit. That's not fair.",
+      "vi": "Không, tôi không muốn từ bỏ, thật không công bằng."
+    },
+    {
+      "start": 57.42,
+      "end": 60.42,
+      "en": "But, you know, I'm just saying that",
+      "vi": "Nhưng, bạn biết đấy, tôi chỉ nói rằng"
+    },
+    {
+      "start": 60.42,
+      "end": 64.42,
+      "en": "I would just like a little credit for the fact that I'm killing myself trying.",
+      "vi": "Tôi chỉ muốn một chút công trạng vì thực tế là tôi đang cố gắng tự sát."
+    },
+    {
+      "start": 64.42,
+      "end": 69.42,
+      "en": "Andy, be serious. You are not trying.",
+      "vi": "Andy, nghiêm túc đi."
+    },
+    {
+      "start": 69.42,
+      "end": 72.42,
+      "en": "You are whining.",
+      "vi": "Anh đang rên rỉ."
+    },
+    {
+      "start": 72.42,
+      "end": 75.42,
+      "en": "What is it that you want me to say to you, huh?",
+      "vi": "Anh muốn tôi nói gì với anh hả?"
+    },
+    {
+      "start": 75.42,
+      "end": 77.42,
+      "en": "Do you want me to say, poor you.",
+      "vi": "Anh muốn tôi nói sao, tội nghiệp anh."
+    },
+    {
+      "start": 77.42,
+      "end": 80.42,
+      "en": "Miranda's picking on you. Poor you, poor Andy.",
+      "vi": "Miranda đang bắt nạt anh, Andy tội nghiệp."
+    },
+    {
+      "start": 80.42,
+      "end": 84.42,
+      "en": "Wake up, Six. She's just doing her job.",
+      "vi": "Tỉnh dậy đi, Six, cô ấy chỉ làm việc của mình thôi."
+    },
+    {
+      "start": 84.42,
+      "end": 90.42,
+      "en": "Don't you know that you were working at the place that published some of the greatest artists of the century?",
+      "vi": "Anh không biết là anh đang làm việc ở một nơi đã xuất bản một số nghệ sĩ vĩ đại nhất thế kỷ sao?"
+    },
+    {
+      "start": 90.42,
+      "end": 93.42,
+      "en": "Halston, Lagerfeld, DeLaRenta.",
+      "vi": "Halston, Lagerfeld, DeLaRenta."
+    },
+    {
+      "start": 93.42,
+      "end": 99.42,
+      "en": "And what they did, what they created, was greater than art.",
+      "vi": "Và những gì họ làm, những gì họ tạo ra, vĩ đại hơn nghệ thuật."
+    },
+    {
+      "start": 99.42,
+      "end": 102.42,
+      "en": "Because you live your life in it.",
+      "vi": "Bởi vì anh sống cuộc sống của mình trong đó."
+    },
+    {
+      "start": 102.42,
+      "end": 106.42,
+      "en": "Well, not you, obviously, but some people.",
+      "vi": "À, rõ ràng là không phải anh, mà là một số người."
+    },
+    {
+      "start": 107.42,
+      "end": 109.42,
+      "en": "You think this is just a magazine?",
+      "vi": "Anh nghĩ đây chỉ là tạp chí thôi sao?"
+    },
+    {
+      "start": 110.42,
+      "end": 112.42,
+      "en": "This is not just a magazine.",
+      "vi": "Đây không chỉ là một tạp chí."
+    },
+    {
+      "start": 112.42,
+      "end": 115.42,
+      "en": "This is a shining beacon of hope for...",
+      "vi": "Đây là đèn hiệu của hy vọng cho..."
+    },
+    {
+      "start": 116.42,
+      "end": 118.42,
+      "en": "Oh, I don't know.",
+      "vi": "Ồ, tôi không biết."
+    },
+    {
+      "start": 118.42,
+      "end": 121.42,
+      "en": "Let's say a young boy growing up in Rhode Island with six brothers",
+      "vi": "Hãy nói rằng một cậu bé lớn lên ở Rhode Island với sáu anh trai"
+    },
+    {
+      "start": 121.42,
+      "end": 124.42,
+      "en": "pretending to go to soccer practice when he was really going to sewing class",
+      "vi": "giả vờ đi tập bóng đá khi anh thực sự sẽ may lớp học"
+    },
+    {
+      "start": 124.42,
+      "end": 127.42,
+      "en": "and reading runway under the covers at night with a flashlight.",
+      "vi": "và đọc đường băng dưới chăn ban đêm bằng đèn pin."
+    },
+    {
+      "start": 128.42,
+      "end": 130.42,
+      "en": "You have no idea how many legends have walked these halls.",
+      "vi": "Anh không biết có bao nhiêu truyền thuyết đã đi qua những đại sảnh này đâu."
+    },
+    {
+      "start": 130.42,
+      "end": 133.42,
+      "en": "And what's worse, you don't care.",
+      "vi": "Và tệ hơn nữa, anh không quan tâm."
+    },
+    {
+      "start": 133.42,
+      "end": 137.42,
+      "en": "Because this place, where so many people would die to work,",
+      "vi": "Bởi vì nơi này, nơi mà rất nhiều người sẽ chết để làm việc,"
+    },
+    {
+      "start": 137.42,
+      "end": 140.42,
+      "en": "you only deign to work.",
+      "vi": "Anh chỉ ra lệnh làm việc thôi."
+    },
+    {
+      "start": 140.42,
+      "end": 143.42,
+      "en": "And you want to know why she doesn't kiss you on the forehead",
+      "vi": "Và bạn muốn biết tại sao cô ấy không hôn bạn trên trán"
+    },
+    {
+      "start": 143.42,
+      "end": 147.42,
+      "en": "and give you a gold star on your homework at the end of the day.",
+      "vi": "và cho bạn một ngôi sao vàng trên bài tập vào cuối ngày."
+    },
+    {
+      "start": 147.42,
+      "end": 151.76,
+      "en": "Wake up, sweetheart.",
+      "vi": "Tỉnh dậy đi con yêu."
+    },
+    {
+      "start": 151.76,
+      "end": 157.51,
+      "en": "So I'm screwing it up.",
+      "vi": "Nên tôi đang phá hỏng nó."
+    },
+    {
+      "start": 161.63,
+      "end": 165.63,
+      "en": "I don't want to. I just wish that I knew what I could do to...",
+      "vi": "Tôi không muốn, ước gì tôi biết mình có thể làm gì..."
+    },
+    {
+      "start": 165.63,
+      "end": 169.13,
+      "en": "Nigel.",
+      "vi": "Nigel."
+    },
+    {
+      "start": 174.35,
+      "end": 176.35,
+      "en": "Nigel, Nigel.",
+      "vi": "Nigel, Nigel."
+    },
+    {
+      "start": 176.35,
+      "end": 180.14,
+      "en": "No.",
+      "vi": "Không."
+    },
+    {
+      "start": 180.14,
+      "end": 182.14,
+      "en": "I don't know what you expect me to do.",
+      "vi": "Tôi không biết anh muốn tôi làm gì."
+    },
+    {
+      "start": 182.14,
+      "end": 187.14,
+      "en": "There's nothing in this whole closet that'll fit a size 6, I can guarantee you.",
+      "vi": "Không có gì trong cái tủ này vừa cỡ 6, tôi có thể đảm bảo với anh."
+    },
+    {
+      "start": 187.14,
+      "end": 192.09,
+      "en": "They're all sample sizes, 2 and 4.",
+      "vi": "Chúng đều là kích cỡ mẫu, 2 và 4."
+    },
+    {
+      "start": 192.09,
+      "end": 195.09,
+      "en": "Alright, we'll turn this for you.",
+      "vi": "Được rồi, chúng tôi sẽ xoay cái này cho anh."
+    },
+    {
+      "start": 195.09,
+      "end": 197.09,
+      "en": "A poncho.",
+      "vi": "Một cái áo choàng."
+    },
+    {
+      "start": 197.09,
+      "end": 200.09,
+      "en": "You'll take what I give you and you'll like it.",
+      "vi": "Anh sẽ lấy những gì tôi cho anh và anh sẽ thích nó."
+    },
+    {
+      "start": 200.09,
+      "end": 202.09,
+      "en": "We're doing this Dolce for you.",
+      "vi": "Chúng tôi làm việc này vì anh."
+    },
+    {
+      "start": 202.09,
+      "end": 206.59,
+      "en": "And shoes.",
+      "vi": "Và giày."
+    },
+    {
+      "start": 206.59,
+      "end": 208.59,
+      "en": "Jimmy Choo.",
+      "vi": "Jimmy Choo."
+    },
+    {
+      "start": 208.59,
+      "end": 214.16,
+      "en": "All of Vlamik, Nancy, Gonzales, we love that.",
+      "vi": "Tất cả mọi thứ về Vlamik, Nancy,_BAR_chúng ta đều thích điều đó."
+    },
+    {
+      "start": 214.16,
+      "end": 216.16,
+      "en": "Okay, nice to see you. Here we go.",
+      "vi": "Được rồi, rất vui được gặp anh."
+    },
+    {
+      "start": 216.16,
+      "end": 218.16,
+      "en": "This we love.",
+      "vi": "Chúng ta yêu thương điều này."
+    },
+    {
+      "start": 218.16,
+      "end": 221.16,
+      "en": "It might fit. It might.",
+      "vi": "Có thể vừa đấy."
+    },
+    {
+      "start": 221.16,
+      "end": 224.16,
+      "en": "Okay, now, Chanel, you're in desperate need of Chanel.",
+      "vi": "Được rồi, bây giờ, Chanel, anh đang rất cần Chanel."
+    },
+    {
+      "start": 224.16,
+      "end": 226.16,
+      "en": "Darling, shall we?",
+      "vi": "Anh yêu, chúng ta đi chứ?"
+    },
+    {
+      "start": 226.16,
+      "end": 229.16,
+      "en": "We have to get to the beauty department, and God knows how long that's going to take.",
+      "vi": "Chúng ta phải đến phòng làm đẹp, và Chúa mới biết sẽ mất bao lâu."
+    },
+    {
+      "start": 229.16,
+      "end": 234.16,
+      "en": "I mean, I have no idea why I'm around to hide.",
+      "vi": "Ý tôi là, tôi không biết tại sao tôi lại ở đây để trốn."
+    },
+    {
+      "start": 234.16,
+      "end": 237.16,
+      "en": "Me neither. The other day we were in the beauty department,",
+      "vi": "Tôi cũng vậy."
+    },
+    {
+      "start": 237.16,
+      "end": 240.16,
+      "en": "and she held up the Schwimmer eyelash curler and said,",
+      "vi": "Và cô ấy giữ chiếc máy uốn tóc Schwimmer và nói,"
+    },
+    {
+      "start": 240.16,
+      "end": 241.16,
+      "en": "what is this?",
+      "vi": "Cái gì đây?"
+    },
+    {
+      "start": 241.16,
+      "end": 246.16,
+      "en": "I think I just knew from the moment I saw her,",
+      "vi": "Tôi nghĩ rằng tôi chỉ biết ngay từ lúc tôi nhìn thấy cô ấy,"
+    },
+    {
+      "start": 246.16,
+      "end": 249.16,
+      "en": "she was going to be a complete and utter disaster.",
+      "vi": "Cô ấy sẽ trở thành một thảm họa hoàn toàn."
+    },
+    {
+      "start": 249.16,
+      "end": 253.21,
+      "en": "Miranda Priest's office?",
+      "vi": "Văn phòng của Miranda Priest?"
+    },
+    {
+      "start": 261.69,
+      "end": 263.69,
+      "en": "No, actually, she's not available,",
+      "vi": "Không, thực ra, cô ấy không rảnh."
+    },
+    {
+      "start": 263.69,
+      "end": 264.69,
+      "en": "but I'll leave work.",
+      "vi": "nhưng tôi sẽ rời khỏi chỗ làm."
+    },
+    {
+      "start": 264.69,
+      "end": 268.19,
+      "en": "Okay, thanks. Bye.",
+      "vi": "Được rồi, cảm ơn, tạm biệt."
+    },
+    {
+      "start": 272.54,
+      "end": 274.54,
+      "en": "Are you wearing the Chanel boots?",
+      "vi": "Anh có mang giày của Chanel không?"
+    },
+    {
+      "start": 274.54,
+      "end": 275.54,
+      "en": "Yeah, I am.",
+      "vi": "Phải, đúng vậy."
+    },
+    {
+      "start": 275.54,
+      "end": 279.43,
+      "en": "You look good.",
+      "vi": "Trông cậu ổn đấy."
+    }
+  ]
+}

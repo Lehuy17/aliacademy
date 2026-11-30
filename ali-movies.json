@@ -1,5 +1,5 @@
 {
-  "version": 42,
+  "version": 43,
   "movies": [
     {
       "id": "spiderman-nwh-2021-doing-this-long-time",
@@ -737,6 +737,36 @@
         "url": "./media/death-race-2008-prison-fight-scene/video.mp4"
       },
       "captions": "./captions/death-race-2008-prison-fight-scene.json",
+      "subtitleStatus": "machine_transcript_bilingual_unreviewed",
+      "presentation": {
+        "hideSourceLink": true,
+        "background": "film-blur",
+        "layout": "video-left-captions-right"
+      },
+      "qa": {
+        "stage": "public_preview_pending_editorial_review",
+        "rightsConfirmed": false,
+        "englishReviewed": false,
+        "vietnameseReviewed": false,
+        "timingsReviewed": false,
+        "desktopMobileTested": false,
+        "approvedAt": "",
+        "videoTechnicalChecked": true
+      }
+    },
+    {
+      "id": "devil-wears-prada-andy-makeover-2006",
+      "title": "THE DEVIL WEARS PRADA - \"Andy Gets A Makeover\" (2006)",
+      "category": "PHIM SONG NGỮ · THE DEVIL WEARS PRADA",
+      "description": "Trích đoạn Andy thay đổi phong cách thời trang trong bộ phim The Devil Wears Prada (2006).",
+      "duration": "04:45",
+      "durationSeconds": 285.42,
+      "poster": "./media/devil-wears-prada-andy-makeover-2006/poster.jpg",
+      "source": {
+        "type": "url",
+        "url": "./media/devil-wears-prada-andy-makeover-2006/video.mp4"
+      },
+      "captions": "./captions/devil-wears-prada-andy-makeover-2006.json",
       "subtitleStatus": "machine_transcript_bilingual_unreviewed",
       "presentation": {
         "hideSourceLink": true,
