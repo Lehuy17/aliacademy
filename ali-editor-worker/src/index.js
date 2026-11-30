@@ -42,7 +42,7 @@ async function verifyFirebase(jwt,env){
  const response=await fetch("https://www.googleapis.com/service_accounts/v1/jwk/securetoken@system.gserviceaccount.com",{cf:{cacheTtl:1800,cacheEverything:true}});
  if(!response.ok)throw Error("KEYS_UNAVAILABLE");
  const keys=await response.json();
- const jwk=Array.isArray(keys.keys)&&keys.keys.find(k=>k.kid===header.kid&&k.kty==="RSA"&&k.alg==="RS256");
+ const jwk=Array.isArray(keys.keys)&&keys.keys.find(k=>k.kid===header.kid&&k.kty==="RSA"&&(!k.alg||k.alg==="RS256"));
  if(!jwk)throw Error("TOKEN_KEY_UNKNOWN");
  const key=await crypto.subtle.importKey("jwk",jwk,{name:"RSASSA-PKCS1-v1_5",hash:"SHA-256"},false,["verify"]);
  const signature=b64urlToBytes(parts[2]);
