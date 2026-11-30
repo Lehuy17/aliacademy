@@ -163,14 +163,45 @@ jobs:
           set -euo pipefail
           git config user.name 'ALI Academy Website Bot'
           git config user.email 'ali-website-bot@users.noreply.github.com'
-          git add ali-movies.json \
-            media/devil-wears-prada-andy-makeover-2006/video.mp4 \
-            media/devil-wears-prada-andy-makeover-2006/poster.jpg \
-            captions/devil-wears-prada-andy-makeover-2006.json
-          if git diff --cached --quiet; then
-            echo 'No changes to publish'
-            exit 0
-          fi
-          git commit -m 'Publish Devil Wears Prada Andy Gets A Makeover synchronized bilingual ALI lesson'
-          git pull --rebase origin main
-          git push origin HEAD:main
+          slug='devil-wears-prada-andy-makeover-2006'
+          python3 - "$slug" <<'PY'
+          import json, pathlib, sys
+          slug=sys.argv[1]
+          data=json.loads(pathlib.Path('ali-movies.json').read_text())
+          movie=next(m for m in data['movies'] if m['id']==slug)
+          pathlib.Path('/tmp/ali-publish-entry.json').write_text(json.dumps(movie, ensure_ascii=False))
+          PY
+          mkdir -p /tmp/ali-publish-assets/media /tmp/ali-publish-assets/captions
+          cp -a "media/$slug" /tmp/ali-publish-assets/media/
+          cp "captions/$slug.json" /tmp/ali-publish-assets/captions/
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            mkdir -p "media/$slug" captions
+            cp -a "/tmp/ali-publish-assets/media/$slug/." "media/$slug/"
+            cp "/tmp/ali-publish-assets/captions/$slug.json" captions/
+            python3 - "$slug" <<'PY'
+          import json, pathlib, sys
+          slug=sys.argv[1]
+          p=pathlib.Path('ali-movies.json')
+          data=json.loads(p.read_text(encoding='utf-8'))
+          movie=json.loads(pathlib.Path('/tmp/ali-publish-entry.json').read_text())
+          assert movie['id']==slug
+          movies=data['movies']
+          idx=next((i for i,m in enumerate(movies) if m['id']==slug),None)
+          if idx is None:
+              movies.append(movie)
+          else:
+              movies[idx]=movie
+          data['version']=int(data.get('version',1))+1
+          p.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          PY
+            node scripts/validate-ali-movies.cjs
+            git add ali-movies.json "media/$slug/video.mp4" "media/$slug/poster.jpg" "captions/$slug.json"
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m 'Publish Devil Wears Prada Andy Gets A Makeover synchronized bilingual ALI lesson'
+            if git push origin HEAD:main; then exit 0; fi
+            sleep $((attempt*5))
+          done
+          echo 'Publication failed after five safe retries' >&2
+          exit 1
