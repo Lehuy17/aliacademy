@@ -1,0 +1,94 @@
+---
+layout: null
+permalink: /visual-editor/
+---
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="theme-color" content="#fff8f1">
+<title>ALI Visual Editor – Quản lý nội dung không cần code</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Nunito+Sans:wght@400;600;700;800;900;1000&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/ali-visual-editor.css?v=1">
+<script src="/assets/ali-visual-editor.js?v=1" defer></script>
+<script type="module" src="/assets/ali-visual-auth.js?v=1"></script>
+</head>
+<body>
+<div class="editor-app">
+ <header class="topbar">
+  <div class="brand"><span class="brand-logo">A</span><span><strong>ALI <em>VISUAL EDITOR</em></strong><small>QUẢN LÝ WEBSITE KHÔNG CẦN CODE</small></span></div>
+  <div class="topbar-center"><span class="state-pill" id="draft-status"><span class="status-dot"></span> Bản nháp trên trình duyệt</span><span class="topbar-caption">Trang chủ: anhnguali.com</span></div>
+  <div class="topbar-actions">
+   <button type="button" id="undo" class="mini-button" title="Hoàn tác (Ctrl+Z)" aria-label="Hoàn tác" disabled>↶</button>
+   <button type="button" id="redo" class="mini-button" title="Làm lại (Ctrl+Shift+Z)" aria-label="Làm lại" disabled>↷</button>
+   <button type="button" class="top-button light" id="save-draft">Lưu bản nháp</button>
+   <button type="button" class="top-button orange" id="publish" disabled>Xuất bản ↗</button>
+  </div>
+ </header>
+ <div class="app-layout">
+  <aside class="sidebar" aria-label="Công cụ chỉnh sửa">
+   <div class="sidebar-intro"><div class="eyebrow">EDITOR WORKSPACE</div><h1>Thiết kế nội dung <em>trực quan.</em></h1><p>Chọn ảnh hoặc đoạn chữ trong bản xem trước để chỉnh sửa. Bạn có thể tải ảnh mới, sắp xếp album và lưu nháp mà không cần viết code.</p></div>
+   <nav class="panel-tabs" aria-label="Các chức năng">
+    <button type="button" data-tab="images" aria-selected="true">🖼️ Hình ảnh</button>
+    <button type="button" data-tab="copy" aria-selected="false">✍️ Nội dung</button>
+    <button type="button" data-tab="settings" aria-selected="false">🔒 Xuất bản</button>
+   </nav>
+   <div class="sidebar-scroll">
+    <section class="panel" id="panel-images" aria-label="Quản lý hình ảnh">
+     <div class="section-top"><div><h2>Ảnh nổi bật</h2><p>Hiển thị ngay bên dưới banner trang chủ.</p></div><label class="switch"><input type="checkbox" id="spotlight-enabled" aria-label="Bật ảnh nổi bật"><span></span></label></div>
+     <div id="spotlight-image-box" class="image-drop" data-role="spotlight" role="button" tabindex="0" aria-label="Chọn ảnh nổi bật">
+      <div class="empty-icon">＋</div><b id="spotlight-image-hint">Chọn ảnh nổi bật</b><small>JPG, PNG hoặc WebP</small>
+     </div>
+     <div class="field"><label for="spotlight-alt">Mô tả ảnh (Alt text)</label><input id="spotlight-alt" type="text" maxlength="160" placeholder="Ví dụ: Học viên ALI tham gia hoạt động tại trường"></div>
+     <div class="panel-divider"></div>
+     <div class="section-top"><div><h2>Album hình ảnh</h2><p>Chèn và sắp xếp ảnh trong phần Khoảnh khắc ALI.</p></div><span class="count-pill" id="gallery-count">0 ảnh</span></div>
+     <div id="photo-items" class="photo-items" aria-label="Danh sách ảnh có thể sắp xếp"></div>
+     <button class="add-photo" type="button" id="add-photo"><span>＋</span> Thêm ảnh vào website</button>
+     <div class="hint">Bạn có thể đổi thứ tự ảnh bằng các nút ↑ ↓. Tất cả thay đổi đều được xem trước trước khi xuất bản.</div>
+    </section>
+    <section class="panel" id="panel-copy" hidden aria-label="Quản lý nội dung chữ">
+     <div class="section-top"><div><h2>Nội dung trang chủ</h2><p>Chỉ chỉnh sửa những vùng đã được cấu hình an toàn.</p></div></div>
+     <div class="field"><label for="hero-description">Mô tả ở banner chính</label><textarea id="hero-description" rows="5" maxlength="450" placeholder="Để trống để giữ nội dung hiện tại"></textarea><small>Không thay đổi tiêu đề chính hoặc chức năng bài test.</small></div>
+     <div class="panel-divider"></div>
+     <div class="field"><label for="spotlight-title">Tiêu đề ảnh nổi bật</label><input id="spotlight-title" maxlength="120" placeholder="Cùng ALI khám phá thế giới"></div>
+     <div class="field"><label for="spotlight-description">Mô tả ảnh nổi bật</label><textarea id="spotlight-description" rows="3" maxlength="400" placeholder="Thêm vài dòng mô tả..."></textarea></div>
+     <div class="panel-divider"></div>
+     <div class="field"><label for="gallery-title">Tiêu đề album</label><input id="gallery-title" maxlength="130" placeholder="KHOẢNH KHẮC TẠI ALI"></div>
+     <div class="field"><label for="gallery-subtitle">Mô tả album</label><textarea id="gallery-subtitle" rows="3" maxlength="400"></textarea></div>
+    </section>
+    <section class="panel" id="panel-settings" hidden aria-label="Đăng nhập và xuất bản">
+     <div class="section-top"><div><h2>Xuất bản an toàn</h2><p>Nội dung được lưu lên GitHub thông qua máy chủ xác thực, không lưu GitHub token trong website.</p></div></div>
+     <div class="setup-step"><span class="step-no">1</span><div><b>Kết nối dịch vụ xuất bản</b><p>Dịch vụ Cloudflare Worker của ALI. Đây là URL công khai của API, không phải mật khẩu.</p><div class="field"><label for="worker-url">Địa chỉ API bảo mật</label><input type="url" id="worker-url" placeholder="https://ali-editor-api.<subdomain>.workers.dev" autocomplete="off"></div><button type="button" class="utility-btn" id="check-api">Kiểm tra kết nối API</button><p class="setup-status" id="api-status">Chưa cấu hình API.</p></div></div>
+     <div class="setup-step"><span class="step-no">2</span><div><b>Đăng nhập quản trị viên</b><p>Tài khoản Google phải được cấp quyền trong dịch vụ xuất bản.</p><button type="button" class="utility-btn" id="sign-in">Đăng nhập bằng Google</button><button type="button" class="utility-btn" id="sign-out" hidden>Đăng xuất</button><p class="setup-status" id="auth-status">Chưa đăng nhập.</p></div></div>
+     <div class="setup-step"><span class="step-no">3</span><div><b>Xuất bản lên GitHub</b><p>Ảnh mới được tải lên kho ảnh; sau đó dữ liệu trang chủ được cập nhật. GitHub Pages sẽ cần thời gian xuất bản.</p><div class="publish-note" id="publish-note">Cần hoàn thành kết nối API và xác thực quản trị viên.</div><button type="button" class="utility-btn danger" id="reset-draft">Bỏ toàn bộ chỉnh sửa bản nháp</button></div></div>
+     <div class="info-box">💡 <b>Lưu ý:</b> Người xem website không thể tự ý xuất bản. Quyền sửa phải được kiểm tra ở máy chủ. Việc lưu bản nháp trên trình duyệt không có nghĩa là đã đưa ảnh lên website.</div>
+    </section>
+   </div>
+   <div class="sidebar-bottom"><span id="edit-selection">Đang chỉnh sửa: Khoảnh khắc ALI</span><a href="/" target="_blank" rel="noopener">Mở trang chủ ↗</a></div>
+  </aside>
+  <main class="workspace" aria-label="Bản xem trước website">
+   <div class="previewbar">
+    <div><b>LIVE PREVIEW</b><small>Chỉnh sửa trong bản xem trước, chưa ảnh hưởng người truy cập</small></div>
+    <div class="previewbar-actions">
+     <div class="view-switch" role="group" aria-label="Chọn thiết bị xem trước">
+      <button type="button" data-device="desktop" aria-pressed="true" title="Máy tính">▣ <span>Desktop</span></button>
+      <button type="button" data-device="mobile" aria-pressed="false" title="Điện thoại">▯ <span>Mobile</span></button>
+     </div>
+     <button type="button" class="utility-btn" id="scroll-photos">Đến vị trí ảnh ↓</button>
+    </div>
+   </div>
+   <div class="preview-outer" id="preview-outer">
+    <div class="preview-device" id="preview-device" data-device="desktop"><iframe title="Xem trước trang chủ ALI để chỉnh sửa" id="preview-frame" src="/?ali_editor=1" loading="eager"></iframe></div>
+   </div>
+   <div class="preview-footer"><span>🔒 Chế độ xem trước chỉ thay đổi trên thiết bị này.</span><span id="preview-help">Bấm vào ảnh hoặc chữ có viền khi di chuột để chỉnh sửa.</span></div>
+  </main>
+ </div>
+</div>
+<input type="file" id="image-file" accept="image/jpeg,image/png,image/webp" hidden>
+<div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
