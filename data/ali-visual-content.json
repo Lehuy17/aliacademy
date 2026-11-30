@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "hero": {
+    "description": ""
+  },
+  "spotlight": {
+    "enabled": false,
+    "title": "Cùng ALI khám phá thế giới",
+    "description": "",
+    "image": "",
+    "alt": ""
+  },
+  "gallery": {
+    "enabled": true,
+    "title": "KHOẢNH KHẮC TẠI ALI",
+    "subtitle": "Những câu chuyện từ lớp học, sinh viên và sự kiện ALI.",
+    "items": []
+  },
+  "updatedAt": ""
+}
