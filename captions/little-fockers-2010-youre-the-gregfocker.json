@@ -1,0 +1,716 @@
+{
+  "movieId": "little-fockers-2010-youre-the-gregfocker",
+  "duration": 292.781,
+  "status": "machine_transcript_bilingual_unreviewed",
+  "source": "Speech recognition from the user-supplied clip with Whisper small.en; offline automatic Vietnamese translation (Helsinki-NLP/opus-mt-en-vi). Requires human review.",
+  "cues": [
+    {
+      "start": 0.59,
+      "end": 5.44,
+      "en": "Jack?",
+      "vi": "Jack?"
+    },
+    {
+      "start": 5.44,
+      "end": 7.44,
+      "en": "Jack?",
+      "vi": "Jack?"
+    },
+    {
+      "start": 7.44,
+      "end": 9.44,
+      "en": "Jack?",
+      "vi": "Jack?"
+    },
+    {
+      "start": 9.44,
+      "end": 11.44,
+      "en": "Let me do something.",
+      "vi": "Để tôi làm gì đó."
+    },
+    {
+      "start": 11.44,
+      "end": 12.44,
+      "en": "Okay, have some chest pain?",
+      "vi": "Được rồi, có đau ngực không?"
+    },
+    {
+      "start": 12.44,
+      "end": 13.44,
+      "en": "Yeah.",
+      "vi": "Ừ."
+    },
+    {
+      "start": 13.44,
+      "end": 14.44,
+      "en": "All right, just relax.",
+      "vi": "Được rồi, cứ bình tĩnh."
+    },
+    {
+      "start": 14.44,
+      "end": 15.44,
+      "en": "Let me check the ax.",
+      "vi": "Để tôi kiểm tra cái rìu."
+    },
+    {
+      "start": 15.44,
+      "end": 16.44,
+      "en": "What's wrong, Grandpa?",
+      "vi": "Có chuyện gì vậy, ông nội?"
+    },
+    {
+      "start": 16.44,
+      "end": 17.44,
+      "en": "He's gonna be fine.",
+      "vi": "Anh ấy sẽ ổn thôi."
+    },
+    {
+      "start": 17.44,
+      "end": 18.44,
+      "en": "Honey, he's gonna be fine.",
+      "vi": "Anh ấy sẽ ổn thôi."
+    },
+    {
+      "start": 18.44,
+      "end": 19.44,
+      "en": "Okay, I'm here.",
+      "vi": "Được rồi, tôi đây."
+    },
+    {
+      "start": 19.44,
+      "end": 20.44,
+      "en": "Okay.",
+      "vi": "Được rồi."
+    },
+    {
+      "start": 20.44,
+      "end": 22.44,
+      "en": "Jack, you have your nitro-taps with you?",
+      "vi": "Jack, anh có mang theo ni-tơ không?"
+    },
+    {
+      "start": 22.44,
+      "end": 24.44,
+      "en": "Rick, he's not responding to my treatment.",
+      "vi": "Rick, anh ta không phản ứng với việc điều trị của tôi."
+    },
+    {
+      "start": 24.44,
+      "end": 25.44,
+      "en": "Really?",
+      "vi": "Thật sao?"
+    },
+    {
+      "start": 25.44,
+      "end": 26.44,
+      "en": "Is he waving your hands over him?",
+      "vi": "Anh ta đang vẫy tay cậu trên người anh ta à?"
+    },
+    {
+      "start": 26.44,
+      "end": 28.44,
+      "en": "He's not a Ouija board, Kevin.",
+      "vi": "Hắn không phải là bảng cầu cơ, Kevin."
+    },
+    {
+      "start": 28.44,
+      "end": 29.44,
+      "en": "Pam, hold 911.",
+      "vi": "Pam, giữ 911."
+    },
+    {
+      "start": 29.44,
+      "end": 30.44,
+      "en": "Okay.",
+      "vi": "Được rồi."
+    },
+    {
+      "start": 30.44,
+      "end": 32.44,
+      "en": "Kevin, can you go up to the house, see if you have some aspirin?",
+      "vi": "Kevin, anh có thể lên nhà xem anh có viên aspirin nào không?"
+    },
+    {
+      "start": 32.44,
+      "end": 34.44,
+      "en": "Oh, sorry.",
+      "vi": "Oh, xin lỗi."
+    },
+    {
+      "start": 34.44,
+      "end": 36.44,
+      "en": "Gates!",
+      "vi": "Gates!"
+    },
+    {
+      "start": 36.44,
+      "end": 38.44,
+      "en": "Wow!",
+      "vi": "Wow!"
+    },
+    {
+      "start": 38.44,
+      "end": 42.44,
+      "en": "Wow.",
+      "vi": "Wow."
+    },
+    {
+      "start": 57.43,
+      "end": 59.43,
+      "en": "Is he taking any other medication?",
+      "vi": "Anh ta có dùng thuốc nào khác không?"
+    },
+    {
+      "start": 59.43,
+      "end": 61.43,
+      "en": "Uh...",
+      "vi": "Uh..."
+    },
+    {
+      "start": 61.43,
+      "end": 63.43,
+      "en": "Just the 324 milligrams of aspirin",
+      "vi": "Chỉ cần 324 mg aspirin"
+    },
+    {
+      "start": 63.43,
+      "end": 65.43,
+      "en": "I gave him about 15 minutes ago.",
+      "vi": "Tôi cho anh ta 15 phút trước."
+    },
+    {
+      "start": 65.43,
+      "end": 67.43,
+      "en": "Thank you, Nurse. You did good. We'll take it from here.",
+      "vi": "Cảm ơn cô y tá, cô làm tốt lắm, chúng tôi sẽ lo từ đây."
+    },
+    {
+      "start": 67.43,
+      "end": 70.43,
+      "en": "By the way, how'd you guys come by all these bruises and lacerations?",
+      "vi": "Nhân tiện, sao mấy người lại có những vết bầm tím và vết rách này?"
+    },
+    {
+      "start": 70.43,
+      "end": 72.43,
+      "en": "Oh, it's a long story.",
+      "vi": "Chuyện dài lắm."
+    },
+    {
+      "start": 72.43,
+      "end": 75.43,
+      "en": "We were in the bouncy castle and then he tripped.",
+      "vi": "Chúng tôi đã ở trong lâu đài bouncy và sau đó anh ta vấp ngã."
+    },
+    {
+      "start": 75.43,
+      "end": 77.43,
+      "en": "I get it.",
+      "vi": "Tôi hiểu rồi."
+    },
+    {
+      "start": 77.43,
+      "end": 80.31,
+      "en": "My father-in-law tripped through a plate glass window",
+      "vi": "Cha vợ tôi vấp phải một cửa sổ kính đĩa"
+    },
+    {
+      "start": 80.31,
+      "end": 82.61,
+      "en": "at my wedding last year.",
+      "vi": "ở đám cưới năm ngoái."
+    },
+    {
+      "start": 82.61,
+      "end": 85.11,
+      "en": "All right, let's get it loaded up.",
+      "vi": "Được rồi, lên đạn thôi."
+    },
+    {
+      "start": 85.11,
+      "end": 86.61,
+      "en": "Don't worry, I'm gonna take care of your husband.",
+      "vi": "Đừng lo, tôi sẽ chăm sóc chồng cô."
+    },
+    {
+      "start": 86.61,
+      "end": 88.61,
+      "en": "Don't worry, Jack, we're gonna fall behind you in the car.",
+      "vi": "Đừng lo, Jack, chúng tôi sẽ theo sau anh trong xe."
+    },
+    {
+      "start": 88.61,
+      "end": 92.49,
+      "en": "All right.",
+      "vi": "Được rồi."
+    },
+    {
+      "start": 92.49,
+      "end": 95.49,
+      "en": "I know you were telling the truth about Andy, Greg.",
+      "vi": "Tôi biết anh đã nói sự thật về Andy, Greg."
+    },
+    {
+      "start": 95.49,
+      "end": 97.99,
+      "en": "Really? Yeah.",
+      "vi": "Thật sao?"
+    },
+    {
+      "start": 97.99,
+      "end": 100.49,
+      "en": "The pulse rate on your carotid artery remains steady",
+      "vi": "Nhịp đập của động mạch cảnh vẫn ổn định."
+    },
+    {
+      "start": 100.49,
+      "end": 102.99,
+      "en": "as you pleaded your innocence.",
+      "vi": "như anh đã van xin sự vô tội của mình."
+    },
+    {
+      "start": 102.99,
+      "end": 105.41,
+      "en": "Right, of course.",
+      "vi": "Phải, tất nhiên."
+    },
+    {
+      "start": 105.41,
+      "end": 106.41,
+      "en": "Yeah.",
+      "vi": "Ừ."
+    },
+    {
+      "start": 106.41,
+      "end": 109.41,
+      "en": "It was never going to be Dr. Bob.",
+      "vi": "Sẽ không bao giờ là bác sĩ Bob."
+    },
+    {
+      "start": 109.41,
+      "end": 111.41,
+      "en": "It was you.",
+      "vi": "Đó là anh."
+    },
+    {
+      "start": 111.41,
+      "end": 112.41,
+      "en": "It was always you.",
+      "vi": "Luôn luôn là anh."
+    },
+    {
+      "start": 112.41,
+      "end": 114.41,
+      "en": "You just relax and stay quiet, Mr. Burns.",
+      "vi": "Ông cứ bình tĩnh và im lặng, ông Burns."
+    },
+    {
+      "start": 114.41,
+      "end": 116.41,
+      "en": "Now, I'll see you over there, okay?",
+      "vi": "Bây giờ, tôi sẽ gặp anh ở đó, được chứ?"
+    },
+    {
+      "start": 116.41,
+      "end": 118.41,
+      "en": "Dr. Parker.",
+      "vi": "Bác sĩ Parker."
+    },
+    {
+      "start": 118.41,
+      "end": 119.41,
+      "en": "Why is he cursing at us?",
+      "vi": "Tại sao hắn lại chửi rủa chúng ta?"
+    },
+    {
+      "start": 119.41,
+      "end": 121.41,
+      "en": "Hey, we are trying to help you, sir.",
+      "vi": "Chúng tôi đang cố giúp ông, thưa ông."
+    },
+    {
+      "start": 121.41,
+      "end": 122.41,
+      "en": "What?",
+      "vi": "Cái gì?"
+    },
+    {
+      "start": 122.41,
+      "end": 126.41,
+      "en": "Fucker.",
+      "vi": "Đồ khốn."
+    },
+    {
+      "start": 133.78,
+      "end": 138.68,
+      "en": "One more. One more.",
+      "vi": "Một lần nữa, một lần nữa."
+    },
+    {
+      "start": 148.12,
+      "end": 149.12,
+      "en": "Here.",
+      "vi": "Đây."
+    },
+    {
+      "start": 151.12,
+      "end": 153.12,
+      "en": "This is a very special gift for us.",
+      "vi": "Đây là một món quà rất đặc biệt cho chúng ta."
+    },
+    {
+      "start": 153.12,
+      "end": 155.12,
+      "en": "What is it, Dr. Parker?",
+      "vi": "Gì vậy, bác sĩ Parker?"
+    },
+    {
+      "start": 155.12,
+      "end": 157.12,
+      "en": "I've had that with me my entire life.",
+      "vi": "Tôi đã có nó cả đời rồi."
+    },
+    {
+      "start": 157.12,
+      "end": 161.64,
+      "en": "entire life. It is my own original whoopee cushion. What does it do? Are you kidding",
+      "vi": "Cả cuộc đời."
+    },
+    {
+      "start": 161.64,
+      "end": 170.14,
+      "en": "me? Jack, lift up your leg. Jack, we have to laugh at the stuff that makes us human,",
+      "vi": "Jack, chúng ta phải cười vào những thứ khiến chúng ta là con người."
+    },
+    {
+      "start": 176.54,
+      "end": 180.84,
+      "en": "right? Gas, burps, picking noses. You kids want to pick your noses, it's like your",
+      "vi": "Ga, ợ, móc mũi."
+    },
+    {
+      "start": 180.84,
+      "end": 183.84,
+      "en": "Do it! What? Do it only when it's dry.",
+      "vi": "Làm đi, chỉ khi nào khô thôi."
+    },
+    {
+      "start": 183.84,
+      "end": 184.84,
+      "en": "Don't do a wet one.",
+      "vi": "Đừng làm ướt."
+    },
+    {
+      "start": 184.84,
+      "end": 186.84,
+      "en": "Here, hold on. Take that.",
+      "vi": "Đây, cầm lấy."
+    },
+    {
+      "start": 186.84,
+      "end": 188.84,
+      "en": "What makes life life?",
+      "vi": "Điều gì tạo nên cuộc sống?"
+    },
+    {
+      "start": 188.84,
+      "end": 192.84,
+      "en": "Here, Jack, this is a little something from Bernie and me to you.",
+      "vi": "Đây, Jack, đây là một chút gì đó từ Bernie và tôi với anh."
+    },
+    {
+      "start": 192.84,
+      "end": 194.84,
+      "en": "Oh, how thoughtful. Thank you.",
+      "vi": "Oh, thật chu đáo."
+    },
+    {
+      "start": 194.84,
+      "end": 196.84,
+      "en": "This is very thoughtful, Jack.",
+      "vi": "Chuyện này rất chu đáo, Jack."
+    },
+    {
+      "start": 196.84,
+      "end": 197.84,
+      "en": "What's your idea?",
+      "vi": "Ý tưởng của anh là gì?"
+    },
+    {
+      "start": 197.84,
+      "end": 198.84,
+      "en": "Well, I know.",
+      "vi": "Tôi biết."
+    },
+    {
+      "start": 198.84,
+      "end": 199.84,
+      "en": "What's this?",
+      "vi": "Cái gì đây?"
+    },
+    {
+      "start": 199.84,
+      "end": 202.84,
+      "en": "What is that? That is your own personal yarmulke!",
+      "vi": "Cái gì thế?"
+    },
+    {
+      "start": 202.84,
+      "end": 205.84,
+      "en": "Oh! What are those little Jewish hats?",
+      "vi": "Mấy cái mũ Do Thái nhỏ đó là gì vậy?"
+    },
+    {
+      "start": 205.84,
+      "end": 207.84,
+      "en": "Cute!",
+      "vi": "Dễ thương quá!"
+    },
+    {
+      "start": 207.84,
+      "end": 209.84,
+      "en": "We know that you're into that genealogy stuff,",
+      "vi": "Chúng tôi biết rằng bạn đang ở trong các gia phả,"
+    },
+    {
+      "start": 209.84,
+      "end": 211.84,
+      "en": "So when I was nursing you back to health,",
+      "vi": "Vậy nên khi tôi chăm sóc anh trở lại sức khỏe,"
+    },
+    {
+      "start": 211.84,
+      "end": 213.84,
+      "en": "I took the opportunity when you were taking a nap",
+      "vi": "Anh đã nắm lấy cơ hội khi em đang ngủ."
+    },
+    {
+      "start": 213.84,
+      "end": 215.84,
+      "en": "of snipping a couple of your pubes,",
+      "vi": "Tôi đã cắt vài cái lông của anh,"
+    },
+    {
+      "start": 215.84,
+      "end": 218.84,
+      "en": "and I sent it to one of those DNA testing sites.",
+      "vi": "Và tôi đã gửi nó đến một trong những trang thử DNA đó."
+    },
+    {
+      "start": 218.84,
+      "end": 219.84,
+      "en": "You did what?",
+      "vi": "Anh đã làm gì?"
+    },
+    {
+      "start": 219.84,
+      "end": 221.84,
+      "en": "We thought it would be fun to trace your lineage",
+      "vi": "Chúng tôi nghĩ sẽ rất vui nếu lần theo dòng dõi của anh."
+    },
+    {
+      "start": 221.84,
+      "end": 222.84,
+      "en": "all the way back.",
+      "vi": "Tất cả quay trở lại."
+    },
+    {
+      "start": 222.84,
+      "end": 224.84,
+      "en": "Yes, and it turns out, Jack T. Burns,",
+      "vi": "Phải, và hóa ra, Jack T. Burns,"
+    },
+    {
+      "start": 224.84,
+      "end": 227.84,
+      "en": "that you are one 23rd Israelite.",
+      "vi": "rằng bạn là một người Y - sơ - ra - ên thứ 23."
+    },
+    {
+      "start": 227.84,
+      "end": 229.84,
+      "en": "Welcome to the tribe, Jack.",
+      "vi": "Chào mừng đến với bộ lạc, Jack."
+    },
+    {
+      "start": 229.84,
+      "end": 231.84,
+      "en": "While I dispute the findings, I appreciate the gesture.",
+      "vi": "Trong khi tôi tranh cãi về các phát hiện, tôi đánh giá cao cử chỉ đó."
+    },
+    {
+      "start": 231.84,
+      "end": 233.84,
+      "en": "Thank you, Bernard, Roz.",
+      "vi": "Cảm ơn, Bernard, Roz."
+    },
+    {
+      "start": 233.84,
+      "end": 234.84,
+      "en": "You're welcome, Yakov.",
+      "vi": "Không có chi, Yakov."
+    },
+    {
+      "start": 234.84,
+      "end": 235.84,
+      "en": "Your Hebrew name.",
+      "vi": "Tên Do Thái của anh."
+    },
+    {
+      "start": 235.84,
+      "end": 236.84,
+      "en": "Yakov. Yakov.",
+      "vi": "Yakov."
+    },
+    {
+      "start": 236.84,
+      "end": 237.84,
+      "en": "Yakov.",
+      "vi": "Yakov."
+    },
+    {
+      "start": 237.84,
+      "end": 238.84,
+      "en": "Yakov.",
+      "vi": "Yakov."
+    },
+    {
+      "start": 238.84,
+      "end": 244.84,
+      "en": "Well, listen, Greg, we're in your home and you're in charge here, so why don't you lead us in a toast?",
+      "vi": "Nghe này, Greg, chúng tôi đang ở nhà anh và anh phụ trách ở đây, vậy sao anh không dẫn chúng tôi đi nâng ly?"
+    },
+    {
+      "start": 244.84,
+      "end": 245.84,
+      "en": "Right.",
+      "vi": "Phải."
+    },
+    {
+      "start": 245.84,
+      "end": 252.84,
+      "en": "Honestly, Jack, I have no desire to try and sound like I am in any way in charge of anything in this house.",
+      "vi": "Thành thật mà nói, Jack, tôi không muốn cố gắng và nói như thể tôi đang nắm giữ bất cứ thứ gì trong căn nhà này."
+    },
+    {
+      "start": 252.84,
+      "end": 260.84,
+      "en": "But I do love our family very, very much and I'm really happy that we can all be here together for the weekend.",
+      "vi": "Nhưng tôi thực sự yêu gia đình chúng tôi rất, rất nhiều và tôi thực sự hạnh phúc rằng chúng tôi có thể ở đây cùng nhau cho cuối tuần."
+    },
+    {
+      "start": 260.84,
+      "end": 265.84,
+      "en": "Then we'll part ways and you guys will return to your homes in your own respective states. Cheers.",
+      "vi": "Sau đó chúng tôi sẽ chia tay và các bạn sẽ trở về nhà của mình trong chính bang của các bạn."
+    },
+    {
+      "start": 265.84,
+      "end": 266.84,
+      "en": "Cheers.",
+      "vi": "Cạn ly."
+    },
+    {
+      "start": 266.84,
+      "end": 267.34,
+      "en": "Cheers!",
+      "vi": "Cạn ly!"
+    },
+    {
+      "start": 267.34,
+      "end": 267.84,
+      "en": "Cheers!",
+      "vi": "Cạn ly!"
+    },
+    {
+      "start": 267.84,
+      "end": 271.18,
+      "en": "Actually, sweetheart, your dad and I have a little-",
+      "vi": "Thật ra, con yêu, bố và mẹ có một chút..."
+    },
+    {
+      "start": 271.18,
+      "end": 273.18,
+      "en": "Gaylord, we're moving to Chicago.",
+      "vi": "Gaylord, chúng tôi sẽ chuyển đến Chicago."
+    },
+    {
+      "start": 274.18,
+      "end": 274.68,
+      "en": "Ha!",
+      "vi": "Ha!"
+    },
+    {
+      "start": 274.68,
+      "end": 276.68,
+      "en": "No, we're serious. We sold Fokker Isle.",
+      "vi": "Không, chúng tôi nghiêm túc đấy, chúng tôi đã bán Đảo Fokker."
+    },
+    {
+      "start": 276.68,
+      "end": 279.68,
+      "en": "We just bought the house. Two doors down. Isn't that great?",
+      "vi": "Chúng ta vừa mua căn nhà, cách 2 cánh cửa, phải không?"
+    },
+    {
+      "start": 279.68,
+      "end": 280.68,
+      "en": "No, that's not great.",
+      "vi": "Không, không hay đâu."
+    },
+    {
+      "start": 280.68,
+      "end": 282.68,
+      "en": "I don't know. If they're moving here, then we're moving here.",
+      "vi": "Tôi không biết, nếu họ chuyển đến đây, thì chúng ta sẽ chuyển đến đây."
+    },
+    {
+      "start": 282.68,
+      "end": 284.18,
+      "en": "Good! We'll live together!",
+      "vi": "Tốt, chúng ta sẽ sống cùng nhau."
+    },
+    {
+      "start": 284.18,
+      "end": 285.18,
+      "en": "I know we should discuss-",
+      "vi": "Tôi biết chúng ta nên bàn bạc..."
+    },
+    {
+      "start": 285.18,
+      "end": 285.68,
+      "en": "Happy family!",
+      "vi": "Gia đình hạnh phúc!"
+    },
+    {
+      "start": 285.68,
+      "end": 286.18,
+      "en": "No!",
+      "vi": "Không!"
+    },
+    {
+      "start": 286.18,
+      "end": 286.68,
+      "en": "You're not-",
+      "vi": "Anh không..."
+    },
+    {
+      "start": 286.68,
+      "end": 289.18,
+      "en": "No, Jack, nobody's moving because nobody's moving, right?",
+      "vi": "Không, Jack, không ai di chuyển vì không ai di chuyển, phải không?"
+    },
+    {
+      "start": 289.18,
+      "end": 292.18,
+      "en": "How else are the kids gonna be Fokkerized if we don't live here?",
+      "vi": "Còn cách nào khác để bọn trẻ bị tiêu diệt nếu chúng ta không sống ở đây?"
+    },
+    {
+      "start": 292.18,
+      "end": 292.68,
+      "en": "No.",
+      "vi": "Không."
+    }
+  ]
+}

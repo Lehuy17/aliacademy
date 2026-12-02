@@ -1,5 +1,5 @@
 {
-  "version": 47,
+  "version": 48,
   "movies": [
     {
       "id": "spiderman-nwh-2021-doing-this-long-time",
@@ -887,6 +887,36 @@
         "url": "./media/family-guy-s20e07-peter-pitching-machine/video.mp4"
       },
       "captions": "./captions/family-guy-s20e07-peter-pitching-machine.json",
+      "subtitleStatus": "machine_transcript_bilingual_unreviewed",
+      "presentation": {
+        "hideSourceLink": true,
+        "background": "film-blur",
+        "layout": "video-left-captions-right"
+      },
+      "qa": {
+        "stage": "public_preview_pending_editorial_review",
+        "rightsConfirmed": false,
+        "englishReviewed": false,
+        "vietnameseReviewed": false,
+        "timingsReviewed": false,
+        "desktopMobileTested": false,
+        "approvedAt": "",
+        "videoTechnicalChecked": true
+      }
+    },
+    {
+      "id": "little-fockers-2010-youre-the-gregfocker",
+      "title": "“You’re the Gregfocker” | LITTLE FOCKERS (2010)",
+      "category": "PHIM SONG NGỮ · LITTLE FOCKERS",
+      "description": "Trích đoạn You’re the Gregfocker trong bộ phim Little Fockers (2010).",
+      "duration": "04:53",
+      "durationSeconds": 292.781,
+      "poster": "./media/little-fockers-2010-youre-the-gregfocker/poster.jpg",
+      "source": {
+        "type": "url",
+        "url": "./media/little-fockers-2010-youre-the-gregfocker/video.mp4"
+      },
+      "captions": "./captions/little-fockers-2010-youre-the-gregfocker.json",
       "subtitleStatus": "machine_transcript_bilingual_unreviewed",
       "presentation": {
         "hideSourceLink": true,
