@@ -1,5 +1,5 @@
 {
-  "version": 46,
+  "version": 47,
   "movies": [
     {
       "id": "spiderman-nwh-2021-doing-this-long-time",
@@ -857,6 +857,36 @@
         "url": "./media/knives-out-2019-ransoms-out-of-the-will/video.mp4"
       },
       "captions": "./captions/knives-out-2019-ransoms-out-of-the-will.json",
+      "subtitleStatus": "machine_transcript_bilingual_unreviewed",
+      "presentation": {
+        "hideSourceLink": true,
+        "background": "film-blur",
+        "layout": "video-left-captions-right"
+      },
+      "qa": {
+        "stage": "public_preview_pending_editorial_review",
+        "rightsConfirmed": false,
+        "englishReviewed": false,
+        "vietnameseReviewed": false,
+        "timingsReviewed": false,
+        "desktopMobileTested": false,
+        "approvedAt": "",
+        "videoTechnicalChecked": true
+      }
+    },
+    {
+      "id": "family-guy-s20e07-peter-pitching-machine",
+      "title": "Peter Gets a Pitching Machine – FAMILY GUY S20E07",
+      "category": "PHIM SONG NGỮ · FAMILY GUY",
+      "description": "Trích đoạn Peter có một chiếc máy ném bóng trong Family Guy, mùa 20, tập 7.",
+      "duration": "13:15",
+      "durationSeconds": 795.076,
+      "poster": "./media/family-guy-s20e07-peter-pitching-machine/poster.jpg",
+      "source": {
+        "type": "url",
+        "url": "./media/family-guy-s20e07-peter-pitching-machine/video.mp4"
+      },
+      "captions": "./captions/family-guy-s20e07-peter-pitching-machine.json",
       "subtitleStatus": "machine_transcript_bilingual_unreviewed",
       "presentation": {
         "hideSourceLink": true,

@@ -1,0 +1,1172 @@
+{
+  "movieId": "family-guy-s20e07-peter-pitching-machine",
+  "duration": 795.076,
+  "status": "machine_transcript_bilingual_unreviewed",
+  "source": "Speech recognition from the user-supplied clip with Whisper small.en; offline automatic Vietnamese translation (Helsinki-NLP/opus-mt-en-vi). Requires human review.",
+  "cues": [
+    {
+      "start": 0.11,
+      "end": 4.63,
+      "en": "Hi, I'm a 15 year old wild card. Well, let's get your gun already",
+      "vi": "Chào, tôi 15 tuổi rồi."
+    },
+    {
+      "start": 5.35,
+      "end": 13.85,
+      "en": "That's my new pitching machine Lois and look it can turn our car into a silly tank watch me nail Cleveland",
+      "vi": "Đó là máy ném bóng mới của tôi Lois và nhìn nó có thể biến xe của chúng tôi thành một chiếc xe tăng ngớ ngẩn xem tôi đóng đinh Cleveland"
+    },
+    {
+      "start": 23.25,
+      "end": 29.49,
+      "en": "All right Chris time for your old man to teach you how to swing a bet but I've been playing literally since I was seven",
+      "vi": "Được rồi Chris, đến lúc bố cậu dạy cậu cách cá cược nhưng tớ đã chơi theo nghĩa đen từ khi tớ 7 tuổi."
+    },
+    {
+      "start": 29.49,
+      "end": 30.41,
+      "en": "Oh, that's all right",
+      "vi": "Oh, không sao đâu."
+    },
+    {
+      "start": 30.41,
+      "end": 36.01,
+      "en": "After all, this is about father-son bonding and not about hitting you in the nuts to get on America's funniest home videos",
+      "vi": "Sau tất cả, đây là về sự gắn bó giữa cha và con trai và không phải về đánh bạn trong hạt để nhận được vào các video nhà vui nhộn nhất nước Mỹ"
+    },
+    {
+      "start": 36.01,
+      "end": 39.21,
+      "en": "Wait, why are you pointing the pitching machine at my crotch?",
+      "vi": "Chờ đã, tại sao anh lại chĩa cái máy ném bóng vào háng tôi?"
+    },
+    {
+      "start": 39.21,
+      "end": 40.21,
+      "en": "Hey!",
+      "vi": "Này!"
+    },
+    {
+      "start": 40.21,
+      "end": 46.97,
+      "en": "C'mon, Chris, you and me up there at AFV in boxy six-button suits, the kings of 1991, just",
+      "vi": "Thôi nào Chris, anh và tôi ở AFV trong bộ đồ 6 nút, các vị vua năm 1991,"
+    },
+    {
+      "start": 46.97,
+      "end": 48.37,
+      "en": "for one night.",
+      "vi": "trong một đêm."
+    },
+    {
+      "start": 48.37,
+      "end": 54.77,
+      "en": "Or will it be two balls, one strike, submitted by Peter Griffin of Cohog, Rhode Island?",
+      "vi": "Hay sẽ là hai quả bóng, một cú đánh, do Peter Griffin của Cohog, Rhode Island?"
+    },
+    {
+      "start": 54.77,
+      "end": 62.61,
+      "en": "And the winner is Fainting Groom, sent in by Kevin and Lisa Tarzinski of Berkeley, Michigan.",
+      "vi": "Và người thắng cuộc là Faining Groom, được gửi đến bởi Kevin và Lisa Tarzinski ở Berkeley, Michigan."
+    },
+    {
+      "start": 62.61,
+      "end": 68.13,
+      "en": "But it turns out the real Dianetics was the friends he made along the way.",
+      "vi": "Nhưng hóa ra Dianetics thật sự là những người bạn mà ông đã kết bạn trên đường đi."
+    },
+    {
+      "start": 68.13,
+      "end": 75.74,
+      "en": "Stand back. The pitching machine is the only plumber we'll need.",
+      "vi": "Cỗ máy ném bóng là thợ sửa ống nước duy nhất chúng ta cần."
+    },
+    {
+      "start": 75.74,
+      "end": 82.34,
+      "en": "It was Meredith, your old nanny.",
+      "vi": "Đó là Meredith, vú em cũ của anh."
+    },
+    {
+      "start": 97.62,
+      "end": 100.62,
+      "en": "Meredith? Oh, I loved that woman.",
+      "vi": "Oh, tôi yêu người phụ nữ đó."
+    },
+    {
+      "start": 100.62,
+      "end": 102.62,
+      "en": "I was so sad when she quit.",
+      "vi": "Tôi đã rất buồn khi cô ấy bỏ cuộc."
+    },
+    {
+      "start": 102.62,
+      "end": 104.62,
+      "en": "Wow, Lois, you were lucky to have a nanny.",
+      "vi": "Wow, Lois, cô thật may mắn khi có người trông trẻ."
+    },
+    {
+      "start": 104.62,
+      "end": 108.62,
+      "en": "My mom just left me with a radio possessed by the former owner of our home.",
+      "vi": "Mẹ tôi vừa để lại cho tôi một cái radio sở hữu bởi chủ sở hữu cũ của nhà chúng tôi."
+    },
+    {
+      "start": 108.62,
+      "end": 110.62,
+      "en": "Can I have a snack?",
+      "vi": "Cho tôi một bữa ăn nhẹ được không?"
+    },
+    {
+      "start": 110.62,
+      "end": 113.62,
+      "en": "You are sitting where I died.",
+      "vi": "Anh đang ngồi chỗ tôi chết."
+    },
+    {
+      "start": 113.62,
+      "end": 115.62,
+      "en": "Why are you even going, Daddy?",
+      "vi": "Tại sao bố lại đi?"
+    },
+    {
+      "start": 115.62,
+      "end": 119.62,
+      "en": "People always want the richest person they ever worked for to attend their funeral.",
+      "vi": "Người ta luôn muốn người giàu nhất mà họ từng làm việc để dự đám tang của họ."
+    },
+    {
+      "start": 119.62,
+      "end": 124.74,
+      "en": "They ever worked for to attend their funeral. They'll be like oh my god a rich person. I guess it's okay",
+      "vi": "Họ đã từng làm việc để dự tang lễ của họ."
+    },
+    {
+      "start": 124.74,
+      "end": 131.58,
+      "en": "He's talking on his phone kids. They're staying, but they love funerals Peter enough daddy. I'm coming with you",
+      "vi": "Nó đang nói chuyện điện thoại với con nó. nhưng chúng thích đám tang Peter đủ rồi bố ơi."
+    },
+    {
+      "start": 132.18,
+      "end": 136.8,
+      "en": "Fine ass gas or grass. No one rides free. I guess gas",
+      "vi": "Không ai được đi miễn phí, tôi đoán là xăng."
+    },
+    {
+      "start": 137.06,
+      "end": 142.14,
+      "en": "That's what all the prudes say did you know this house is so large. There's a 12-second echo",
+      "vi": "Đó là những gì tất cả các prudes nói bạn có biết rằng ngôi nhà này là rất lớn. có một tiếng vọng 12 giây"
+    },
+    {
+      "start": 142.18,
+      "end": 148.22,
+      "en": "What are you talking about the acoustics are such that it takes the human voice 12 seconds to bounce back as an echo",
+      "vi": "Bạn đang nói gì về âm thanh như vậy cần đến 12 giây tiếng nói của con người để phản xạ trở lại như một tiếng vang"
+    },
+    {
+      "start": 148.22,
+      "end": 150.22,
+      "en": "That's ridiculous. Not even the Grand Canyon has a-",
+      "vi": "Thật lố bịch, ngay cả Grand Canyon cũng không có..."
+    },
+    {
+      "start": 150.22,
+      "end": 153.22,
+      "en": "You know this house is so large, there's a twelve-second echo.",
+      "vi": "Bạn biết ngôi nhà này quá lớn, có tiếng vọng 12 giây."
+    },
+    {
+      "start": 153.22,
+      "end": 154.22,
+      "en": "Ridiculous, huh?",
+      "vi": "Thật nực cười, hả?"
+    },
+    {
+      "start": 154.22,
+      "end": 155.22,
+      "en": "Okay, I'm hearing it now.",
+      "vi": "Được rồi, tôi đang nghe đây."
+    },
+    {
+      "start": 155.22,
+      "end": 161.22,
+      "en": "Well, next time maybe don't doubt me when I tell you the acoustics are such, that it takes twelve seconds for the human voice to travel.",
+      "vi": "Lần tới có lẽ đừng nghi ngờ tôi khi tôi nói với bạn rằng âm thanh là như vậy, rằng phải mất 12 giây để giọng nói con người đi du lịch."
+    },
+    {
+      "start": 161.22,
+      "end": 163.22,
+      "en": "I think we should hang some blankets in the hallway.",
+      "vi": "Tôi nghĩ chúng ta nên treo vài cái chăn ở hành lang."
+    },
+    {
+      "start": 163.22,
+      "end": 164.22,
+      "en": "Ridiculous, huh?",
+      "vi": "Thật nực cười, hả?"
+    },
+    {
+      "start": 164.22,
+      "end": 165.22,
+      "en": "Okay, I'm hearing it now.",
+      "vi": "Được rồi, tôi đang nghe đây."
+    },
+    {
+      "start": 165.22,
+      "end": 167.22,
+      "en": "Guys, I had a great idea-",
+      "vi": "Mọi người, tôi có một ý tưởng tuyệt vời..."
+    },
+    {
+      "start": 168.22,
+      "end": 172.22,
+      "en": "That's weird. That fart was from yesterday. Great idea, Peter!",
+      "vi": "Thật kỳ lạ, cái rắm đó là từ hôm qua ý tưởng hay đấy, Peter!"
+    },
+    {
+      "start": 172.22,
+      "end": 176.22,
+      "en": "Listen, I was thinking, what if we made some extra cash by turning this place into a hotel?",
+      "vi": "Nghe này, tôi đang nghĩ, nếu chúng ta kiếm thêm tiền bằng cách biến nơi này thành khách sạn thì sao?"
+    },
+    {
+      "start": 176.22,
+      "end": 181.22,
+      "en": "a hotel great idea Peter awesome we're all in now if you'll excuse me I have to",
+      "vi": "Một ý tưởng tuyệt vời của khách sạn mà Peter tuyệt vời tất cả chúng ta đang ở bây giờ nếu bạn sẽ tha thứ cho tôi phải"
+    },
+    {
+      "start": 181.22,
+      "end": 185.22,
+      "en": "go apologize to the hotel towels for what's about to happen to him men",
+      "vi": "Đi xin lỗi khách sạn khăn tắm vì những gì sắp xảy ra với anh ta đàn ông"
+    },
+    {
+      "start": 185.22,
+      "end": 189.94,
+      "en": "tonight you will have one last night of peace I won't lie to you a hotel guest",
+      "vi": "Tối nay anh sẽ có một đêm yên bình cuối cùng. Tôi sẽ không nói dối anh đâu."
+    },
+    {
+      "start": 189.94,
+      "end": 194.38,
+      "en": "has no regard for your life that means some of you will not be coming back those",
+      "vi": "không quan tâm đến cuộc sống của bạn có nghĩa là một số trong các bạn sẽ không trở lại những người"
+    },
+    {
+      "start": 194.38,
+      "end": 198.74,
+      "en": "who do will never be one color again now here are your assignments Anderson",
+      "vi": "Những người sẽ không bao giờ được một màu một lần nữa bây giờ là nhiệm vụ của bạn Anderson"
+    },
+    {
+      "start": 198.74,
+      "end": 203.3,
+      "en": "your late-night vomit Russell you'll be in the ladies room",
+      "vi": "Em sẽ ở trong phòng vệ sinh nữ."
+    },
+    {
+      "start": 203.3,
+      "end": 205.1,
+      "en": "All right, knock it off, Addie's.",
+      "vi": "Được rồi, thôi đi, Addie."
+    },
+    {
+      "start": 205.1,
+      "end": 207.26,
+      "en": "Edwards, you're gonna be folded into a monkey",
+      "vi": "Edwards, anh sẽ bị gập lại thành một con khỉ."
+    },
+    {
+      "start": 207.26,
+      "end": 208.94,
+      "en": "at the foot of the bed and then sh**ed on.",
+      "vi": "Ở dưới chân giường và sau đó sh**ed trên."
+    },
+    {
+      "start": 208.94,
+      "end": 210.6,
+      "en": "Look at Edwards. He's into it.",
+      "vi": "Nhìn Edwards kìa."
+    },
+    {
+      "start": 210.6,
+      "end": 212.18,
+      "en": "Ooh.",
+      "vi": "Ooh."
+    },
+    {
+      "start": 212.18,
+      "end": 214.48,
+      "en": "Addie's.",
+      "vi": "Của Addie."
+    },
+    {
+      "start": 214.48,
+      "end": 217.32,
+      "en": "Well, it'll be nice to have a little road trip together.",
+      "vi": "Thật tuyệt khi có một chuyến du lịch nhỏ cùng nhau."
+    },
+    {
+      "start": 217.32,
+      "end": 219.64,
+      "en": "Yeah, we never had a lot of Daddy-Daughter time",
+      "vi": "Yeah, chúng tôi chưa bao giờ có nhiều thời gian của Daddy-Daughter"
+    },
+    {
+      "start": 219.64,
+      "end": 221.98,
+      "en": "when I was young. You were always so busy.",
+      "vi": "Khi tôi còn trẻ, cô lúc nào cũng bận rộn."
+    },
+    {
+      "start": 221.98,
+      "end": 225.52,
+      "en": "Not now, kitten.",
+      "vi": "Không phải bây giờ, mèo con."
+    },
+    {
+      "start": 225.52,
+      "end": 227.02,
+      "en": "Lois, what's wrong?",
+      "vi": "Lois, có chuyện gì vậy?"
+    },
+    {
+      "start": 227.02,
+      "end": 229.82,
+      "en": "All the kids at school said I'm mad TV funny",
+      "vi": "Tất cả những đứa trẻ ở trường đều nói tôi là người vui tính trên TV."
+    },
+    {
+      "start": 229.82,
+      "end": 231.56,
+      "en": "and not SNL funny.",
+      "vi": "và không hài hước chút nào."
+    },
+    {
+      "start": 231.56,
+      "end": 234.7,
+      "en": "Oh, Lois, kids can be so mean.",
+      "vi": "Ôi, Lois, bọn trẻ có thể xấu xa lắm."
+    },
+    {
+      "start": 234.7,
+      "end": 237.8,
+      "en": "Have you ever heard the story of the ugly duckling?",
+      "vi": "Anh đã bao giờ nghe câu chuyện về con vịt xấu xí chưa?"
+    },
+    {
+      "start": 237.8,
+      "end": 238.8,
+      "en": "No.",
+      "vi": "Không."
+    },
+    {
+      "start": 238.8,
+      "end": 244.3,
+      "en": "Well, there once was a young duckling who had a hard time fitting in, just like you.",
+      "vi": "À, có một con vịt con đã có một khoảng thời gian khó khăn, giống như anh."
+    },
+    {
+      "start": 244.3,
+      "end": 249.6,
+      "en": "And one day, that duckling went off to college and created a website to rate women.",
+      "vi": "Và một ngày, con vịt con đó đi học đại học và tạo ra một trang web để đánh giá phụ nữ."
+    },
+    {
+      "start": 249.6,
+      "end": 254.9,
+      "en": "Then he made a hundred billion dollars and mined user data to rig an election.",
+      "vi": "Sau đó ông ta tạo ra 100 tỉ đô la và các dữ liệu người dùng khai thác để dàn xếp một cuộc bầu cử."
+    },
+    {
+      "start": 254.9,
+      "end": 259.2,
+      "en": "Wow, so am I also gonna be a billionaire making websites?",
+      "vi": "Wow, vậy tôi cũng sẽ là tỷ phú làm trang web à?"
+    },
+    {
+      "start": 259.2,
+      "end": 264.3,
+      "en": "No, but you'll use his site to post pictures of wine and passive-aggressively body shame",
+      "vi": "Không, nhưng anh sẽ dùng trang web của anh ta để đăng hình ảnh của rượu vang và sự xấu hổ của cơ thể một cách thụ động."
+    },
+    {
+      "start": 264.3,
+      "end": 269.88,
+      "en": "other moms all right for this hotel operation to work we all got to pull our",
+      "vi": "Những bà mẹ khác cũng được cho phép hoạt động trong khách sạn này để làm việc tất cả chúng ta phải kéo của chúng ta"
+    },
+    {
+      "start": 269.88,
+      "end": 274.14,
+      "en": "weight around here Chris you'll be the affable but dim bellhop when you say",
+      "vi": "cân nặng xung quanh đây Chris bạn sẽ là người chịu trách nhiệm nhưng bellhop mờ khi bạn nói"
+    },
+    {
+      "start": 274.14,
+      "end": 279.14,
+      "en": "help those people with their bags I'll ask how high Brian you'll tend the bar",
+      "vi": "Giúp những người mang túi xách của họ tôi sẽ hỏi Brian cao bao nhiêu bạn sẽ quản lý quầy bar"
+    },
+    {
+      "start": 279.14,
+      "end": 283.74,
+      "en": "and dole out snappy tidbits of advice all right stopped by Brian's bar for",
+      "vi": "Và làm cho nhanh chóng tidbit lời khuyên tất cả các quyền dừng lại bởi quán bar của Brian cho"
+    },
+    {
+      "start": 283.74,
+      "end": 289.26,
+      "en": "some drinks thinks and winks oh he can we can pitch on it Meg you'll handle all",
+      "vi": "Một số thức uống suy nghĩ và nháy mắt oh ông có thể chúng tôi có thể ném vào nó Meg bạn sẽ xử lý tất cả"
+    },
+    {
+      "start": 289.26,
+      "end": 292.8,
+      "en": "the dishwashing floor scrubbing laundry and anything else that involves breathing",
+      "vi": "sàn nhà rửa chén và bất cứ thứ gì liên quan đến việc hít thở"
+    },
+    {
+      "start": 292.8,
+      "end": 297.6,
+      "en": "in chemicals and I'll be the concierge astutely learning everything there is to know about our",
+      "vi": "trong hóa chất và tôi sẽ là người quản lý tích cực học tất cả mọi thứ về chúng tôi"
+    },
+    {
+      "start": 297.6,
+      "end": 303.84,
+      "en": "guests that will be my one task well that and looking out for Dunstan's what Dunstan's they'll",
+      "vi": "Những vị khách đó sẽ là nhiệm vụ duy nhất của tôi và sẽ chăm sóc cho Dunstan."
+    },
+    {
+      "start": 303.84,
+      "end": 312.34,
+      "en": "check in they'll check right in ah and here come our guests now first to arrive is tom tucker here",
+      "vi": "Họ sẽ kiểm tra ngay đây và đây là khách của chúng ta trước tiên đến là Tom hocker ở đây"
+    },
+    {
+      "start": 319.33,
+      "end": 325.01,
+      "en": "to celebrate the anniversary of his divorce with his annual bender dr hardman and his overbearing",
+      "vi": "Để kỷ niệm ngày ly dị của mình với Dr. Dr. hardman hàng năm của mình và sự độc đoán của mình"
+    },
+    {
+      "start": 325.01,
+      "end": 329.53,
+      "en": "mother, they never travel apart. If he could just meet the right woman, he'd find the independence",
+      "vi": "Mẹ à, họ không bao giờ đi xa."
+    },
+    {
+      "start": 329.53,
+      "end": 338.03,
+      "en": "he needs. Ah, Principal Sheppard, newly single, lost half the school in the divorce. The librarian,",
+      "vi": "Hiệu trưởng Sheppard, mới độc thân, đã mất một nửa trường học trong vụ li dị."
+    },
+    {
+      "start": 340.15,
+      "end": 344.97,
+      "en": "never married, adult Disney woman. First kiss was with a boy at theater camp who would one",
+      "vi": "Nụ hôn đầu tiên là với một chàng trai ở trại hát."
+    },
+    {
+      "start": 344.97,
+      "end": 350.03,
+      "en": "day get beaten up by David Hyde Pierce for being too fancy. I say, Brian, do you know",
+      "vi": "Một ngày bị David Hyde Pierce đánh vì quá sang trọng."
+    },
+    {
+      "start": 350.03,
+      "end": 354.27,
+      "en": "what these guests need? First to arrive is Tom Tucker, here to celebrate the anniversary",
+      "vi": "Đầu tiên đến đây là Tom Tucker, để kỷ niệm ngày cưới."
+    },
+    {
+      "start": 354.27,
+      "end": 356.27,
+      "en": "Damn it. I guess the blanket fell down.",
+      "vi": "Chết tiệt, tôi đoán là cái chăn đã rơi xuống."
+    },
+    {
+      "start": 356.27,
+      "end": 358.27,
+      "en": "Well, I've got 12 seconds.",
+      "vi": "Tôi có 12 giây."
+    },
+    {
+      "start": 358.27,
+      "end": 361.27,
+      "en": "What these guests need is someone to arrange a little romance in their lives.",
+      "vi": "Những gì những vị khách này cần là một ai đó sắp xếp một chút lãng mạn trong cuộc sống của họ."
+    },
+    {
+      "start": 361.27,
+      "end": 363.27,
+      "en": "And I'm the perfect man for the job.",
+      "vi": "Và tôi là người hoàn hảo cho công việc này."
+    },
+    {
+      "start": 363.27,
+      "end": 365.27,
+      "en": "After all, I do all of Kevin Spacey's matchmaking.",
+      "vi": "Sau tất cả, tôi làm tất cả việc mai mối của Kevin Spacey."
+    },
+    {
+      "start": 365.27,
+      "end": 369.27,
+      "en": "So you're not interested in having sex with Kevin Spacey.",
+      "vi": "Vậy là anh không hứng thú làm tình với Kevin Spacey."
+    },
+    {
+      "start": 369.27,
+      "end": 372.27,
+      "en": "Oh, good. Kevin's going to love that.",
+      "vi": "Kevin sẽ thích lắm đây."
+    },
+    {
+      "start": 372.27,
+      "end": 374.27,
+      "en": "Hey, you know anything about podcasts?",
+      "vi": "Này, anh có biết gì về boardcasts không?"
+    },
+    {
+      "start": 374.27,
+      "end": 376.27,
+      "en": "I've been getting into podcasts.",
+      "vi": "Tôi đã vào trại lính."
+    },
+    {
+      "start": 376.27,
+      "end": 378.27,
+      "en": "That's great. I love podcasts.",
+      "vi": "Tuyệt lắm, tôi thích nhạc boardcast."
+    },
+    {
+      "start": 378.27,
+      "end": 380.27,
+      "en": "Which ones are you listening to?",
+      "vi": "Anh đang nghe cái nào vậy?"
+    },
+    {
+      "start": 380.27,
+      "end": 382.27,
+      "en": "I really like this one called Serial.",
+      "vi": "Tôi thực sự thích cái này gọi là hàng loạt."
+    },
+    {
+      "start": 384.27,
+      "end": 392.77,
+      "en": "That was Cornflakes. Or was it? The answer, at the bottom of the bowl, isn't always what you expect. I'm Sarah Koenig, and this is Shuriel.",
+      "vi": "Câu trả lời nằm ở đáy chén, không phải lúc nào anh cũng mong đợi. và đây là Shuriel."
+    },
+    {
+      "start": 398.27,
+      "end": 404.27,
+      "en": "Dad, dad, I think I mixed up Mayor West's bag with Bruce and Jeffrey's.",
+      "vi": "Bố, bố, con nghĩ là con đã trộn cái túi của thị trưởng West với túi của Bruce và Jeffrey."
+    },
+    {
+      "start": 404.27,
+      "end": 412.77,
+      "en": "Leather chaps, fattle, bullwhip, rope, sheriff's badges, fattle bags, fattle soap, fancy boots.",
+      "vi": "Áo khoác, áo khoác, dây thừng, huy hiệu cảnh sát trưởng, túi xách, xà phòng, đôi giày đẹp."
+    },
+    {
+      "start": 415.27,
+      "end": 420.02,
+      "en": "Yep, this is mine.",
+      "vi": "Phải, cái này là của tôi."
+    },
+    {
+      "start": 420.02,
+      "end": 423.02,
+      "en": "These are gonna go straight to my thighs.",
+      "vi": "Cái này sẽ đi thẳng vào đùi tôi."
+    },
+    {
+      "start": 423.02,
+      "end": 428.68,
+      "en": "Now if only I could find a man to do the same.",
+      "vi": "Bây giờ nếu chỉ cần tôi có thể tìm được một người đàn ông để làm tương tự."
+    },
+    {
+      "start": 428.68,
+      "end": 432.7,
+      "en": "We sure are a little...",
+      "vi": "Chúng tôi chắc chắn là có chút..."
+    },
+    {
+      "start": 432.7,
+      "end": 434.7,
+      "en": "Sure a little try!",
+      "vi": "Chắc chắn là một chút cố gắng!"
+    },
+    {
+      "start": 434.7,
+      "end": 443.07,
+      "en": "Okay, remain calm. I've done this before.",
+      "vi": "Được rồi, bình tĩnh, tôi đã từng làm chuyện này rồi."
+    },
+    {
+      "start": 443.07,
+      "end": 445.07,
+      "en": "Stop, drop, and roll.",
+      "vi": "Dừng lại, thả xuống và lăn đi."
+    },
+    {
+      "start": 445.07,
+      "end": 448.8,
+      "en": "No, no, wait. No, wait. I know this.",
+      "vi": "Không, không, đợi đã, tôi biết mà."
+    },
+    {
+      "start": 448.8,
+      "end": 450.8,
+      "en": "Okay, remember your medical training.",
+      "vi": "Được rồi, nhớ huấn luyện y tế của anh."
+    },
+    {
+      "start": 450.8,
+      "end": 453.8,
+      "en": "If a patient chokes on food, do the tummy-squeezy move.",
+      "vi": "Nếu bệnh nhân bị ngạt thở vì thức ăn, thì hãy di chuyển bụng."
+    },
+    {
+      "start": 453.8,
+      "end": 454.8,
+      "en": "Yeah, that's it.",
+      "vi": "Phải, đúng rồi."
+    },
+    {
+      "start": 454.8,
+      "end": 458.3,
+      "en": "Saved my life!",
+      "vi": "Cứu mạng tôi!"
+    },
+    {
+      "start": 463.48,
+      "end": 465.48,
+      "en": "How can I ever repay you?",
+      "vi": "Làm sao tôi có thể trả ơn cho anh?"
+    },
+    {
+      "start": 465.48,
+      "end": 470.4,
+      "en": "Money?",
+      "vi": "Tiền?"
+    },
+    {
+      "start": 470.4,
+      "end": 474.4,
+      "en": "May I have... May I have your attention, please?",
+      "vi": "Tôi có thể... xin mọi người chú ý được không?"
+    },
+    {
+      "start": 474.4,
+      "end": 476.4,
+      "en": "I believe you dropped this.",
+      "vi": "Tôi tin là anh đã làm rơi cái này."
+    },
+    {
+      "start": 476.4,
+      "end": 481.4,
+      "en": "this? The blueberries are still intact.",
+      "vi": "Mấy quả việt quất vẫn còn nguyên."
+    },
+    {
+      "start": 481.4,
+      "end": 484.36,
+      "en": "Shame to let something so sweet go to waste.",
+      "vi": "Thật xấu hổ khi để lãng phí một thứ ngọt ngào như vậy."
+    },
+    {
+      "start": 484.36,
+      "end": 490.44,
+      "en": "Oh, thank you, sir. Oh, Brian, looks like we've got a love triangle on our hands.",
+      "vi": "Ồ, cảm ơn ông. có vẻ như chúng ta có một hình tam giác tình yêu trên tay."
+    },
+    {
+      "start": 490.44,
+      "end": 494.92,
+      "en": "I'll treasure this forever. Well, don't wait too long.",
+      "vi": "Tôi sẽ trân trọng điều này mãi mãi."
+    },
+    {
+      "start": 494.92,
+      "end": 500.04,
+      "en": "It'll liquefy from the enzymes in your saliva.",
+      "vi": "Nó sẽ hóa lỏng từ các enzyme trong nước bọt của anh."
+    },
+    {
+      "start": 502.94,
+      "end": 506.94,
+      "en": "Okay, last load. Chris, will you help me fold these sheets?",
+      "vi": "Chris, cậu giúp tôi gấp mấy cái khăn này được không?"
+    },
+    {
+      "start": 506.94,
+      "end": 508.42,
+      "en": "Sure, sounds easy.",
+      "vi": "Chắc rồi, nghe có vẻ dễ dàng."
+    },
+    {
+      "start": 508.42,
+      "end": 509.7,
+      "en": "They're fitted.",
+      "vi": "Chúng đã được trang bị."
+    },
+    {
+      "start": 509.7,
+      "end": 518.0,
+      "en": "Lois, I am so sorry for your loss.",
+      "vi": "Lois, tôi rất tiếc vì mất mát của cô."
+    },
+    {
+      "start": 545.77,
+      "end": 548.73,
+      "en": "Meredith was my nanny a long time ago.",
+      "vi": "Meredith là vú em của tôi từ lâu lắm rồi."
+    },
+    {
+      "start": 548.73,
+      "end": 550.09,
+      "en": "Oh, is that right?",
+      "vi": "Vậy sao?"
+    },
+    {
+      "start": 550.09,
+      "end": 552.37,
+      "en": "Oh, that's so nice of you to make the trip.",
+      "vi": "Oh, thật tốt khi anh đến đây."
+    },
+    {
+      "start": 552.37,
+      "end": 556.45,
+      "en": "You see, Meredith, dark, darkness, darkness.",
+      "vi": "Thấy chưa, Meredith, bóng tối, bóng tối, bóng tối."
+    },
+    {
+      "start": 556.45,
+      "end": 558.29,
+      "en": "Just ride it out.",
+      "vi": "Cứ thử đi."
+    },
+    {
+      "start": 558.29,
+      "end": 559.97,
+      "en": "And we're back.",
+      "vi": "Và chúng ta đã trở lại."
+    },
+    {
+      "start": 559.97,
+      "end": 562.65,
+      "en": "Meredith loved her time as a nanny.",
+      "vi": "Meredith yêu thời gian làm vú em."
+    },
+    {
+      "start": 562.65,
+      "end": 567.33,
+      "en": "It's a shame she had to give it up after the affair.",
+      "vi": "Thật tiếc là cô ấy phải từ bỏ nó sau vụ ngoại tình."
+    },
+    {
+      "start": 567.33,
+      "end": 568.85,
+      "en": "Affair?",
+      "vi": "Affair?"
+    },
+    {
+      "start": 568.85,
+      "end": 573.33,
+      "en": "I know. We try not to talk about it. Some rich guy in Rhode Island.",
+      "vi": "Tôi biết, chúng tôi cố gắng không nói về chuyện đó, một gã giàu có nào đó ở Rhode Island."
+    },
+    {
+      "start": 574.05,
+      "end": 578.29,
+      "en": "They were seeing each other, but then his wife found out and forced him to fire her.",
+      "vi": "Họ đang gặp nhau, nhưng rồi vợ anh ta phát hiện ra và buộc anh ta sa thải cô ấy."
+    },
+    {
+      "start": 581.6,
+      "end": 583.2,
+      "en": "So that's what happened.",
+      "vi": "Đó là những gì đã xảy ra."
+    },
+    {
+      "start": 583.76,
+      "end": 589.68,
+      "en": "Tragic, isn't it? She had nowhere to go, so she came back here to our childhood home of three",
+      "vi": "Cô ấy không có nơi nào để đi, nên cô ấy trở về đây, ngôi nhà thời thơ ấu của chúng tôi có ba đứa con."
+    },
+    {
+      "start": 589.68,
+      "end": 590.8,
+      "en": "states away.",
+      "vi": "cho biết đi."
+    },
+    {
+      "start": 590.8,
+      "end": 592.4,
+      "en": "I don't believe it.",
+      "vi": "Không thể tin được."
+    },
+    {
+      "start": 592.4,
+      "end": 595.12,
+      "en": "I don't believe the Earth is round, so that's me.",
+      "vi": "Tôi không tin Trái Đất tròn, nên đó là tôi."
+    },
+    {
+      "start": 595.12,
+      "end": 599.92,
+      "en": "Oh, excuse me. The funeral director is here. I'm trying to avoid paying him.",
+      "vi": "Xin lỗi, giám đốc tang lễ đang ở đây, tôi đang cố tránh trả tiền cho anh ta."
+    },
+    {
+      "start": 600.96,
+      "end": 604.96,
+      "en": "Daddy and Meredith had an affair. That's why she left me.",
+      "vi": "Bố và Meredith đã ngoại tình, đó là lý do mẹ bỏ con."
+    },
+    {
+      "start": 604.96,
+      "end": 608.96,
+      "en": "This is horrible. I have to call my husband.",
+      "vi": "Thật kinh khủng, tôi phải gọi cho chồng tôi."
+    },
+    {
+      "start": 608.96,
+      "end": 610.96,
+      "en": "Peter Schmidt Hotel, don't tell Lois.",
+      "vi": "Peter Schmidt Hotel, đừng nói với Lois."
+    },
+    {
+      "start": 610.96,
+      "end": 611.96,
+      "en": "Peter?",
+      "vi": "Peter?"
+    },
+    {
+      "start": 611.96,
+      "end": 612.96,
+      "en": "I'll transfer you.",
+      "vi": "Tôi sẽ chuyển cho anh."
+    },
+    {
+      "start": 612.96,
+      "end": 617.53,
+      "en": "The spot, Peter Schmidt Hotel, don't tell Mom.",
+      "vi": "Chỗ đó, Peter Schmidt Hotel, đừng nói với mẹ."
+    },
+    {
+      "start": 617.53,
+      "end": 618.53,
+      "en": "Chris?",
+      "vi": "Chris?"
+    },
+    {
+      "start": 618.53,
+      "end": 619.53,
+      "en": "I'll transfer you.",
+      "vi": "Tôi sẽ chuyển cho anh."
+    },
+    {
+      "start": 619.53,
+      "end": 624.41,
+      "en": "Peter Schmidt Hotel Laundry.",
+      "vi": "Peter Schmidt, khách sạn Laundry."
+    },
+    {
+      "start": 624.41,
+      "end": 625.41,
+      "en": "Meg? Mom?",
+      "vi": "Meg?"
+    },
+    {
+      "start": 625.41,
+      "end": 627.41,
+      "en": "Yeah, I'll transfer you.",
+      "vi": "Ừ, tôi sẽ chuyển cho anh."
+    },
+    {
+      "start": 627.41,
+      "end": 631.41,
+      "en": "Daddy, you had an affair with Meredith? How could you?",
+      "vi": "Bố, bố ngoại tình với Meredith, sao bố có thể chứ?"
+    },
+    {
+      "start": 631.41,
+      "end": 633.41,
+      "en": "Lois, honey, you don't understand.",
+      "vi": "Lois, con yêu, con không hiểu đâu."
+    },
+    {
+      "start": 633.41,
+      "end": 637.41,
+      "en": "The horn part in SUSUDIO gave your mother a headache that lasted five years.",
+      "vi": "Phần sừng ở SUSUDIO đã làm cho mẹ con nhức đầu kéo dài 5 năm."
+    },
+    {
+      "start": 637.41,
+      "end": 639.41,
+      "en": "What was I supposed to do?",
+      "vi": "Tôi phải làm gì đây?"
+    },
+    {
+      "start": 639.41,
+      "end": 640.41,
+      "en": "Here, I don't want to hear it.",
+      "vi": "Đây, tôi không muốn nghe."
+    },
+    {
+      "start": 640.41,
+      "end": 643.41,
+      "en": "Do you have any idea what that woman meant to me?",
+      "vi": "Anh có biết người phụ nữ đó có ý nghĩa gì với tôi không?"
+    },
+    {
+      "start": 643.41,
+      "end": 646.41,
+      "en": "While you were off working, or golfing, or God knows what,",
+      "vi": "Trong khi anh đi làm, hay đánh gôn, hay Chúa mới biết,"
+    },
+    {
+      "start": 646.41,
+      "end": 650.41,
+      "en": "she was at my piano recitals or teaching me how to tie my shoes.",
+      "vi": "Cô ấy đã ở buổi biểu diễn piano của tôi hoặc dạy tôi cách buộc dây giày."
+    },
+    {
+      "start": 650.41,
+      "end": 654.41,
+      "en": "She was the only person in that house who was really there for me,",
+      "vi": "Cô ấy là người duy nhất trong ngôi nhà đó thực sự ở bên cạnh tôi,"
+    },
+    {
+      "start": 654.41,
+      "end": 655.41,
+      "en": "and you took her away.",
+      "vi": "Và anh đã đưa cô ấy đi."
+    },
+    {
+      "start": 655.41,
+      "end": 657.41,
+      "en": "Well, what was I supposed to tell you?",
+      "vi": "Tôi phải nói gì với anh đây?"
+    },
+    {
+      "start": 657.41,
+      "end": 659.41,
+      "en": "How many Viagra's and what position?",
+      "vi": "Có bao nhiêu thuốc kích thích và vị trí nào?"
+    },
+    {
+      "start": 659.41,
+      "end": 662.41,
+      "en": "Six, and something I call the old pocket knife.",
+      "vi": "Sáu, và một cái gì đó tôi gọi là con dao túi cũ."
+    },
+    {
+      "start": 663.41,
+      "end": 668.41,
+      "en": "Evening. I'm looking forward to the doctor being in.",
+      "vi": "Chào buổi tối, tôi rất mong gặp bác sĩ."
+    },
+    {
+      "start": 668.41,
+      "end": 674.98,
+      "en": "Hello there. Maybe I could see you between periods?",
+      "vi": "Xin chào, tôi có thể gặp cô trong khoảng thời gian này không?"
+    },
+    {
+      "start": 674.98,
+      "end": 678.71,
+      "en": "Looks like you've got your hands full.",
+      "vi": "Có vẻ như anh bận rộn rồi."
+    },
+    {
+      "start": 678.71,
+      "end": 681.71,
+      "en": "You're telling me? I just don't know what to do.",
+      "vi": "Tôi chỉ không biết phải làm gì."
+    },
+    {
+      "start": 681.71,
+      "end": 684.71,
+      "en": "Well, who do you think I should choose?",
+      "vi": "Anh nghĩ tôi nên chọn ai?"
+    },
+    {
+      "start": 684.71,
+      "end": 689.71,
+      "en": "Well, if it were me in this situation, I'd just go along for the ride and see what happens.",
+      "vi": "Nếu là tôi trong tình huống này, tôi sẽ đi theo và xem chuyện gì sẽ xảy ra."
+    },
+    {
+      "start": 689.71,
+      "end": 691.71,
+      "en": "That's it? That's your advice?",
+      "vi": "Đó là lời khuyên của anh à?"
+    },
+    {
+      "start": 691.71,
+      "end": 693.71,
+      "en": "Well, it's just what I...",
+      "vi": "À, đó chỉ là điều tôi..."
+    },
+    {
+      "start": 693.71,
+      "end": 699.71,
+      "en": "You know, I'm trying to take some agency in my life, and you're over here telling me to just see what happens.",
+      "vi": "Anh biết đấy, tôi đang cố chiếm vài công ty trong đời, và anh ở đây bảo tôi xem chuyện gì sẽ xảy ra."
+    },
+    {
+      "start": 699.71,
+      "end": 701.71,
+      "en": "That's not helpful.",
+      "vi": "Không ích gì đâu."
+    },
+    {
+      "start": 701.71,
+      "end": 702.71,
+      "en": "Threesome?",
+      "vi": "Ba người?"
+    },
+    {
+      "start": 702.71,
+      "end": 704.71,
+      "en": "Excuse me?",
+      "vi": "Xin lỗi?"
+    },
+    {
+      "start": 704.71,
+      "end": 706.71,
+      "en": "Not with me.",
+      "vi": "Không phải với tôi."
+    },
+    {
+      "start": 706.71,
+      "end": 707.71,
+      "en": "With me?",
+      "vi": "Với tôi?"
+    },
+    {
+      "start": 707.71,
+      "end": 713.71,
+      "en": "Before we begin our service, I'd like to remind everyone that I became a priest after my divorce.",
+      "vi": "Trước khi bắt đầu nghĩa vụ, tôi muốn nhắc mọi người rằng tôi đã trở thành linh mục sau khi ly hôn."
+    },
+    {
+      "start": 713.71,
+      "end": 716.71,
+      "en": "So yes, I have had intercourse.",
+      "vi": "Vì vậy, vâng, tôi đã quan hệ tình dục."
+    },
+    {
+      "start": 716.71,
+      "end": 719.71,
+      "en": "And now a reading from Paul's letter to the Corinthians.",
+      "vi": "Và bây giờ là đọc lá thư của Paul gửi cho người Cô-rinh-tô."
+    },
+    {
+      "start": 719.71,
+      "end": 724.15,
+      "en": "Dear Corinthians camp is good yesterday. We had hot dogs",
+      "vi": "Hôm qua trại Cô-rinh-tô thân mến rất tốt, chúng ta đã ăn xúc xích."
+    },
+    {
+      "start": 724.55,
+      "end": 730.31,
+      "en": "Please send strawberry big-league chew, but wrap it in a towel because we're not allowed to have it. Amen",
+      "vi": "Hãy gửi cho tôi một miếng bánh dâu lớn, nhưng gói nó trong khăn vì chúng tôi không được phép ăn nó."
+    },
+    {
+      "start": 750.57,
+      "end": 755.13,
+      "en": "This may be one of my ocular migraines talking but I see fireworks",
+      "vi": "Đây có thể là một trong những cơn đau nửa đầu của tôi nói nhưng tôi thấy pháo hoa"
+    },
+    {
+      "start": 755.25,
+      "end": 761.41,
+      "en": "Can I ask is that licorice on your breath or is that just my licorice breath bouncing out of your mouth?",
+      "vi": "Tôi có thể hỏi cái loại cam thảo trong hơi thở của anh hay đó chỉ là hơi thở cam thảo của tôi nhảy ra khỏi miệng anh?"
+    },
+    {
+      "start": 761.61,
+      "end": 763.81,
+      "en": "Why don't you get in here and find out?",
+      "vi": "Sao anh không vào đây và tìm hiểu xem?"
+    },
+    {
+      "start": 763.81,
+      "end": 769.44,
+      "en": "Hi, everybody. I'm your karaoke host, Peter Griffin.",
+      "vi": "Chào mọi người, tôi là chủ nhà hát karaoke của mọi người, Peter Griffin."
+    },
+    {
+      "start": 769.44,
+      "end": 771.44,
+      "en": "I will be up here far too many times tonight.",
+      "vi": "Tối nay tôi sẽ ở trên này quá nhiều lần."
+    },
+    {
+      "start": 771.44,
+      "end": 774.44,
+      "en": "Just a quick reminder to all of you that even though we haven't started yet,",
+      "vi": "Chỉ cần nhắc nhở các bạn rằng dù chúng tôi chưa bắt đầu,"
+    },
+    {
+      "start": 774.44,
+      "end": 776.44,
+      "en": "there's already an hour and 45-minute wait.",
+      "vi": "Đã có một tiếng 45 phút chờ đợi rồi."
+    },
+    {
+      "start": 776.44,
+      "end": 779.44,
+      "en": "So go ahead and write down a song you want to sing, hand it to me,",
+      "vi": "Vì vậy, hãy viết ra một bài hát mà bạn muốn hát, đưa nó cho tôi,"
+    },
+    {
+      "start": 779.44,
+      "end": 782.44,
+      "en": "and I will let 15 musical theater people go before you.",
+      "vi": "Và tôi sẽ để 15 nhà hát đi trước các bạn."
+    },
+    {
+      "start": 782.44,
+      "end": 785.44,
+      "en": "Remember, no repeats. We want to give everybody a chance to sing,",
+      "vi": "Hãy nhớ, đừng lặp lại."
+    },
+    {
+      "start": 785.44,
+      "end": 788.44,
+      "en": "although there will be the same rotation of five people up here",
+      "vi": "Mặc dù sẽ có một vòng quay tương tự của năm người trên đây"
+    },
+    {
+      "start": 788.44,
+      "end": 790.44,
+      "en": "over and over doing duets.",
+      "vi": "Làm song ca hết lần này đến lần khác."
+    },
+    {
+      "start": 790.44,
+      "end": 794.44,
+      "en": "All right, who's ready for me to kick things off and then go third and sixth?",
+      "vi": "Được rồi, ai đã sẵn sàng cho tôi để giải quyết mọi chuyện và sau đó đi thứ ba và thứ sáu?"
+    },
+    {
+      "start": 794.44,
+      "end": 795.076,
+      "en": "next.",
+      "vi": "Tiếp theo."
+    }
+  ]
+}
