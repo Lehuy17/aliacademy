@@ -1,5 +1,5 @@
 {
-  "version": 45,
+  "version": 46,
   "movies": [
     {
       "id": "spiderman-nwh-2021-doing-this-long-time",
@@ -827,6 +827,36 @@
         "url": "./media/the-hunger-games-i-volunteer-2012/video.mp4"
       },
       "captions": "./captions/the-hunger-games-i-volunteer-2012.json",
+      "subtitleStatus": "machine_transcript_bilingual_unreviewed",
+      "presentation": {
+        "hideSourceLink": true,
+        "background": "film-blur",
+        "layout": "video-left-captions-right"
+      },
+      "qa": {
+        "stage": "public_preview_pending_editorial_review",
+        "rightsConfirmed": false,
+        "englishReviewed": false,
+        "vietnameseReviewed": false,
+        "timingsReviewed": false,
+        "desktopMobileTested": false,
+        "approvedAt": "",
+        "videoTechnicalChecked": true
+      }
+    },
+    {
+      "id": "knives-out-2019-ransoms-out-of-the-will",
+      "title": "Knives Out (2019) – Ransom's Out of the Will",
+      "category": "PHIM SONG NGỮ · KNIVES OUT",
+      "description": "Trong buổi công bố di chúc, Ransom và gia đình Thrombey rơi vào cuộc tranh cãi căng thẳng khi nội dung di chúc gây bất ngờ.",
+      "duration": "02:59",
+      "durationSeconds": 179.14,
+      "poster": "./media/knives-out-2019-ransoms-out-of-the-will/poster.jpg",
+      "source": {
+        "type": "url",
+        "url": "./media/knives-out-2019-ransoms-out-of-the-will/video.mp4"
+      },
+      "captions": "./captions/knives-out-2019-ransoms-out-of-the-will.json",
       "subtitleStatus": "machine_transcript_bilingual_unreviewed",
       "presentation": {
         "hideSourceLink": true,
