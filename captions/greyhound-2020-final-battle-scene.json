@@ -1,0 +1,128 @@
+{
+  "movieId": "greyhound-2020-final-battle-scene",
+  "duration": 391.814,
+  "status": "machine_transcript_bilingual_unreviewed",
+  "source": "Speech recognition from the user-supplied clip with Whisper small.en; offline automatic Vietnamese translation (Helsinki-NLP/opus-mt-en-vi). Requires human review.",
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.3,
+      "en": "I've got two contacts bearing zero...",
+      "vi": "Tôi có hai liên lạc với nhau ở mức không..."
+    },
+    {
+      "start": 2.3,
+      "end": 6.3,
+      "en": "Comber reports two pits. Starboard bow bearing 099. The other at 168, sir.",
+      "vi": "Có 2 hầm mỏ, 1 mạn tàu, hướng 099, còn lại là 168, thưa sếp."
+    },
+    {
+      "start": 6.3,
+      "end": 7.3,
+      "en": "Close to tickets to white.",
+      "vi": "Gần như là vé đi xe trắng."
+    },
+    {
+      "start": 7.3,
+      "end": 8.3,
+      "en": "Aye, sir.",
+      "vi": "Tuân lệnh, thưa sếp."
+    },
+    {
+      "start": 8.3,
+      "end": 12.1,
+      "en": "Charlie, East Pips.",
+      "vi": "Charlie, East Pips."
+    },
+    {
+      "start": 12.1,
+      "end": 15.1,
+      "en": "Yes, sir. We've got two skunks showing on surface radar.",
+      "vi": "Chúng ta có 2 con chồn hôi trên radar."
+    },
+    {
+      "start": 15.1,
+      "end": 20.1,
+      "en": "They're heading straight for us. Just two hours to the rendezvous, boy, Ernie. God willing.",
+      "vi": "Họ đang hướng thẳng về phía chúng ta chỉ còn 2 tiếng nữa là đến điểm hẹn, Ernie."
+    },
+    {
+      "start": 20.1,
+      "end": 28.6,
+      "en": "Oh, that's good. It's Greyhound. I have two surface targets off to starboard. Maintain your screens.",
+      "vi": "Tốt lắm, đó là Greyhound, tôi có 2 mục tiêu ở mạn phải, duy trì màn hình."
+    },
+    {
+      "start": 30.82,
+      "end": 33.82,
+      "en": "Mr. Watson, bring us up to general quarters.",
+      "vi": "Anh Watson, đưa chúng tôi đến khu chung."
+    },
+    {
+      "start": 33.82,
+      "end": 34.82,
+      "en": "I, sir.",
+      "vi": "Tôi, thưa ngài."
+    },
+    {
+      "start": 34.82,
+      "end": 36.82,
+      "en": "General quarters, general quarters.",
+      "vi": "Vào vị trí chiến đấu, khu vực chung."
+    },
+    {
+      "start": 36.82,
+      "end": 38.82,
+      "en": "All hands, make a manifestation.",
+      "vi": "Tất cả mọi người, hãy thể hiện đi."
+    },
+    {
+      "start": 38.82,
+      "end": 40.82,
+      "en": "Sorry, it's Dickey Greyhound, I am engaging targets.",
+      "vi": "Xin lỗi, Dickey Greyhund, tôi đang truy cập mục tiêu."
+    },
+    {
+      "start": 40.82,
+      "end": 43.82,
+      "en": "Request permission to come down there and bounce them with you, sir.",
+      "vi": "Xin phép được xuống đó và đưa họ đi cùng ngài."
+    },
+    {
+      "start": 43.82,
+      "end": 45.82,
+      "en": "Negative, Dickey. Maintain your screen.",
+      "vi": "Không được, Dickey."
+    },
+    {
+      "start": 45.82,
+      "end": 46.82,
+      "en": "Aye, sir.",
+      "vi": "Tuân lệnh, thưa sếp."
+    },
+    {
+      "start": 47.82,
+      "end": 48.82,
+      "en": "Messenger.",
+      "vi": "Người đưa tin."
+    },
+    {
+      "start": 48.82,
+      "end": 51.61,
+      "en": "Sir.",
+      "vi": "Thưa ngài."
+    },
+    {
+      "start": 51.61,
+      "end": 53.61,
+      "en": "I'd like more coffee, please.",
+      "vi": "Tôi muốn thêm cà phê."
+    },
+    {
+      "start": 53.61,
+      "end": 54.61,
+      "en": "Aye, sir.",
+      "vi": "Tuân lệnh, thưa sếp."
+    }
+  ]
+}
