@@ -1,5 +1,5 @@
 {
-  "version": 43,
+  "version": 44,
   "movies": [
     {
       "id": "spiderman-nwh-2021-doing-this-long-time",
@@ -767,6 +767,36 @@
         "url": "./media/devil-wears-prada-andy-makeover-2006/video.mp4"
       },
       "captions": "./captions/devil-wears-prada-andy-makeover-2006.json",
+      "subtitleStatus": "machine_transcript_bilingual_unreviewed",
+      "presentation": {
+        "hideSourceLink": true,
+        "background": "film-blur",
+        "layout": "video-left-captions-right"
+      },
+      "qa": {
+        "stage": "public_preview_pending_editorial_review",
+        "rightsConfirmed": false,
+        "englishReviewed": false,
+        "vietnameseReviewed": false,
+        "timingsReviewed": false,
+        "desktopMobileTested": false,
+        "approvedAt": "",
+        "videoTechnicalChecked": true
+      }
+    },
+    {
+      "id": "puss-in-boots-last-wish-puss-meets-death-2022",
+      "title": "Puss in Boots: The Last Wish (2022) – Puss Meets Death",
+      "category": "PHIM SONG NGỮ · PUSS IN BOOTS: THE LAST WISH",
+      "description": "Trích đoạn Puss gặp Death trong bộ phim Puss in Boots: The Last Wish (2022).",
+      "duration": "04:05",
+      "durationSeconds": 244.808,
+      "poster": "./media/puss-in-boots-last-wish-puss-meets-death-2022/poster.jpg",
+      "source": {
+        "type": "url",
+        "url": "./media/puss-in-boots-last-wish-puss-meets-death-2022/video.mp4"
+      },
+      "captions": "./captions/puss-in-boots-last-wish-puss-meets-death-2022.json",
       "subtitleStatus": "machine_transcript_bilingual_unreviewed",
       "presentation": {
         "hideSourceLink": true,
