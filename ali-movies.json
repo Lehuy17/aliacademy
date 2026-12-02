@@ -1,5 +1,5 @@
 {
-  "version": 44,
+  "version": 45,
   "movies": [
     {
       "id": "spiderman-nwh-2021-doing-this-long-time",
@@ -797,6 +797,36 @@
         "url": "./media/puss-in-boots-last-wish-puss-meets-death-2022/video.mp4"
       },
       "captions": "./captions/puss-in-boots-last-wish-puss-meets-death-2022.json",
+      "subtitleStatus": "machine_transcript_bilingual_unreviewed",
+      "presentation": {
+        "hideSourceLink": true,
+        "background": "film-blur",
+        "layout": "video-left-captions-right"
+      },
+      "qa": {
+        "stage": "public_preview_pending_editorial_review",
+        "rightsConfirmed": false,
+        "englishReviewed": false,
+        "vietnameseReviewed": false,
+        "timingsReviewed": false,
+        "desktopMobileTested": false,
+        "approvedAt": "",
+        "videoTechnicalChecked": true
+      }
+    },
+    {
+      "id": "the-hunger-games-i-volunteer-2012",
+      "title": "The Hunger Games (2012) – I Volunteer",
+      "category": "PHIM SONG NGỮ · THE HUNGER GAMES",
+      "description": "Trích đoạn tình nguyện tham gia Đấu trường sinh tử trong bộ phim The Hunger Games (2012).",
+      "duration": "03:07",
+      "durationSeconds": 186.571,
+      "poster": "./media/the-hunger-games-i-volunteer-2012/poster.jpg",
+      "source": {
+        "type": "url",
+        "url": "./media/the-hunger-games-i-volunteer-2012/video.mp4"
+      },
+      "captions": "./captions/the-hunger-games-i-volunteer-2012.json",
       "subtitleStatus": "machine_transcript_bilingual_unreviewed",
       "presentation": {
         "hideSourceLink": true,

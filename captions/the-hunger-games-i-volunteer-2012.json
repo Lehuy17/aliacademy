@@ -1,0 +1,200 @@
+{
+  "movieId": "the-hunger-games-i-volunteer-2012",
+  "duration": 186.571,
+  "status": "machine_transcript_bilingual_unreviewed",
+  "source": "Speech recognition from the user-supplied clip with Whisper small.en; offline automatic Vietnamese translation (Helsinki-NLP/opus-mt-en-vi). Requires human review.",
+  "cues": [
+    {
+      "start": 0.14,
+      "end": 2.14,
+      "en": "Primrose Everdeen.",
+      "vi": "Primrose Everdeen."
+    },
+    {
+      "start": 2.14,
+      "end": 6.19,
+      "en": "Where are you?",
+      "vi": "Anh đang ở đâu?"
+    },
+    {
+      "start": 14.32,
+      "end": 15.32,
+      "en": "Well, come on up!",
+      "vi": "Nào, lên đây!"
+    },
+    {
+      "start": 15.32,
+      "end": 20.22,
+      "en": "A volunteer is tribute!",
+      "vi": "Một người tình nguyện là cống nạp!"
+    },
+    {
+      "start": 49.51,
+      "end": 51.51,
+      "en": "I believe we have a volunteer.",
+      "vi": "Tôi tin là chúng ta có một người tình nguyện."
+    },
+    {
+      "start": 51.51,
+      "end": 53.51,
+      "en": "Mr. Leia.",
+      "vi": "Anh Leia."
+    },
+    {
+      "start": 53.51,
+      "end": 54.51,
+      "en": "I need to get out of here.",
+      "vi": "Tôi cần phải ra khỏi đây."
+    },
+    {
+      "start": 54.51,
+      "end": 55.51,
+      "en": "You need to get out of here.",
+      "vi": "Anh cần phải ra khỏi đây."
+    },
+    {
+      "start": 55.51,
+      "end": 56.51,
+      "en": "No!",
+      "vi": "Không!"
+    },
+    {
+      "start": 56.51,
+      "end": 57.51,
+      "en": "Go find Mom.",
+      "vi": "Đi tìm mẹ đi."
+    },
+    {
+      "start": 57.51,
+      "end": 58.51,
+      "en": "No!",
+      "vi": "Không!"
+    },
+    {
+      "start": 58.51,
+      "end": 59.51,
+      "en": "Go find Mom.",
+      "vi": "Đi tìm mẹ đi."
+    },
+    {
+      "start": 59.51,
+      "end": 60.51,
+      "en": "I know.",
+      "vi": "Tôi biết."
+    },
+    {
+      "start": 60.51,
+      "end": 61.51,
+      "en": "So sorry.",
+      "vi": "Rất xin lỗi."
+    },
+    {
+      "start": 61.51,
+      "end": 62.51,
+      "en": "No!",
+      "vi": "Không!"
+    },
+    {
+      "start": 62.51,
+      "end": 63.51,
+      "en": "No!",
+      "vi": "Không!"
+    },
+    {
+      "start": 63.51,
+      "end": 65.95,
+      "en": "No!",
+      "vi": "Không!"
+    },
+    {
+      "start": 65.95,
+      "end": 67.95,
+      "en": "Dramatic turn of event.",
+      "vi": "Một sự kiện ấn tượng."
+    },
+    {
+      "start": 67.95,
+      "end": 68.95,
+      "en": "District 12.",
+      "vi": "Quận 12."
+    },
+    {
+      "start": 68.95,
+      "end": 74.83,
+      "en": "District 12's very first volunteer.",
+      "vi": "Quận 12 là tình nguyện viên đầu tiên."
+    },
+    {
+      "start": 74.83,
+      "end": 75.83,
+      "en": "Bring her up.",
+      "vi": "Đưa cô ta lên."
+    },
+    {
+      "start": 75.83,
+      "end": 79.33,
+      "en": "Come on, dear.",
+      "vi": "Thôi nào, em yêu."
+    },
+    {
+      "start": 80.99,
+      "end": 85.04,
+      "en": "What's your name?",
+      "vi": "Tên anh là gì?"
+    },
+    {
+      "start": 93.01,
+      "end": 95.01,
+      "en": "Katniss Everdeen.",
+      "vi": "Katniss Everdeen."
+    },
+    {
+      "start": 95.01,
+      "end": 99.01,
+      "en": "Well, I bet my hat that was your sister, wasn't it?",
+      "vi": "Tôi cá đó là em gái anh, phải không?"
+    },
+    {
+      "start": 99.01,
+      "end": 101.01,
+      "en": "Yes.",
+      "vi": "Phải."
+    },
+    {
+      "start": 102.01,
+      "end": 107.01,
+      "en": "Let's have a big hand for our very first volunteer Katniss Everdeen.",
+      "vi": "Hãy có một tràng pháo tay cho tình nguyện viên đầu tiên của chúng ta Katniss Everdeen."
+    },
+    {
+      "start": 107.01,
+      "end": 111.06,
+      "en": "For the boys.",
+      "vi": "Cho các cậu bé."
+    },
+    {
+      "start": 123.31,
+      "end": 127.31,
+      "en": "Peter Mallark.",
+      "vi": "Peter Malinon."
+    },
+    {
+      "start": 160.86,
+      "end": 163.86,
+      "en": "Our tributes from District 12.",
+      "vi": "Lễ vật của chúng tôi từ Quận 12."
+    },
+    {
+      "start": 164.86,
+      "end": 166.86,
+      "en": "Well, go on, you two. Shake hands.",
+      "vi": "Hai người bắt tay đi."
+    },
+    {
+      "start": 166.86,
+      "end": 175.36,
+      "en": "Be hungry games, and may the odds be ever in your favour.",
+      "vi": "Hãy chơi trò chơi đói khát, và chúc may mắn sẽ mãi ở bên các bạn."
+    }
+  ]
+}
