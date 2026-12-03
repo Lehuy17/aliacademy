@@ -329,6 +329,38 @@ h1,h2,h3{letter-spacing:-.046em}
 @media(max-width:820px){.hero{grid-template-columns:1fr!important;min-height:0;padding:125px 7% 92px;gap:5px;background-position:right -170px top 50px;background-size:auto 72%}.hero-copy{max-width:640px}.sky-art.ali-assessment-art{height:auto;min-height:340px;transform:none!important}.ali-assessment-panel{max-width:550px;transform:none}.ali-globe{inset:-100px -70px -60px}}
 @media(max-width:540px){.hero{padding:112px 22px 76px;background-size:auto 58%;background-position:right -210px top 150px}.hero h1{font-size:clamp(33px,9vw,49px)}.hero-desc{font-size:12px}.hero-sub{font-size:12px}.hero-trust{gap:11px}.sky-art.ali-assessment-art{min-height:310px}.ali-assessment-panel{padding:17px 12px 12px;border-radius:23px}.ali-assessment-heading{gap:10px;margin-bottom:15px}.ali-assessment-logo{width:42px;height:42px;font-size:24px}.ali-assessment-heading strong{font-size:14px}.ali-assessment-heading small{font-size:10px}.ali-assessment-grid{gap:8px}.ali-assessment-skill{padding:11px 8px;border-radius:14px;gap:7px}.ali-skill-mark{width:32px;height:34px;border-radius:9px;font-size:21px}.ali-assessment-skill strong{font-size:13px;margin-bottom:8px}.ali-meter{height:7px}.ali-assessment-note{font-size:8px}}
 
+
+/* ALI Global Banner V2: styles scoped to banner */
+.agv2{--agv:#f56616;--dark:#20202d;display:flex;position:relative;min-height:700px;padding:0!important;align-items:center;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 79% 48%,#ffe4cc,#fff4e9 43%,#fffdf9 82%)!important;color:var(--dark);font-family:Montserrat,Inter,system-ui,sans-serif}
+.agv2:after{display:none!important}.agv2 .agv-map{position:absolute;width:115%;height:100%;right:-11%;top:0;opacity:.63;z-index:-1;pointer-events:none;background:url('/assets/ali-home-demo-globe.svg') right center/auto 115% no-repeat;filter:sepia(1) saturate(3) hue-rotate(320deg);animation:agv-drift 18s ease-in-out infinite alternate}
+.agv2 .agv-layout{width:min(1440px,100%);margin:auto;padding:135px clamp(24px,4.5vw,76px) 65px;display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:center}
+.agv2 .agv-copy{position:relative;z-index:2}.agv2 .agv-kicker{font-size:12px;font-weight:900;letter-spacing:1.4px;color:#bc4f17;margin-bottom:28px}
+.agv-kicker:before{content:"";display:inline-block;width:30px;height:2px;background:var(--agv);vertical-align:middle;margin-right:14px}
+.agv2 h1{font-family:Montserrat,Inter,system-ui,sans-serif;font-size:clamp(42px,5.1vw,83px);font-weight:950;line-height:1.08;letter-spacing:-.055em;color:var(--dark);max-width:unset;margin:0}.agv2 h1 span{color:var(--agv)}
+.agv-line{height:7px;background:linear-gradient(90deg,#ffa35e,transparent);transform:rotate(-1deg);max-width:470px;margin:13px 0 23px;border-radius:100%}
+.agv2 .agv-copy>p{font-size:16px;line-height:1.85;color:#77717a;max-width:560px}
+.agv-buttons{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0}.agv2 .agv-btn{border:1px solid #e9ded6;border-radius:13px;padding:17px 22px;text-decoration:none;font-weight:800;font-size:14px;color:var(--dark);background:#fff;transition:transform .25s,box-shadow .25s}.agv-btn:hover{transform:translateY(-3px);box-shadow:0 12px 26px #fa6c2240}.agv2 .agv-orange{background:linear-gradient(110deg,#ff8330,#f56411);color:#fff;border-color:#f56411;box-shadow:0 8px 18px #fb782534}
+.agv-benefits{display:flex;gap:15px;flex-wrap:wrap;font-size:12px;color:#605c60}.agv-benefits span:before{content:"✓";color:var(--agv);font-weight:900;margin-right:8px}
+.agv2 .agv-scene{position:relative;height:520px;min-width:0;z-index:2;transform:translate(var(--mx,0px),var(--my,0px));transition:transform .35s ease-out}
+.agv-halo{position:absolute;inset:9% 0 2% 5%;border-radius:50%;background:radial-gradient(circle,#ff934c70,transparent 67%);filter:blur(4px)}
+.agv-orbit{position:absolute;top:0;left:8%;width:88%;height:96%;border:1px dashed #f99a62;opacity:.6;border-radius:50%;transform:rotate(-25deg);z-index:1}
+.agv-disc{position:absolute;top:2%;right:4%;width:80%;aspect-ratio:1;border-radius:50%;background:linear-gradient(145deg,#ffce8c,#f18b32);opacity:.8;box-shadow:0 25px 65px #f5a25e38;animation:agv-pulse 8s ease-in-out infinite alternate}
+.agv-disc:before{content:"";position:absolute;inset:5%;border:1px solid #fff9;border-radius:50%}
+.agv-back{position:absolute;right:-3%;top:29%;width:46%;height:59%;border-radius:17px;background:linear-gradient(155deg,#ff9a50,#f36317);transform:rotate(17deg);box-shadow:0 18px 30px #dc6a2020}
+.agv-a1,.agv-quiz{position:absolute;background:rgba(255,255,255,.94);border:1px solid white;box-shadow:0 32px 58px #ce6b2840;border-radius:24px}
+.agv-a1{top:27%;left:3%;width:47%;height:60%;padding:35px 24px;transform:rotate(-17deg);animation:agv-mini-float 8s ease-in-out infinite}.agv-aa{font-size:39px}.agv-a1 strong{font-size:30px;display:block}.agv-a1 p{font-size:12px;color:#666;line-height:1.6}
+.agv-quiz{top:12%;right:14%;width:65%;max-width:390px;z-index:3;padding:25px;transform:rotate(-4deg);animation:agv-float 7s ease-in-out infinite}
+.agv-quiz-head{display:flex;justify-content:space-between;color:#e96516;font-size:12px;font-weight:900}.agv-count{background:#fff0e6;padding:7px;border-radius:20px;white-space:nowrap}
+.agv-overline{font-size:11px;color:#999;margin:27px 0 10px;font-weight:700}.agv2 .agv-quiz h2{font:900 21px/1.25 Montserrat,Inter,system-ui,sans-serif;letter-spacing:-.03em;margin:0 0 23px;color:var(--dark)}
+.agv2 .agv-answer{display:flex;gap:10px;align-items:center;border:1px solid #ece9e6;border-radius:13px;padding:14px 13px;margin:10px 0;background:white;width:100%;font-size:14px;text-align:left;color:var(--dark);transition:.25s}.agv-answer b{border:1px solid #ddd;border-radius:50%;width:25px;height:25px;display:grid;place-items:center;font-size:11px;flex:none}
+.agv2 .agv-answer.selected{border-color:#ff9b5c;color:#e76620;background:#fff5eb;font-weight:800}.agv-answer.selected b{background:#f56b19!important;color:white;border-color:#f56b19}.agv-answer:hover{border-color:var(--agv)}.agv-answer.selected[data-choice="B"]:after{content:"✓";margin-left:auto;color:#f56616;font-weight:900}
+.agv-track{height:7px;background:#eee6df;border-radius:6px;margin-top:22px;overflow:hidden}.agv-track>div{height:100%;width:40%;background:linear-gradient(90deg,#ffaf64,#f66917);border-radius:6px}.agv-quiz-foot{display:flex;justify-content:space-between;color:#868087;font-size:10px;font-weight:700;margin-top:10px}
+.agv-tag{position:absolute;z-index:4;background:#fffdfb;border-radius:15px;padding:12px 17px;box-shadow:0 10px 26px #c97a3c28;font-size:12px;transform:rotate(var(--rot,9deg));animation:agv-tagfloat 6s ease-in-out infinite}.agv-tag small{display:block;font-size:10px;color:#777;margin-top:4px}.agv-ready{top:3%;right:0;color:#dd641d}.agv-level{bottom:4%;left:11%;--rot:-8deg;animation-delay:-2s}
+@keyframes agv-float{50%{transform:translateY(-10px) rotate(-3deg)}}@keyframes agv-mini-float{50%{transform:translateY(9px) rotate(-17deg)}}@keyframes agv-tagfloat{50%{transform:translateY(-6px) rotate(var(--rot,9deg))}}@keyframes agv-pulse{to{opacity:.65;transform:scale(1.025)}}@keyframes agv-drift{to{transform:translate(18px,10px) scale(1.025)}}
+@media(max-width:850px){.agv2 .agv-layout{grid-template-columns:1fr;padding:125px 24px 38px;gap:15px}.agv2 h1{font-size:clamp(40px,8.3vw,68px)}.agv2 .agv-scene{height:490px;max-width:600px;width:100%;margin:auto}.agv2 .agv-map{width:190%;right:-60%;top:25%;background-size:contain}.agv-quiz{width:65%;right:14%}.agv-disc{width:76%}}
+@media(max-width:480px){.agv2 .agv-scene{height:370px}.agv2 .agv-quiz{width:73%;right:8%;top:11%;padding:15px}.agv-quiz-head{font-size:9px}.agv-count{padding:4px}.agv-overline{margin:17px 0 7px;font-size:9px}.agv2 .agv-quiz h2{font-size:16px;margin-bottom:12px}.agv2 .agv-answer{padding:9px;margin:6px 0;font-size:12px}.agv-answer b{width:21px;height:21px}.agv-track{margin-top:13px}.agv-quiz-foot{font-size:8px}.agv-a1{left:0;padding:22px 13px;height:58%;width:43%}.agv-aa{font-size:28px}.agv-a1 strong{font-size:24px}.agv-a1 p{font-size:10px}.agv-tag{font-size:9px;padding:9px 10px}.agv-tag small{font-size:8px}.agv-ready{right:0;top:0}.agv-level{bottom:1%;left:7%}.agv-back{right:0}.agv2 .agv-layout{padding-left:20px;padding-right:20px}.agv2 h1{font-size:clamp(33px,9vw,43px)}.agv-kicker{font-size:10px;letter-spacing:.6px}.agv2 .agv-btn{padding:14px;font-size:12px}.agv-benefits{gap:8px}.agv-disc{top:9%}.agv2 .agv-copy>p{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.agv2 *{animation:none!important;transition:none!important}.agv2 .agv-scene{transform:none!important}}
+
 </style>
 <link rel="stylesheet" href="/assets/ali-explorer-v7.css?v=2">
 </head>
@@ -346,29 +378,7 @@ h1,h2,h3{letter-spacing:-.046em}
   <button class="menu-toggle" id="menu-toggle" aria-label="Mở menu" aria-controls="navlinks" aria-expanded="false">☰</button>
 </header>
 <main>
-<section class="hero" id="home" aria-labelledby="hero-title">
-  <div class="hero-copy">
-    <div class="eyebrow">ALI English · Global learning journey</div>
-    <h1 id="hero-title"><span class="hero-line">ĐỪNG ĐOÁN</span><span class="hero-line">TRÌNH ĐỘ.</span><span class="hero-line"><em>KHÁM PHÁ NÓ.</em></span></h1>
-    <p class="hero-sub">KHÁM PHÁ <span style="color:var(--orange-deep)">NĂNG LỰC</span> TIẾNG ANH.</p>
-    <p class="hero-desc">Tiếng Anh không chỉ là một bài kiểm tra, mà là tấm hộ chiếu mở ra thế giới. Khởi đầu từ đúng trình độ, khám phá thế mạnh và chọn lộ trình dành riêng cho bạn.</p>
-    <div class="btn-row"><a href="/tests/" class="btn primary">Kiểm tra trình độ ngay <span class="btn-arrow">↗</span></a><a href="#story" class="btn ghost">Khám phá hành trình <span>↓</span></a></div>
-    <div class="hero-trust"><span class="trust-dot"><b>◎</b> Định hướng cá nhân</span><span class="trust-dot"><b>✦</b> Học tập truyền cảm hứng</span></div>
-  </div>
-  <div class="sky-art ali-assessment-art" id="sky-art" aria-label="Minh họa bài kiểm tra năng lực tiếng Anh gồm Listening, Speaking, Reading và Writing">
-    <div class="ali-globe" aria-hidden="true"></div>
-    <div class="ali-assessment-panel">
-      <div class="ali-assessment-heading"><span class="ali-assessment-logo" aria-hidden="true">▥</span><div><strong>Bài kiểm tra năng lực tiếng Anh</strong><small>Đánh giá toàn diện 4 kỹ năng</small></div></div>
-      <div class="ali-assessment-grid">
-        <div class="ali-assessment-skill"><span class="ali-skill-mark" aria-hidden="true">♫</span><div><strong>Listening</strong><span class="ali-meter"><i style="width:70%"></i></span></div></div>
-        <div class="ali-assessment-skill"><span class="ali-skill-mark" aria-hidden="true">♩</span><div><strong>Speaking</strong><span class="ali-meter"><i style="width:77%"></i></span></div></div>
-        <div class="ali-assessment-skill"><span class="ali-skill-mark" aria-hidden="true">▤</span><div><strong>Reading</strong><span class="ali-meter"><i style="width:71%"></i></span></div></div>
-        <div class="ali-assessment-skill"><span class="ali-skill-mark" aria-hidden="true">✎</span><div><strong>Writing</strong><span class="ali-meter"><i style="width:73%"></i></span></div></div>
-      </div>
-      <span class="ali-assessment-note">Minh họa các kỹ năng · Không phải kết quả thực tế</span>
-    </div>
-  </div>
-</section>
+<section class="hero agv2" id="home" aria-labelledby="hero-title"><div class="agv-map" aria-hidden="true"></div><div class="agv-layout"><div class="agv-copy"><div class="agv-kicker">ALI ENGLISH · DÀNH CHO SINH VIÊN</div><h1 id="hero-title">ĐỪNG ĐOÁN<br>TRÌNH ĐỘ.<br><span>KHÁM PHÁ NÓ.</span></h1><div class="agv-line"></div><p>Bạn đang ở đâu trên hành trình tiếng Anh? Bắt đầu bằng một bài test đúng trình độ để hiểu điểm mạnh, điểm cần cải thiện và tìm ra hướng học phù hợp với mình.</p><div class="agv-buttons"><a class="agv-btn agv-orange" href="/tests/">Bắt đầu kiểm tra ↗</a><a class="agv-btn" href="#explore">Khám phá bài test ↓</a></div><div class="agv-benefits"><span>45–50 phút</span><span>Bài gốc ALI Academy</span><span>Có phần nghe thực tế</span></div></div><div class="agv-scene" id="sky-art" aria-label="Minh họa bài kiểm tra trình độ ALI"><div class="agv-halo"></div><div class="agv-orbit"></div><div class="agv-disc"></div><div class="agv-back"></div><div class="agv-a1"><div class="agv-aa">Aa</div><strong>A1</strong><p>Everyday English<br>Grammar · Vocabulary</p></div><div class="agv-quiz"><div class="agv-quiz-head"><span>ALI / ENGLISH LEVEL TEST</span><span class="agv-count">06 / 15</span></div><p class="agv-overline">CHOOSE THE CORRECT ANSWER</p><h2>Look! She _____ dinner.</h2><button type="button" class="agv-answer" data-choice="A" aria-pressed="false"><b>A</b> cooks</button><button type="button" class="agv-answer selected" data-choice="B" aria-pressed="true"><b>B</b> is cooking</button><button type="button" class="agv-answer" data-choice="C" aria-pressed="false"><b>C</b> cook</button><div class="agv-track"><div></div></div><div class="agv-quiz-foot"><span>GRAMMAR &amp; VOCABULARY</span><span id="agv-feedback" aria-live="polite">40%</span></div></div><div class="agv-tag agv-ready"><strong>✦ BẠN ĐÃ SẴN SÀNG?</strong><small>Your journey starts here</small></div><div class="agv-tag agv-level"><strong>✦ FIND YOUR LEVEL</strong><small>Foundation → A1 → A2</small></div></div></div></section>
 
 <section class="journey-steps section" id="story" aria-labelledby="journey-steps-title">
  <div class="journey-steps-intro scroll-reveal">
@@ -816,5 +826,6 @@ h1,h2,h3{letter-spacing:-.046em}
 })();
 </script>
 <script src="/assets/ali-explorer-v7.js?v=2"></script>
+<script>(function(){var el=document.querySelector('.agv2');if(!el)return;var buttons=el.querySelectorAll('.agv-answer'),feedback=el.querySelector('#agv-feedback');buttons.forEach(function(b){b.addEventListener('click',function(){buttons.forEach(function(x){x.classList.toggle('selected',x===b);x.setAttribute('aria-pressed',String(x===b));});feedback.textContent=b.dataset.choice==='B'?'40%':'Thử lại nhé';});});})();</script>
 </body>
 </html>
