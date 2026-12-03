@@ -362,7 +362,7 @@ h1,h2,h3{letter-spacing:-.046em}
 @media(prefers-reduced-motion:reduce){.agv2 *{animation:none!important;transition:none!important}.agv2 .agv-scene{transform:none!important}}
 
 </style>
-<link rel="stylesheet" href="/assets/ali-explorer-v7.css?v=2">
+
 <style id="ali-global-refresh">
 :root{--orange:#ff620b;--orange-deep:#e95108;--ink:#14233c;--radius:18px}
 body{background:#faf8f6;color:var(--ink)}.page{max-width:1600px;padding:0 16px 16px}.shell{border-radius:22px;box-shadow:0 12px 50px #2636480b;margin-top:10px}.demo-ribbon{display:none}
@@ -487,6 +487,16 @@ body{background:#faf8f6;color:var(--ink)}.page{max-width:1600px;padding:0 16px 1
 @media(max-width:820px){.agv2 .agv-layout{padding-top:104px;padding-bottom:105px}.flow-home .ali-photo-skyline{width:85%;height:200px;bottom:10px}.flow-home .world-skyline{width:145%;left:-20%;opacity:.8}.flow-cinema .ali-photo-cinema{width:46%;height:155px;opacity:.8;top:42px}#story .vivid-connection{display:none}#story .journey-steps-grid{padding-top:0}#story .journey-step{margin-top:44px}}
 @media(max-width:540px){.shell main>section{--wave-height:36px;padding-top:44px;padding-bottom:44px}.agv2 .agv-layout{padding-top:90px;padding-bottom:95px}.flow-home .ali-photo-skyline{width:100%;height:140px;mask-image:none;opacity:.85}.flow-home .world-clouds{display:none}#story .journey-step{display:grid;grid-template-columns:66px 1fr;min-height:0;padding:17px;margin-top:0;text-align:left}#story .step-icon{position:relative;left:auto;top:auto;margin:0;width:62px;height:62px}#story .journey-step h3{font-size:18px}#explore .skill-card{min-height:170px}#explore .skill-icon{width:46px;height:46px}#explore .skill-icon svg{width:33px;height:33px}#cinema{padding-top:44px;padding-bottom:65px}#cinema .cinema-heading .body{max-width:none}#cinema .cinema-heading{padding-bottom:110px}.flow-cinema .ali-photo-cinema{width:80%;height:120px;top:135px;opacity:.95}.flow-teachers .world-campus{opacity:.45}.flow-events .world-travel{opacity:.43}}
 @media(prefers-reduced-motion:reduce){.vivid-connection path,.ali-photo-cinema{animation:none!important}}
+</style>
+<style id="ali-static-world-style">
+#map.ali-static-world{padding:clamp(38px,5vw,74px) 0 0!important;background:linear-gradient(180deg,#fff5e8 0%,#e5f1fc 78%,#244c75 100%);overflow:hidden}
+#map.ali-static-world .street-intro{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:0 clamp(22px,5vw,76px);margin:0 0 24px}
+#map.ali-static-world .street-intro .body{max-width:780px}
+#map.ali-static-world .street-intro h2{font-size:clamp(26px,3vw,42px);line-height:1.18}
+#map.ali-static-world .static-world-image{margin:0;width:100%;line-height:0}
+#map.ali-static-world .static-world-image img{display:block;width:100%;height:auto;max-width:none}
+.global-footer{margin-top:0}
+@media(max-width:650px){#map.ali-static-world .street-intro{display:block;margin-bottom:18px}#map.ali-static-world .street-intro .btn{display:inline-flex;margin-top:14px}#map.ali-static-world .static-world-image img{width:100%;min-height:0;object-fit:contain}}
 </style>
 </head>
 <body>
@@ -637,61 +647,9 @@ body{background:#faf8f6;color:var(--ink)}.page{max-width:1600px;padding:0 16px 1
  <div class="cta scroll-reveal"><div><h2>KIỂM TRA · KHÁM PHÁ ·<br><span style="color:var(--orange-deep)">LỘ TRÌNH CỦA RIÊNG BẠN.</span></h2><p>Điểm xuất phát nào cũng có thể trở thành điểm bắt đầu cho một câu chuyện lớn hơn. Hãy khám phá trình độ hiện tại và tự tin tiến về phía trước.</p><div class="btn-row"><a class="btn primary" href="/tests/">Bắt đầu kiểm tra ↗</a><a class="btn ghost" href="/movies/">Khám phá phim song ngữ ↗</a></div></div><div class="cta-art" aria-hidden="true">🌍✈️</div></div>
 </section>
 <!-- Interactive English Street moved to the bottom of the demo homepage -->
-<section class="section soft" id="map" aria-labelledby="map-title"><div class="ali-flow-decor flow-map" aria-hidden="true"><div class="ali-world-art world-pins" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 280" aria-hidden="true" focusable="false"><defs><radialGradient id="vivid-art-11-g"><stop stop-color="#a5d9f4"/><stop offset="1" stop-color="#427da9"/></radialGradient></defs><g transform="translate(98 140)"><circle r="75" fill="url(#vivid-art-11-g)" stroke="#e6c18a" stroke-width="6"/><g fill="#efce9b"><path d="M-56 -37 -24 -52 9 -39 12 -17 -7 -2 -3 15 -24 25 -33 5 -55 -7Z"/><path d="M16 -43 45 -43 67 -15 46 7 29 0 19 27 5 16 2 -12Z"/><path d="M-9 33 16 20 30 40 11 66 -3 53Z"/></g><g fill="none" stroke="#e0f3ff" opacity=".4"><ellipse rx="37" ry="73"/><ellipse rx="68" ry="73"/><path d="M-73 0H73M-60 -35H60M-60 35H60"/></g><path d="M-74 -39Q-124 75 9 88Q107 82 92 -45" fill="none" stroke="#c88b49" stroke-width="5"/><path d="M0 90V115M-44 119H44" stroke="#b6804e" stroke-width="9" stroke-linecap="round"/></g><path d="M210 175Q305 15 388 154T565 125 760 40" stroke="#f28c3c" stroke-width="3" stroke-dasharray="7 8" fill="none"/><g transform="translate(210 148)"><path d="M0 31C-8 17-20 7-17 -7C-13 -29 13 -29 17 -7C20 7 8 17 0 31Z" fill="#f58c40" stroke="#fff" stroke-width="3"/><circle cy="-6" r="7" fill="#fff"/></g><g transform="translate(388 127)"><path d="M0 31C-8 17-20 7-17 -7C-13 -29 13 -29 17 -7C20 7 8 17 0 31Z" fill="#f58c40" stroke="#fff" stroke-width="3"/><circle cy="-6" r="7" fill="#fff"/></g><g transform="translate(565 98)"><path d="M0 31C-8 17-20 7-17 -7C-13 -29 13 -29 17 -7C20 7 8 17 0 31Z" fill="#f58c40" stroke="#fff" stroke-width="3"/><circle cy="-6" r="7" fill="#fff"/></g><g transform="translate(760 13)"><path d="M0 31C-8 17-20 7-17 -7C-13 -29 13 -29 17 -7C20 7 8 17 0 31Z" fill="#f58c40" stroke="#fff" stroke-width="3"/><circle cy="-6" r="7" fill="#fff"/></g></svg></div><svg class="flow-wave flow-top" viewBox="0 0 1440 82" preserveAspectRatio="none"><path d="M0 0H1440V24C1200 68 1050 8 790 27S270 76 0 34Z" fill="#edf6fc"/><path d="M0 34C270 76 530 46 790 27S1200 68 1440 24" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="2"/></svg><div class="flow-globe"></div><svg class="flow-route flip" viewBox="0 0 400 230"><path class="flow-dash" d="M-18 188C78 170 45 46 142 50S208 151 301 98 390 23 430 32"/><circle class="flow-dot" cx="142" cy="50" r="5"/><circle class="flow-dot" cx="301" cy="98" r="4"/><g class="flow-plane" transform="translate(315 82) rotate(-20) scale(.65)"><g fill="currentColor"><path d="M0 0 19-5 34-18 39-17 30-4 45-1 49 4 29 5 19 17 14 16 20 5 4 5Z"/></g></g></svg><svg class="flow-wave flow-bottom" viewBox="0 0 1440 82" preserveAspectRatio="none"><path d="M0 52C250 10 450 82 740 53S1200 7 1440 49V82H0Z" fill="#163451"/><path d="M0 52C250 10 450 82 740 53S1200 7 1440 49" fill="none" stroke="#fff" stroke-opacity=".78" stroke-width="2"/></svg></div>
- <div class="street-intro scroll-reveal"><div class="body">
-  <h2 id="map-title">BẠN ĐANG Ở ĐÂU TRÊN <em>BẢN ĐỒ TIẾNG ANH?</em></h2>
-  <p>Một con phố, nhiều hành trình. Khám phá các mốc học tập cùng ALI Explorer; chuyển qua IELTS hoặc TOEIC để thử các thang điểm khác nhau.</p>
- </div><a href="/tests/" class="btn primary">Kiểm tra trình độ thật ↗</a></div>
- <div class="street-shell scroll-reveal">
-  <div class="street-topbar">
-   <div class="street-world-name"><span aria-hidden="true">✈</span> ALI EXPLORER · ENGLISH STREET</div>
-   <div class="street-tabs" role="tablist" aria-label="Chọn thang đánh giá">
-    <button class="street-tab" type="button" role="tab" data-street-mode="cefr" id="street-tab-cefr" aria-controls="street-score-panel" aria-selected="true">CEFR</button>
-    <button class="street-tab" type="button" role="tab" data-street-mode="ielts" id="street-tab-ielts" aria-controls="street-score-panel" aria-selected="false">IELTS</button>
-    <button class="street-tab" type="button" role="tab" data-street-mode="toeic" id="street-tab-toeic" aria-controls="street-score-panel" aria-selected="false">TOEIC</button>
-   </div>
-  </div>
-  <div class="street-world-viewport" id="street-viewport" aria-label="Bản đồ con phố có thể di chuyển trên điện thoại, chạm mốc CEFR để dẫn nhân vật tới đó">
-   <div class="street-stage street-world" id="street-world" data-mode="cefr">
-    <img class="street-illustration" src="/assets/ali-english-street-world.svg" loading="lazy" draggable="false" alt="Con phố ALI English minh họa 2.5D với hiệu sách, thư viện, nhà ga, thành phố và học viện trên đồi"/>
-    <svg class="street-route" viewBox="0 0 1400 760" width="1400" height="760" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-     <path class="route-base" d="M73 707C202 656 282 652 392 589S564 529 673 480S846 409 964 378S1126 299 1310 234" />
-     <path class="route-lit" id="street-lit" d="M73 707C202 656 282 652 392 589S564 529 673 480S846 409 964 378S1126 299 1310 234"/>
-     <g class="street-character" id="street-character" transform="translate(95 705)"><ellipse cx="0" cy="-1" rx="22" ry="7" opacity=".23" fill="#375F49"/><g class="street-walker"><image href="/assets/ali-explorer-character.svg" x="-48" y="-126" width="96" height="126"/></g></g>
-    </svg>
-    <button type="button" class="street-node" data-cefr="Pre-A1" style="left:95px;top:667px" aria-label="Khám phá cấp độ Pre-A1, Bắt đầu" aria-pressed="true"><span class="node-icon" aria-hidden="true">🌱</span><strong class="node-code">Pre-A1</strong><span class="node-name">Bắt đầu</span></button>
-<button type="button" class="street-node" data-cefr="A1" style="left:270px;top:625px" aria-label="Khám phá cấp độ A1, Starter Village" aria-pressed="false"><span class="node-icon" aria-hidden="true">🏡</span><strong class="node-code">A1</strong><span class="node-name">Starter Village</span></button>
-<button type="button" class="street-node" data-cefr="A2" style="left:480px;top:539px" aria-label="Khám phá cấp độ A2, Learning Town" aria-pressed="false"><span class="node-icon" aria-hidden="true">📚</span><strong class="node-code">A2</strong><span class="node-name">Learning Town</span></button>
-<button type="button" class="street-node" data-cefr="B1" style="left:681px;top:444px" aria-label="Khám phá cấp độ B1, Explorer Station" aria-pressed="false"><span class="node-icon" aria-hidden="true">🚉</span><strong class="node-code">B1</strong><span class="node-name">Explorer Station</span></button>
-<button type="button" class="street-node" data-cefr="B2" style="left:912px;top:385px" aria-label="Khám phá cấp độ B2, Global Bridge" aria-pressed="false"><span class="node-icon" aria-hidden="true">🌉</span><strong class="node-code">B2</strong><span class="node-name">Global Bridge</span></button>
-<button type="button" class="street-node" data-cefr="C1" style="left:1102px;top:285px" aria-label="Khám phá cấp độ C1, Global City" aria-pressed="false"><span class="node-icon" aria-hidden="true">🏙️</span><strong class="node-code">C1</strong><span class="node-name">Global City</span></button>
-<button type="button" class="street-node" data-cefr="C2" style="left:1283px;top:213px" aria-label="Khám phá cấp độ C2, Master Academy" aria-pressed="false"><span class="node-icon" aria-hidden="true">🏰</span><strong class="node-code">C2</strong><span class="node-name">Master Academy</span></button>
-    <div class="street-map-tag">🌍 YOUR ENGLISH · YOUR FUTURE</div>
-   </div>
-   <div class="street-help" id="street-map-hint">👆 Chọn địa điểm hoặc cấp độ</div>
-   <div class="street-arrows"><button class="street-arrow" type="button" id="street-back" aria-label="Quay về trạm trước">‹</button><button class="street-arrow" type="button" id="street-forward" aria-label="Đi đến trạm tiếp theo">›</button></div>
-  </div>
-  <div class="street-controlpanel" id="street-score-panel" role="tabpanel" aria-labelledby="street-tab-cefr">
-   <div class="street-info" aria-live="polite">
-    <div class="street-info-icon" id="street-info-icon" aria-hidden="true">🌱</div>
-    <div class="street-info-body"><span class="micro" id="street-info-top">ĐIỂM XUẤT PHÁT</span><h3 id="street-info-title">Pre-A1 · Bắt đầu hành trình</h3><p id="street-info-desc">Làm quen với những từ và câu tiếng Anh đầu tiên. Đây là mô phỏng vị trí trên bản đồ, không phải kết quả kiểm tra của bạn.</p></div>
-   </div>
-   <div class="street-score-area">
-    <div id="street-cefr-controls" class="street-level-shortcuts" aria-label="Các cấp độ CEFR"><button type="button" class="street-shortcut" data-cefr-shortcut="Pre-A1" aria-pressed="true">Pre-A1</button><button type="button" class="street-shortcut" data-cefr-shortcut="A1" aria-pressed="false">A1</button><button type="button" class="street-shortcut" data-cefr-shortcut="A2" aria-pressed="false">A2</button><button type="button" class="street-shortcut" data-cefr-shortcut="B1" aria-pressed="false">B1</button><button type="button" class="street-shortcut" data-cefr-shortcut="B2" aria-pressed="false">B2</button><button type="button" class="street-shortcut" data-cefr-shortcut="C1" aria-pressed="false">C1</button><button type="button" class="street-shortcut" data-cefr-shortcut="C2" aria-pressed="false">C2</button></div>
-    <div class="street-scores" id="street-range-card" hidden>
-     <div class="street-score-modes" id="street-toeic-skills" hidden aria-label="Chọn kỹ năng TOEIC">
-      <button class="street-score-mode" type="button" data-toeic-skill="lr" aria-pressed="true">Listening &amp; Reading</button>
-      <button class="street-score-mode" type="button" data-toeic-skill="speaking" aria-pressed="false">Speaking</button>
-      <button class="street-score-mode" type="button" data-toeic-skill="writing" aria-pressed="false">Writing</button>
-     </div>
-     <div class="street-score-title"><span id="street-score-caption">IELTS Overall Band</span><output class="street-score-value" id="street-score-value" for="street-score-range">5.0</output></div>
-     <input id="street-score-range" type="range" min="0" max="9" step=".5" value="5" aria-label="Chọn điểm thi"/>
-     <div class="street-score-foot"><span id="street-score-low">0.0</span><div class="street-score-buttons"><button class="street-score-step" type="button" id="street-score-minus" aria-label="Giảm điểm một bước">−</button><button class="street-score-step" type="button" id="street-score-plus" aria-label="Tăng điểm một bước">+</button></div><span id="street-score-high">9.0</span></div>
-    </div>
-   </div>
-  </div>
- </div>
- <div class="street-hint"><span>🧭 <b>Chế độ CEFR:</b> chạm trạm để di chuyển. <b>IELTS / TOEIC:</b> kéo thanh điểm và xem nhân vật đi theo hành trình.</span><span>Điểm số và vị trí chỉ minh họa; không phải quy đổi chính thức giữa các thang.</span></div>
+<section class="section soft ali-static-world" id="map" aria-labelledby="map-title">
+  <div class="street-intro scroll-reveal"><div class="body"><h2 id="map-title">BẠN ĐANG Ở ĐÂU TRÊN <em>BẢN ĐỒ TIẾNG ANH?</em></h2><p>Khám phá trình độ hiện tại và tìm lộ trình học tiếng Anh phù hợp với mục tiêu của bạn.</p></div><a class="btn primary" href="/tests/">Kiểm tra trình độ ngay ↗</a></div>
+  <figure class="static-world-image"><img src="/assets/global/english-world-journey.webp?v=1" width="640" height="174" loading="lazy" decoding="async" alt="Bản đồ thế giới xanh nhạt, quả địa cầu, sách, biển chỉ đường, các điểm định vị màu cam và đường bay quốc tế."></figure>
 </section>
 
 </main>
@@ -705,197 +663,6 @@ body{background:#faf8f6;color:var(--ink)}.page{max-width:1600px;padding:0 16px 1
  nav.querySelectorAll('a').forEach(function(link){link.addEventListener('click',function(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰';menu.setAttribute('aria-label','Mở menu');});});
  document.addEventListener('keydown',function(e){if(e.key==='Escape'){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰';}});
 
-
- // ALI English Street — three independent scales, one artistic journey.
- var streetViewport=document.getElementById('street-viewport');
- var streetWorld=document.getElementById('street-world');
- var streetPath=streetWorld.querySelector('.route-base');
- var streetLit=document.getElementById('street-lit');
- var streetCharacter=document.getElementById('street-character');
- var streetPins=[].slice.call(streetWorld.querySelectorAll('[data-cefr]'));
- var streetShortcuts=[].slice.call(document.querySelectorAll('[data-cefr-shortcut]'));
- var streetTabs=[].slice.call(document.querySelectorAll('[data-street-mode]'));
- var streetSkills=[].slice.call(document.querySelectorAll('[data-toeic-skill]'));
- var streetScore=document.getElementById('street-score-range');
- var streetMode='cefr',streetSkill='lr',streetSelected='Pre-A1',streetCurrent=0,streetDestination=0;
- var streetLength=streetPath.getTotalLength(),streetRAF=null,streetArrivalTimer=null;
- var streetScale=1,streetPanX=0,streetPanY=0,streetDrag=null,streetScoreData={ielts:5,lr:450,speaking:100,writing:100};
- var streetStops=[
-  {id:'Pre-A1',x:95,y:705,title:'Pre-A1 · Khởi hành',icon:'🌱',desc:'Bước đầu làm quen với chữ cái, từ vựng và những câu tiếng Anh đơn giản.'},
-  {id:'A1',x:260,y:656,title:'A1 · Starter Village',icon:'🏡',desc:'Giới thiệu bản thân, hỏi đáp ngắn và sử dụng vốn từ cơ bản hằng ngày.'},
-  {id:'A2',x:450,y:565,title:'A2 · Learning Town',icon:'📚',desc:'Giao tiếp về những chủ đề quen thuộc và xây dựng nền tảng vững hơn.'},
-  {id:'B1',x:675,y:477,title:'B1 · Explorer Station',icon:'🚉',desc:'Diễn đạt quan điểm và xử lý các tình huống giao tiếp thường gặp.'},
-  {id:'B2',x:884,y:408,title:'B2 · Global Bridge',icon:'🌉',desc:'Trao đổi tự tin, giải thích ý tưởng và theo đuổi những mục tiêu mới.'},
-  {id:'C1',x:1095,y:329,title:'C1 · Global City',icon:'🏙️',desc:'Sử dụng tiếng Anh linh hoạt trong bối cảnh học thuật và nghề nghiệp.'},
-  {id:'C2',x:1276,y:247,title:'C2 · Master Academy',icon:'🏰',desc:'Sử dụng ngôn ngữ thành thạo và tinh tế trong nhiều tình huống phức tạp.'}
- ];
- function streetNear(x,y){
-  var best=0,dist=Infinity;
-  for(var n=0;n<=1200;n++){
-   var d=streetLength*n/1200,p=streetPath.getPointAtLength(d),v=(p.x-x)*(p.x-x)+(p.y-y)*(p.y-y);
-   if(v<dist){dist=v;best=d;}
-  }
-  return best;
- }
- streetStops.forEach(function(stop){stop.distance=streetNear(stop.x,stop.y);});
- streetLit.style.strokeDasharray=streetLength+' '+streetLength;
- function streetPosition(distance,isWalking){
-  var d=Math.max(0,Math.min(streetLength,distance));
-  var p=streetPath.getPointAtLength(d);
-  streetCharacter.setAttribute('transform','translate('+p.x.toFixed(2)+' '+p.y.toFixed(2)+')');
-  streetCharacter.classList.toggle('walking',!!isWalking);
-  streetLit.style.strokeDasharray=d.toFixed(2)+' '+streetLength.toFixed(2);
-  return p;
- }
- function streetCamera(){
-  var w=streetViewport.clientWidth,h=streetViewport.clientHeight;
-  var small=w<820;
-  // Desktop fits the entire town. Mobile presents a readable, close-up camera.
-  streetScale=small?Math.max(.64,Math.min(.81,w/520)):w/1400;
-  var pw=1400*streetScale,ph=760*streetScale;
-  var focus=streetPath.getPointAtLength(streetCurrent);
-  var minX=Math.min(0,w-pw),minY=Math.min(0,h-ph);
-  if(!small){streetPanX=0;streetPanY=(h-ph)/2;}
-  else{
-   if(streetDrag&&streetDrag.active){streetPanX=Math.max(minX,Math.min(0,streetPanX));}
-   else streetPanX=Math.max(minX,Math.min(0,w*.52-focus.x*streetScale));
-   streetPanY=Math.max(minY,Math.min(0,h*.7-focus.y*streetScale));
-  }
-  streetWorld.style.transform='translate3d('+streetPanX.toFixed(2)+'px,'+streetPanY.toFixed(2)+'px,0) scale('+streetScale.toFixed(4)+')';
- }
- function streetDraw(distance,walking){streetPosition(distance,walking);streetCamera();}
- function streetMove(distance,onArrive){
-  streetDestination=Math.max(0,Math.min(streetLength,distance));
-  if(streetArrivalTimer){clearTimeout(streetArrivalTimer);streetArrivalTimer=null;}
-  if(streetRAF!==null){cancelAnimationFrame(streetRAF);streetRAF=null;}
-  streetCharacter.classList.remove('arrived');
-  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches||Math.abs(streetDestination-streetCurrent)<.25){
-   streetCurrent=streetDestination;streetDraw(streetCurrent,false);if(typeof onArrive==="function")onArrive();return;
-  }
-  var origin=streetCurrent,target=streetDestination;
-  var duration=Math.max(530,Math.min(2400,Math.abs(target-origin)*2.15+470));
-  var start=null;
-  function frame(now){
-   if(start===null)start=now;
-   var t=Math.min(1,(now-start)/duration);
-   var eased=t*t*(3-2*t);
-   streetCurrent=origin+(target-origin)*eased;
-   streetDraw(streetCurrent,t<1);
-   if(t<1)streetRAF=requestAnimationFrame(frame);
-   else{
-    streetRAF=null;streetCurrent=target;streetDraw(target,false);
-    streetCharacter.classList.add('arrived');
-    streetArrivalTimer=setTimeout(function(){streetCharacter.classList.remove('arrived');},490);
-    if(typeof onArrive==='function')onArrive();
-   }
-  }
-  streetRAF=requestAnimationFrame(frame);
- }
- function streetInfo(title,desc,icon,upper){
-  document.getElementById('street-info-title').textContent=title;
-  document.getElementById('street-info-desc').textContent=desc;
-  document.getElementById('street-info-icon').textContent=icon;
-  document.getElementById('street-info-top').textContent=upper;
- }
- function streetHighlight(){
-  streetPins.forEach(function(pin){pin.setAttribute('aria-pressed',String(streetMode==='cefr'&&pin.dataset.cefr===streetSelected));});
-  streetShortcuts.forEach(function(b){b.setAttribute('aria-pressed',String(streetMode==='cefr'&&b.dataset.cefrShortcut===streetSelected));});
- }
- function streetSetCefr(id){
-  var stop=streetStops.find(function(s){return s.id===id;});if(!stop)return;
-  if(streetMode!=='cefr')streetSetMode('cefr');
-  streetSelected=id;
-  streetInfo(stop.title,stop.desc,stop.icon,'CEFR · VỊ TRÍ MINH HỌA');
-  streetHighlight();streetMove(stop.distance);
- }
- function streetScoreConfig(){
-  if(streetMode==='ielts')return {min:0,max:9,step:.5,value:streetScoreData.ielts,tag:'IELTS Overall Band',unit:'band'};
-  if(streetSkill==='lr')return {min:10,max:990,step:5,value:streetScoreData.lr,tag:'TOEIC Listening & Reading',unit:'điểm'};
-  return {min:0,max:200,step:10,value:streetScoreData[streetSkill],tag:'TOEIC '+(streetSkill==='speaking'?'Speaking':'Writing'),unit:'điểm'};
- }
- function streetFormat(value){return streetMode==='ielts'?Number(value).toFixed(1):String(Math.round(value));}
- function streetUpdateScore(pan){
-  var cfg=streetScoreConfig(),value=Number(streetScore.value);
-  value=Math.min(cfg.max,Math.max(cfg.min,value));
-  if(streetMode==='ielts')streetScoreData.ielts=value;else streetScoreData[streetSkill]=value;
-  var ratio=(value-cfg.min)/(cfg.max-cfg.min);
-  document.getElementById('street-score-value').textContent=streetFormat(value);
-  streetScore.setAttribute('aria-valuetext',streetFormat(value)+' '+cfg.unit+' · '+cfg.tag);
-  streetScore.style.backgroundSize=(ratio*100)+'% 100%';
-  streetInfo(streetFormat(value)+' '+cfg.unit+' · '+cfg.tag,
-    'Vị trí minh họa trên English Street theo thang '+cfg.tag+'. Không dùng vị trí để quy đổi sang CEFR, IELTS hoặc TOEIC khác. Chọn bài test thật để biết năng lực hiện tại.',
-    streetMode==='ielts'?'📘':'🎧','THANG ĐIỂM ĐƯỢC CHỌN');
-  if(pan!==false)streetMove(streetLength*ratio);else{streetCurrent=streetLength*ratio;streetDestination=streetCurrent;streetDraw(streetCurrent,false);}
- }
- function streetRefreshConfig(){
-  var c=streetScoreConfig();
-  streetScore.min=c.min;streetScore.max=c.max;streetScore.step=c.step;streetScore.value=c.value;
-  document.getElementById('street-score-low').textContent=streetMode==='ielts'?'0.0':String(c.min);
-  document.getElementById('street-score-high').textContent=streetMode==='ielts'?'9.0':String(c.max);
-  document.getElementById('street-score-caption').textContent=c.tag;
-  streetSkills.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.toeicSkill===streetSkill));});
-  streetUpdateScore(true);
- }
- function streetSetMode(mode){
-  if(!['explore','cefr','ielts','toeic'].includes(mode))return;
-  streetMode=mode;
-  streetWorld.dataset.mode=mode==='explore'?'explore':(mode==='cefr'?'cefr':'score');
-  streetTabs.forEach(function(tab){tab.setAttribute('aria-selected',String(tab.dataset.streetMode===mode));tab.tabIndex=tab.dataset.streetMode===mode?0:-1;});
-  document.getElementById('street-score-panel').setAttribute('aria-labelledby','street-tab-'+mode);
-  document.getElementById('street-v7-explore-panel').hidden=mode!=='explore';
-  document.getElementById('street-cefr-controls').hidden=mode!=='cefr';
-  document.getElementById('street-range-card').hidden=mode==='cefr';
-  document.getElementById('street-toeic-skills').hidden=mode!=='toeic';
-  document.getElementById('street-map-hint').textContent=mode==='explore'?'🏙️ Chọn một địa điểm để nhận mini-quest':(mode==='cefr'?'👆 Chọn mốc CEFR để đi tới':'🎯 Kéo thanh điểm phía dưới để di chuyển');
-  streetPins.forEach(function(pin){pin.disabled=mode!=='cefr';});
-  streetHighlight();
-  if(mode==='explore'){
-   streetInfo('English Street · Chọn địa điểm','Ghé Bookstore, Café hoặc Cinema để luyện tiếng Anh qua thử thách ngắn.','🏙️','ALI EXPLORER · KHÁM PHÁ TỰ DO');
-   streetMove(streetStops[0].distance);
-  }else if(mode==='cefr')streetSetCefr(streetSelected);
-  else streetRefreshConfig();
-  if(window.ALIExplorerV7&&typeof window.ALIExplorerV7.onModeChange==='function')window.ALIExplorerV7.onModeChange(mode);
- }
- streetPins.forEach(function(pin){pin.addEventListener('click',function(){if(streetMode==='cefr')streetSetCefr(pin.dataset.cefr);});});
- streetShortcuts.forEach(function(btn){btn.addEventListener('click',function(){streetSetCefr(btn.dataset.cefrShortcut);});});
- streetTabs.forEach(function(tab){
-  tab.addEventListener('click',function(){streetSetMode(tab.dataset.streetMode);});
-  tab.addEventListener('keydown',function(e){if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();var t=[].slice.call(document.querySelectorAll('[data-street-mode]'));var i=t.indexOf(tab),next=t[(i+(e.key==='ArrowRight'?1:t.length-1))%t.length];next.focus();streetSetMode(next.dataset.streetMode);}});
- });
- streetSkills.forEach(function(btn){btn.addEventListener('click',function(){streetSkill=btn.dataset.toeicSkill;streetRefreshConfig();});});
- streetScore.addEventListener('input',function(){streetUpdateScore(true);});
- document.getElementById('street-score-minus').addEventListener('click',function(){streetScore.value=String(Math.max(Number(streetScore.min),Number(streetScore.value)-Number(streetScore.step)));streetUpdateScore(true);});
- document.getElementById('street-score-plus').addEventListener('click',function(){streetScore.value=String(Math.min(Number(streetScore.max),Number(streetScore.value)+Number(streetScore.step)));streetUpdateScore(true);});
- var streetStepIdx=0;
- function streetGoStep(diff){
-  if(streetMode==='explore'){var q=['bookstore','cinema','cafe'];streetStepIdx=(streetStepIdx+diff+q.length)%q.length;var pin=document.querySelector('[data-place="'+q[streetStepIdx]+'"]');if(pin)pin.click();return;}
-  if(streetMode==='cefr'){var i=streetStops.findIndex(function(s){return s.id===streetSelected;});streetSetCefr(streetStops[Math.max(0,Math.min(streetStops.length-1,i+diff))].id);}
-  else{streetScore.value=String(Math.max(Number(streetScore.min),Math.min(Number(streetScore.max),Number(streetScore.value)+diff*Number(streetScore.step))));streetUpdateScore(true);}
- }
- document.getElementById('street-back').addEventListener('click',function(){streetGoStep(-1);});
- document.getElementById('street-forward').addEventListener('click',function(){streetGoStep(1);});
- // Horizontal pointer pan without intercepting normal vertical page scrolling.
- streetViewport.addEventListener('pointerdown',function(e){
-  if(e.target.closest('button'))return;
-  if(streetViewport.clientWidth>=820)return;
-  streetDrag={x:e.clientX,origin:streetPanX,active:true};
- });
- streetViewport.addEventListener('pointermove',function(e){
-  if(!streetDrag||!streetDrag.active)return;
-  var dx=e.clientX-streetDrag.x;
-  if(Math.abs(dx)<3)return;
-  var minX=Math.min(0,streetViewport.clientWidth-1400*streetScale);
-  streetPanX=Math.max(minX,Math.min(0,streetDrag.origin+dx));
-  streetWorld.style.transform='translate3d('+streetPanX.toFixed(2)+'px,'+streetPanY.toFixed(2)+'px,0) scale('+streetScale.toFixed(4)+')';
- });
- function streetEndPan(){if(streetDrag){streetDrag.active=false;streetDrag=null;}}
- streetViewport.addEventListener('pointerup',streetEndPan);
- streetViewport.addEventListener('pointercancel',streetEndPan);
- streetViewport.addEventListener('pointerleave',streetEndPan);
- window.addEventListener('resize',function(){streetCamera();},{passive:true});
- streetCurrent=streetStops[0].distance;streetDestination=streetCurrent;streetDraw(streetCurrent,false);
- window.ALIStreetDemo={getMode:function(){return streetMode;},setMode:streetSetMode,travelTo:function(x,y,callback){streetMove(streetNear(x,y),callback);}};
- streetSetCefr('Pre-A1');
 
  var paths={
   student:['Sinh viên · Tự tin từ nền tảng','Kiểm tra đầu vào, củng cố giao tiếp và chọn mục tiêu TOEIC/IELTS theo nhu cầu học tập, thực tập.'],
@@ -948,7 +715,7 @@ body{background:#faf8f6;color:var(--ink)}.page{max-width:1600px;padding:0 16px 1
  if(!prefers&&window.matchMedia('(pointer:fine)').matches){hero.addEventListener('pointermove',function(e){var r=hero.getBoundingClientRect();var x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;art.style.setProperty('--mx',(x*12).toFixed(1)+'px');art.style.setProperty('--my',(y*10).toFixed(1)+'px');});hero.addEventListener('pointerleave',function(){art.style.setProperty('--mx','0px');art.style.setProperty('--my','0px');});}
 })();
 </script>
-<script src="/assets/ali-explorer-v7.js?v=2"></script>
+
 <script>(function(){var el=document.querySelector('.agv2');if(!el)return;var buttons=el.querySelectorAll('.agv-answer'),feedback=el.querySelector('#agv-feedback');buttons.forEach(function(b){b.addEventListener('click',function(){buttons.forEach(function(x){x.classList.toggle('selected',x===b);x.setAttribute('aria-pressed',String(x===b));});feedback.textContent=b.dataset.choice==='B'?'40%':'Thử lại nhé';});});})();</script>
 <script>(function(){document.querySelectorAll('.journey-steps-grid,.skill-grid,.photos,.community,.partners').forEach(function(g){Array.from(g.children).forEach(function(el,i){el.style.setProperty('--reveal-delay',Math.min(i*75,300)+'ms');});});})();</script>
 <script id="ali-flow-motion">(function(){if(!('IntersectionObserver' in window))return;var nodes=document.querySelectorAll('.ali-flow-decor');var ob=new IntersectionObserver(function(items){items.forEach(function(e){e.target.classList.toggle('flow-idle',!e.isIntersecting);});},{rootMargin:'180px'});nodes.forEach(function(n){ob.observe(n);});})();</script>
