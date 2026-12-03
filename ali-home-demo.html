@@ -733,6 +733,171 @@ body{background:#faf8f6;color:var(--ink)}.page{max-width:1600px;padding:0 16px 1
 @media(max-width:420px){#story .j-station-list{padding-left:28px}#story .j-card{padding-left:12px;padding-right:12px}#story .j-balloon{display:none}#story .j-world-map{opacity:.16}#story .j-cloudbank{opacity:.6}}
 @media(prefers-reduced-motion:reduce){#story .j-rich-background *{animation:none!important}}
 </style>
+<style id="ali-responsive-layout">
+/* Full-bleed artwork, fluid content gutters, accessible responsive layout. */
+:root{--ali-gutter:clamp(18px,4.6vw,88px);--ali-content:1760px;--ali-inset:max(var(--ali-gutter),calc((100% - var(--ali-content))/2));}
+html{scroll-padding-top:24px}
+body{width:100%;min-width:0}
+.page{width:100%;max-width:none!important;margin:0;padding:0!important}
+.shell{width:100%;max-width:none;margin:0!important;border:0;border-radius:0;box-shadow:none}
+.shell main{width:100%;min-width:0}
+.shell main>section{width:100%;max-width:none;min-width:0}
+.shell main>section.section:not(#map){padding-left:var(--ali-inset);padding-right:var(--ali-inset)}
+.shell main>section#story{padding-left:var(--ali-inset);padding-right:var(--ali-inset)}
+.shell .navbar{left:max(16px,calc((100% - 1840px)/2));right:max(16px,calc((100% - 1840px)/2));top:14px;gap:clamp(8px,1vw,16px);padding:10px clamp(12px,1.3vw,22px)}
+.navbar .brand,.navbar .navbtn,.navbar .demo-phone{flex:0 0 auto}
+.navbar .navlinks{min-width:0;justify-content:center;gap:clamp(2px,.45vw,9px)}
+.navbar .navlinks a{font-size:clamp(12px,.92vw,15px);padding:10px clamp(7px,.8vw,13px)}
+.navbar .navbtn{font-size:12px;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+.navbar .demo-phone{font-size:clamp(12px,.9vw,15px)}
+#home .agv-layout{width:100%;max-width:var(--ali-content);padding-inline:var(--ali-gutter);grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,3vw,48px)}
+#home .agv-copy{max-width:680px}
+#home .agv-scene{width:100%;max-width:680px;justify-self:center;container-type:inline-size}
+#home #hero-title{font-size:clamp(29px,10.15cqi,76px)}
+#home .agv-quiz{max-width:440px}
+#home .agv-quiz h2{overflow-wrap:normal;word-break:normal}
+#home .agv-buttons,#home .agv-benefits{display:flex;flex-wrap:wrap}
+#home .agv-btn{min-height:44px;max-width:100%;white-space:normal;text-align:center}
+#home .agv-benefits span{white-space:normal}
+#story .j-stairs{max-width:var(--ali-content)}
+#story .j-station-list{grid-template-columns:repeat(3,minmax(0,1fr))}
+#story .j-card h3{overflow-wrap:normal;text-wrap:balance}
+#story .j-card a{max-width:100%;min-height:44px;white-space:normal}
+.shell main .section-heading .body,.shell main .street-intro .body{min-width:0}
+.shell main .ali-phrase-title .ali-title-line{white-space:normal;text-wrap:balance}
+.shell main .section-heading h2,.shell main .route-copy h2,.shell main .event-body h2,.shell main .cta h2{overflow-wrap:normal;text-wrap:balance}
+.shell main .skill-grid,.shell main .photos,.shell main .community,.shell main .partners,.shell main .route-layout,.shell main .event-feature,.shell main .cta{min-width:0}
+.shell main .skill-grid>*,.shell main .photos>*,.shell main .community>*,.shell main .partners>*,.shell main .route-layout>*,.shell main .event-feature>*,.shell main .cta>*{min-width:0}
+#explore .skill-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+#partners .partners{grid-template-columns:repeat(5,minmax(0,1fr))}
+#teachers .photos{grid-template-columns:repeat(3,minmax(0,1fr))}
+#community .community{grid-template-columns:repeat(4,minmax(0,1fr))}
+#cinema .cinema-rail{max-width:100%;min-width:0;touch-action:pan-x pan-y;overscroll-behavior-x:contain}
+#cinema .cinema-card{flex-basis:clamp(215px,24%,320px)}
+#cinema .cinema-stage{min-width:0;max-width:100%}
+#map.ali-island-world .street-intro,#map .island-details{max-width:var(--ali-content);margin-left:auto;margin-right:auto;width:calc(100% - 2 * var(--ali-gutter))}
+#map.ali-island-world .street-intro{padding-inline:0}
+#map .island-landscape{max-width:var(--ali-content);width:calc(100% - 2 * var(--ali-gutter));margin-inline:auto}
+#map .island-info{min-width:0}
+#map .island-info small{overflow-wrap:normal;text-wrap:balance}
+.shell .global-footer{padding-inline:var(--ali-inset)}
+.shell .footer-columns{grid-template-columns:minmax(0,1.65fr) repeat(4,minmax(0,1fr));max-width:var(--ali-content);margin:auto}
+.shell .footer-columns>div{min-width:0}
+.shell .footer-bottom{margin-inline:0;padding-inline:0}
+@media(min-width:1800px){
+ #home .agv-layout{padding-inline:0;padding-top:126px;padding-bottom:clamp(128px,8vw,175px)}
+ #home .agv-scene{height:500px}
+ .shell main>section#home.agv2{--hero-skyline-height:clamp(280px,17vw,430px)}
+ #story .j-card{min-height:250px}
+ #cinema .cinema-card{flex-basis:calc((100% - 68px)/5);max-width:none}
+ #map .island-info small{font-size:13px}
+}
+@media(max-width:1180px){
+ .shell .navbar{gap:8px;padding:9px 12px}
+ .navbar .navlinks a{font-size:11px;padding:10px 7px}
+ .navbar .demo-phone{font-size:11px}
+ .navbar .navbtn{font-size:11px;padding:10px 13px}
+ #home .agv-layout{gap:20px}
+ #home .agv-quiz{padding:clamp(13px,2vw,22px)}
+ #home .agv2 .agv-answer{font-size:13px}
+ #map .island-info small{font-size:11px}
+}
+@media(max-width:1050px){
+ .shell .navbar{left:14px;right:14px;top:12px;gap:10px;justify-content:space-between}
+ .navbar .menu-toggle{display:grid;place-items:center;flex:0 0 44px}
+ .navbar .navlinks{display:none;position:absolute;left:0;right:0;top:calc(100% + 8px);max-height:70vh;overflow:auto;padding:12px;flex-direction:column;align-items:stretch;gap:3px;border-radius:18px;background:#fffdf9;border:1px solid #f1dfd1;box-shadow:0 12px 30px #24364826}
+ .navbar .navlinks.open{display:flex}
+ .navbar .navlinks a{font-size:14px;min-height:44px;display:flex;align-items:center;padding:10px 14px;border-radius:12px}
+ .navbar .navbtn{margin-left:auto}
+ .navbar .demo-phone{display:none}
+ #explore .skill-grid,#community .community{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #map .island-flight{display:none}
+ #map .island-grid{height:auto;grid-template-columns:repeat(4,minmax(0,1fr));gap:27px 15px;padding:20px 5px}
+ #map .ali-island{transform:none;align-self:stretch}
+ #map .island-landscape{min-height:0}
+ #map .island-info{min-height:126px}
+ .shell .footer-columns{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .shell .footer-columns>div:first-child{grid-column:1/-1}
+}
+@media(max-width:850px){
+ :root{--ali-gutter:clamp(16px,4.4vw,36px)}
+ #home .agv-layout{grid-template-columns:minmax(0,1fr);max-width:720px;padding-top:110px;padding-bottom:clamp(80px,14vw,120px);gap:12px}
+ #home .agv-copy{max-width:100%}
+ #home #hero-title{font-size:clamp(30px,10.15cqi,65px)}
+ #home .agv-scene{height:clamp(340px,65vw,460px);max-width:590px}
+ #home .agv-quiz{max-width:390px}
+ #cinema .cinema-card{flex-basis:clamp(220px,44%,285px)}
+ #partners .partners{grid-template-columns:repeat(3,minmax(0,1fr))}
+ #teachers .photos{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #map .island-details{grid-template-columns:minmax(0,1fr)}
+ #story .j-station-list{grid-template-columns:minmax(0,1fr);max-width:550px}
+ .shell main .section-heading{align-items:flex-start}
+ .shell main .route-layout,.shell main .event-feature,.shell main .cta{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:650px){
+ .shell main>section.section:not(#map){padding-left:var(--ali-gutter);padding-right:var(--ali-gutter)}
+ .shell .navbar{left:10px;right:10px;top:10px;gap:7px;padding:8px 10px}
+ .navbar .brand{font-size:16px;gap:6px}
+ .navbar .brand small{font-size:6px}
+ .navbar .brand .ali-shared-logo{width:32px!important;height:32px!important}
+ .navbar .navbtn{font-size:11px;padding:9px 11px}
+ .navbar .menu-toggle{width:42px;height:44px;flex-basis:42px}
+ #home .agv-layout{padding-top:96px;padding-bottom:86px}
+ #home .agv-btn{font-size:13px;padding:12px 15px}
+ #home .agv-copy>p{font-size:14px;line-height:1.7}
+ #home .agv-benefits{font-size:12px;gap:8px 12px}
+ #home .agv-quiz{width:76%;right:9%;top:10%;padding:15px}
+ #home .agv-tag{padding:9px 10px;font-size:10px}
+ #home .agv-tag small{font-size:9px}
+ #home .agv-level{bottom:1%;left:5%}
+ #map .island-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 12px}
+ #map .ali-island:last-child{grid-column:1/-1;justify-self:center;width:48%}
+ #map .island-info{min-height:112px}
+ #map .island-info small{font-size:12px}
+ #map .island-track button{min-height:44px}
+ #map .island-details{padding:18px}
+ #cinema .cinema-card{flex-basis:83%;max-width:300px}
+ #cinema .cinema-stage{padding:16px 12px 18px}
+ #cinema .cinema-filter,.shell main .path-option{min-height:44px}
+ #partners .partners{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #partners .partner-logo:last-child{grid-column:1/-1;justify-self:center;width:calc(50% - 4px)}
+ .shell .footer-columns{gap:22px 14px}
+ .shell .footer-bottom{margin-top:20px}
+}
+@media(max-width:390px){
+ .shell .navbar{gap:5px;padding:8px}
+ .navbar .brand{font-size:14px}
+ .navbar .brand small{font-size:5.5px}
+ .navbar .brand .ali-shared-logo{width:29px!important;height:29px!important}
+ .navbar .navbtn{font-size:10px;padding:8px}
+ .navbar .menu-toggle{width:38px;flex-basis:38px}
+ #home .agv-buttons{gap:8px}
+ #home .agv-btn{flex:1 1 130px;padding:11px 10px;font-size:12px}
+ #home .agv-scene{height:345px}
+ #home .agv-quiz{width:82%;right:5%;padding:12px}
+ #home .agv-quiz-head{font-size:9px}
+ #home .agv-overline{font-size:9px}
+ #home .agv-quiz h2{font-size:16px}
+ #home .agv-answer{font-size:12px;min-height:36px}
+ #home .agv-a1{left:0}
+ #home .agv-ready{right:0}
+ #explore .skill-grid,#teachers .photos{grid-template-columns:minmax(0,1fr)}
+ #explore .skill-card{min-height:0}
+ #map .island-info small{font-size:11px}
+ #map .island-details{padding:13px}
+ #map .island-track button{font-size:9px}
+}
+@media(max-width:340px){
+ .navbar .navbtn{display:none}
+ .navbar .menu-toggle{margin-left:auto}
+ #home #hero-title{font-size:clamp(23px,10cqi,33px)}
+ #map .island-grid{gap:22px 7px}
+ #map .island-info{padding:8px 3px}
+ .shell .footer-columns{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<style id="ali-mobile-nav-links">.navbar .navlinks .ali-mobile-contact,.navbar .navlinks .ali-mobile-test{display:none}@media(max-width:1050px){.navbar .navlinks .ali-mobile-contact{display:flex;color:#bc4908}}@media(max-width:340px){.navbar .navlinks .ali-mobile-test{display:flex;color:#bc4908}}</style>
 </head>
 <body>
 <div class="demo-ribbon"><strong>DESIGN DEMO</strong><span>Bản xem thử độc lập · Không thay thế trang chủ ALI</span><a href="/">Về trang hiện tại ↗</a></div>
@@ -741,7 +906,7 @@ body{background:#faf8f6;color:var(--ink)}.page{max-width:1600px;padding:0 16px 1
 <div class="shell">
 <header class="navbar" id="top">
   <a class="brand" href="/home-demo/" aria-label="ALI English Demo"><span class="ali-shared-logo" aria-hidden="true"></span><span>ALI ENGLISH<small>YOUR ENGLISH · YOUR FUTURE</small></span></a>
-  <nav class="navlinks" id="navlinks" aria-label="Điều hướng demo"><a href="#home">Trang chủ</a><a href="#cinema">Phim song ngữ</a><a href="#community">Tin tức</a><a href="#partners">Đối tác</a><a href="#events">Sự kiện</a></nav><a class="demo-phone" href="tel:0963075432">☎ 0963 075 432</a>
+  <nav class="navlinks" id="navlinks" aria-label="Điều hướng demo"><a href="#home">Trang chủ</a><a href="#cinema">Phim song ngữ</a><a href="#community">Tin tức</a><a href="#partners">Đối tác</a><a href="#events">Sự kiện</a><a class="ali-mobile-contact" href="tel:0963075432">Gọi 0963 075 432</a><a class="ali-mobile-test" href="/tests/">Kiểm tra trình độ ↗</a></nav><a class="demo-phone" href="tel:0963075432">☎ 0963 075 432</a>
   <a class="navbtn" href="/tests/">Kiểm tra trình độ ↗</a>
   <button class="menu-toggle" id="menu-toggle" aria-label="Mở menu" aria-controls="navlinks" aria-expanded="false">☰</button>
 </header>
@@ -967,5 +1132,6 @@ body{background:#faf8f6;color:var(--ink)}.page{max-width:1600px;padding:0 16px 1
  stations.forEach(st=>{const c=st.querySelector('.j-card');c.addEventListener('pointermove',e=>{if(!fine.matches||reduce.matches)return;const b=c.getBoundingClientRect();c.style.setProperty('--j-x',((.5-(e.clientY-b.top)/b.height)*5).toFixed(2)+'deg');c.style.setProperty('--j-y',(((e.clientX-b.left)/b.width-.5)*6).toFixed(2)+'deg')});c.addEventListener('pointerleave',()=>{c.style.setProperty('--j-x','0deg');c.style.setProperty('--j-y','0deg')});});
  window.addEventListener('scroll',queue,{passive:true});window.addEventListener('resize',reflow,{passive:true});if('ResizeObserver' in window)new ResizeObserver(reflow).observe(list);if(document.fonts)document.fonts.ready.then(reflow);reflow();
 })();</script>
+<script id="ali-responsive-nav">(function(){const m=document.getElementById('menu-toggle'),n=document.getElementById('navlinks');if(!m||!n)return;const q=matchMedia('(max-width:1050px)');function close(){n.classList.remove('open');m.setAttribute('aria-expanded','false');m.setAttribute('aria-label','Mở menu');m.textContent='☰'}if(q.addEventListener)q.addEventListener('change',close);else if(q.addListener)q.addListener(close);document.addEventListener('pointerdown',e=>{if(n.classList.contains('open')&&!e.target.closest('.navbar'))close()});})();</script>
 </body>
 </html>
