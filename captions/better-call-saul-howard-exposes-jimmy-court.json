@@ -32,7 +32,7 @@
       "start": 16,
       "end": 20,
       "en": "Objection. We haven't established the tape is evidence of anything.",
-      "vi": "Phản đối! Chúng ta chưa xác định được cuộn băng đó là bằng chứng của điều gì."
+      "vi": "Phản đối. Ta chưa xác định được cuộn băng chứng minh điều gì."
     },
     {
       "start": 20,
@@ -65,13 +65,13 @@
       "vi": "để cạy nó ra khỏi bàn làm việc của Charles."
     },
     {
-      "start": 34,
-      "end": 38,
+      "start": 35.49,
+      "end": 38.81,
       "en": "He then broke the cassette into pieces and went on to confront his brother.",
       "vi": "Sau đó anh ta đập nát cuộn băng rồi đối đầu với anh trai mình."
     },
     {
-      "start": 38,
+      "start": 39.54,
       "end": 42,
       "en": "What happened after the defendant smashed this tape?",
       "vi": "Chuyện gì xảy ra sau khi bị cáo đập nát cuộn băng?"
@@ -335,8 +335,8 @@
       "vi": "Cha tôi."
     },
     {
-      "start": 144.16,
-      "end": 152.64,
+      "start": 148.9,
+      "end": 151.94,
       "en": "Which partner was the most concerned with nepotism?",
       "vi": "Trong các cộng sự, ai lo ngại nhất về việc ưu ái người nhà?"
     },
@@ -419,7 +419,7 @@
       "vi": "Nếu cô muốn, tôi sẵn lòng nói thêm về chuyện đó."
     },
     {
-      "start": 187.42,
+      "start": 188.88,
       "end": 190.42,
       "en": "No. Thank you.",
       "vi": "Không cần. Cảm ơn."

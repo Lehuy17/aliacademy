@@ -32,7 +32,7 @@
       "start": 6.0,
       "end": 10.0,
       "en": "Saving the life of a good person is a pretty low bar for praise.",
-      "vi": "Cứu mạng một người tốt là một cây gậy khá thấp để ca ngợi."
+      "vi": "Cứu mạng một người tốt là chuyện nên làm, chẳng đáng được khen đến thế."
     },
     {
       "start": 10.0,
@@ -50,7 +50,7 @@
       "start": 13.0,
       "end": 15.0,
       "en": "We're going to split up to cover more ground.",
-      "vi": "Chúng ta sẽ tách ra để bao phủ nhiều mặt đất hơn."
+      "vi": "Chúng ta chia nhau ra để kiểm tra được nhiều nơi hơn."
     },
     {
       "start": 15.0,
@@ -68,13 +68,13 @@
       "start": 19.0,
       "end": 22.0,
       "en": "Why would I do that? They were on a laptop.",
-      "vi": "Tại sao tôi phải làm thế?"
+      "vi": "Tôi ghi làm gì? Mấy địa chỉ đó có trên máy tính mà."
     },
     {
       "start": 22.0,
       "end": 23.0,
       "en": "Good point.",
-      "vi": "Ý hay đấy."
+      "vi": "Cũng phải."
     },
     {
       "start": 23.0,
@@ -425,14 +425,14 @@
       "vi": "Có chuyện gì vậy, thưa bà?"
     },
     {
-      "start": 175.41,
-      "end": 177.78,
+      "start": 177.12,
+      "end": 178.14,
       "en": "What'd she say?",
       "vi": "Cô ấy nói gì?"
     },
     {
-      "start": 177.78,
-      "end": 182.42,
+      "start": 180.09,
+      "end": 182.23,
       "en": "She said the cream came from your mother.",
       "vi": "Cô ấy nói kem đến từ mẹ cậu."
     },
@@ -449,8 +449,8 @@
       "vi": "Dù sao thì cô ấy cũng vui tính."
     },
     {
-      "start": 186.42,
-      "end": 193.67,
+      "start": 191.52,
+      "end": 193.2,
       "en": "You have any thoughts on dessert?",
       "vi": "Anh có nghĩ gì về món tráng miệng không?"
     },

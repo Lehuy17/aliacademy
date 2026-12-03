@@ -8,13 +8,13 @@
       "start": 4.08,
       "end": 11.08,
       "en": "Private Santiago was admitted to the ER at 0012 and he was pronounced dead at 0037.",
-      "vi": "Binh nhất Santiago được cấp cứu lúc 0012 và được tuyên bố là đã chết lúc 0037."
+      "vi": "Binh nhì Santiago được đưa vào phòng cấp cứu lúc 00:12 và được xác nhận tử vong lúc 00:37."
     },
     {
       "start": 11.08,
       "end": 14.08,
       "en": "Dr. Stone, what is lactic acidosis?",
-      "vi": "Tiến sĩ Stone, nhiễm axit Lactic là gì?"
+      "vi": "Bác sĩ Stone, nhiễm toan lactic là gì?"
     },
     {
       "start": 14.08,
@@ -56,7 +56,7 @@
       "start": 38.08,
       "end": 41.08,
       "en": "Your Honor, we object at this point. The witness is speculating.",
-      "vi": "Thưa quý tòa, chúng tôi phản đối vào lúc này nhân chứng đang suy đoán."
+      "vi": "Thưa tòa, chúng tôi phản đối. Nhân chứng đang suy đoán."
     },
     {
       "start": 41.08,
@@ -95,8 +95,8 @@
       "vi": "Nên tôi chắc là anh sẽ không phiền nếu ý kiến của anh ta được công nhận đâu."
     },
     {
-      "start": 59.08,
-      "end": 63.58,
+      "start": 59.86,
+      "end": 60.86,
       "en": "Not at all, sir.",
       "vi": "Không hề, thưa ngài."
     },
@@ -168,7 +168,7 @@
     },
     {
       "start": 86.68,
-      "end": 90.53,
+      "end": 87.54,
       "en": "Thank you, sir.",
       "vi": "Cảm ơn ngài."
     },
@@ -191,8 +191,8 @@
       "vi": "mà cũng có thể tăng tốc quá trình nhiễm axit."
     },
     {
-      "start": 98.47,
-      "end": 102.9,
+      "start": 101.49,
+      "end": 102.41,
       "en": "Commander, is it possible?",
       "vi": "Chỉ huy, có thể không?"
     },
@@ -329,14 +329,14 @@
       "vi": "Tất nhiên."
     },
     {
-      "start": 147.9,
-      "end": 155.76,
+      "start": 154.63,
+      "end": 155.79,
       "en": "Doctor, is this your signature?",
       "vi": "Bác sĩ, đây là chữ ký của ông à?"
     },
     {
-      "start": 155.76,
-      "end": 159.39,
+      "start": 157.94,
+      "end": 158.84,
       "en": "Yes, it is.",
       "vi": "Đúng vậy."
     },
@@ -488,13 +488,13 @@
       "start": 211.91,
       "end": 213.99,
       "en": "Object, move to strike.",
-      "vi": "Đối tượng, di chuyển để tấn công."
+      "vi": "Phản đối. Đề nghị loại lời khai vừa rồi khỏi biên bản."
     },
     {
       "start": 213.99,
       "end": 215.07,
       "en": "Sustained.",
-      "vi": "Chấp thuận."
+      "vi": "Chấp nhận phản đối."
     },
     {
       "start": 216.63,
@@ -506,19 +506,19 @@
       "start": 219.83,
       "end": 221.59,
       "en": "Dr. Stone, you've held a license",
-      "vi": "Tiến sĩ Stone, ông đã có bằng lái."
+      "vi": "Bác sĩ Stone, ông đã được cấp phép"
     },
     {
       "start": 221.59,
       "end": 223.49,
       "en": "to practice medicine for 17 years.",
-      "vi": "để thực hành y khoa trong 17 năm."
+      "vi": "hành nghề y được 17 năm."
     },
     {
       "start": 223.49,
       "end": 225.39,
       "en": "You're board-certified in internal medicine.",
-      "vi": "Anh được chứng minh trong nội khoa."
+      "vi": "Ông có chứng nhận chuyên khoa nội."
     },
     {
       "start": 225.39,
@@ -536,43 +536,43 @@
       "start": 236.27,
       "end": 239.87,
       "en": "Your Honor, we renew our objection to Commander Stone's testimony and ask that it be stricken",
-      "vi": "Thưa quý tòa, chúng tôi phản đối lời khai của Tư lệnh Stone và yêu cầu nó bị trừng phạt."
+      "vi": "Thưa tòa, chúng tôi nhắc lại ý kiến phản đối lời khai của Trung tá Stone và đề nghị loại lời khai đó"
     },
     {
       "start": 239.87,
       "end": 241.03,
       "en": "from the record.",
-      "vi": "từ hồ sơ."
+      "vi": "khỏi biên bản."
     },
     {
       "start": 241.03,
       "end": 244.27,
       "en": "We further ask the court to instruct the court members to lend no weight to this witness's",
-      "vi": "Chúng tôi yêu cầu tòa án yêu cầu các quan tòa không cho nhân chứng này cân nặng."
+      "vi": "Chúng tôi cũng đề nghị tòa yêu cầu hội đồng xét xử không xem xét"
     },
     {
       "start": 244.27,
       "end": 245.27,
       "en": "testimony.",
-      "vi": "Làm chứng."
+      "vi": "lời khai của nhân chứng này."
     },
     {
       "start": 245.27,
       "end": 247.11,
       "en": "The objection is overruled, counsel.",
-      "vi": "Phản đối bị bác bỏ, luật sư."
+      "vi": "Bác ý kiến phản đối, thưa luật sư."
     },
     {
       "start": 247.11,
       "end": 251.31,
       "en": "Your Honor, the defense strenuously objects and requests an 802 conference so that his",
-      "vi": "Thưa quý tòa, các vật thể phòng thủ và yêu cầu một hội nghị 802 để cho anh ta"
+      "vi": "Thưa tòa, bên bào chữa kịch liệt phản đối và đề nghị trao đổi theo Quy tắc 802"
     },
     {
       "start": 251.31,
       "end": 255.35,
       "en": "honor might have an opportunity to hear discussion before ruling on this objection.",
-      "vi": "Danh dự có thể có cơ hội để nghe thảo luận trước khi lên án sự phản đối này."
+      "vi": "để tòa nghe các bên trình bày trước khi quyết định về ý kiến phản đối này."
     },
     {
       "start": 255.35,
@@ -584,22 +584,22 @@
       "start": 260.19,
       "end": 263.99,
       "en": "objection is noted. The witness is an expert and the court will hear his",
-      "vi": "Nhân chứng là một chuyên gia và tòa án sẽ nghe thấy"
+      "vi": "Tòa ghi nhận ý kiến phản đối. Đây là nhân chứng chuyên môn và tòa sẽ nghe"
     },
     {
       "start": 263.99,
-      "end": 272.49,
+      "end": 276.2,
       "en": "opinion. Dr. Stone, in your expert, professional opinion, was Willie Santiago",
-      "vi": "Tiến sĩ Stone, theo chuyên gia, ý kiến chuyên môn của anh, là Willie Santiago."
+      "vi": "ý kiến của ông ấy. Bác sĩ Stone, theo đánh giá chuyên môn của ông, Willie Santiago có bị"
     },
     {
       "start": 276.2,
       "end": 284.88,
       "en": "poisoned? Yes. Thank you, sir. I have no more questions. Commander, you may step down.",
-      "vi": "- Tôi không còn câu hỏi nào nữa."
+      "vi": "đầu độc không? — Có. — Cảm ơn ông. Tôi không còn câu hỏi. Trung tá, ông có thể rời bục."
     },
     {
-      "start": 284.88,
+      "start": 289.85,
       "end": 293.02,
       "en": "Please, the court, while we reserve the right to call rebuttal, witnesses of the",
       "vi": "Làm ơn, tòa án, trong khi chúng tôi có quyền từ chối, nhân chứng của"
@@ -614,19 +614,19 @@
       "start": 294.42,
       "end": 296.02,
       "en": "Government rests.",
-      "vi": "Chính phủ nghỉ ngơi."
+      "vi": "Bên công tố kết thúc phần trình bày."
     },
     {
       "start": 296.02,
       "end": 298.74,
       "en": "We'll stand in recess until 10-hundred,",
-      "vi": "Chúng tôi sẽ đứng trong giờ giải lao cho đến 10 trăm,"
+      "vi": "Tòa tạm nghỉ đến 10 giờ sáng"
     },
     {
       "start": 298.74,
       "end": 303.46,
       "en": "Monday the 19th, at which time the defense will call its first witness.",
-      "vi": "Thứ Hai ngày 19, lúc đó phòng thủ sẽ gọi nhân chứng đầu tiên của nó."
+      "vi": "thứ Hai, ngày 19. Khi đó, bên bào chữa sẽ gọi nhân chứng đầu tiên."
     },
     {
       "start": 303.46,
@@ -644,7 +644,7 @@
       "start": 316.6,
       "end": 319.51,
       "en": "Is that how it works?",
-      "vi": "Đó là cách nó hoạt động à?"
+      "vi": "Anh tưởng làm thế là được à?"
     },
     {
       "start": 319.51,
@@ -668,13 +668,13 @@
       "start": 327.03,
       "end": 328.15,
       "en": "I got it on the record.",
-      "vi": "Tôi có ghi âm rồi."
+      "vi": "Tôi đã đưa ý kiến phản đối vào biên bản rồi."
     },
     {
       "start": 328.15,
       "end": 330.55,
       "en": "You also got the court members thinking we're afraid of the doctor.",
-      "vi": "Anh cũng khiến các thành viên tòa án nghĩ chúng tôi sợ bác sĩ."
+      "vi": "Anh cũng khiến hội đồng xét xử nghĩ chúng ta sợ vị bác sĩ đó."
     },
     {
       "start": 330.55,
@@ -713,8 +713,8 @@
       "vi": "Sam, cô ấy đã phạm sai lầm."
     },
     {
-      "start": 347.06,
-      "end": 352.85,
+      "start": 347.31,
+      "end": 350.69,
       "en": "I'm not gonna go call my wife. I'll, uh, see you tonight.",
       "vi": "Tôi sẽ không gọi cho vợ tôi."
     },
@@ -821,8 +821,8 @@
       "vi": "Bắt đầu lúc 10 giờ."
     },
     {
-      "start": 397.19,
-      "end": 403.87,
+      "start": 396.91,
+      "end": 399.01,
       "en": "Why do you like them so much?",
       "vi": "Tại sao anh lại thích chúng đến thế?"
     },
@@ -833,8 +833,8 @@
       "vi": "Bởi vì họ đứng trên tường, và họ nói sẽ không có gì làm tổn thương em tối nay, không phải trong ca trực của anh."
     },
     {
-      "start": 409.87,
-      "end": 417.92,
+      "start": 414.7,
+      "end": 417.56,
       "en": "Don't worry about it, Doctor. This trial starts Monday.",
       "vi": "Đừng lo lắng, bác sĩ, phiên tòa bắt đầu vào thứ hai."
     }

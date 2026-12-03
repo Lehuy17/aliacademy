@@ -11,10 +11,10 @@
       "vi": "Chào, tôi 15 tuổi rồi."
     },
     {
-      "start": 5.35,
-      "end": 13.85,
+      "start": 14.85,
+      "end": 20.77,
       "en": "That's my new pitching machine Lois and look it can turn our car into a silly tank watch me nail Cleveland",
-      "vi": "Đó là máy ném bóng mới của tôi Lois và nhìn nó có thể biến xe của chúng tôi thành một chiếc xe tăng ngớ ngẩn xem tôi đóng đinh Cleveland"
+      "vi": "Máy ném bóng mới của anh đấy, Lois. Nó biến xe mình thành xe tăng đồ chơi được luôn. Xem anh ném trúng Cleveland này."
     },
     {
       "start": 23.25,
@@ -38,7 +38,7 @@
       "start": 36.01,
       "end": 39.21,
       "en": "Wait, why are you pointing the pitching machine at my crotch?",
-      "vi": "Chờ đã, tại sao anh lại chĩa cái máy ném bóng vào háng tôi?"
+      "vi": "Khoan, sao anh lại chĩa máy ném bóng vào háng tôi?"
     },
     {
       "start": 39.21,
@@ -80,7 +80,7 @@
       "start": 68.13,
       "end": 75.74,
       "en": "Stand back. The pitching machine is the only plumber we'll need.",
-      "vi": "Cỗ máy ném bóng là thợ sửa ống nước duy nhất chúng ta cần."
+      "vi": "Tránh ra. Có máy ném bóng rồi, ta chẳng cần gọi thợ sửa ống nước."
     },
     {
       "start": 75.74,
@@ -449,6 +449,12 @@
       "vi": "Họ sẽ kiểm tra ngay đây và đây là khách của chúng ta trước tiên đến là Tom hocker ở đây"
     },
     {
+      "start": 317.2,
+      "end": 319.15,
+      "en": "First to arrive is Tom Tucker.",
+      "vi": "Người đến đầu tiên là Tom Tucker."
+    },
+    {
       "start": 319.33,
       "end": 325.01,
       "en": "to celebrate the anniversary of his divorce with his annual bender dr hardman and his overbearing",
@@ -557,8 +563,8 @@
       "vi": "Tôi thực sự thích cái này gọi là hàng loạt."
     },
     {
-      "start": 384.27,
-      "end": 392.77,
+      "start": 385.4,
+      "end": 397.4,
       "en": "That was Cornflakes. Or was it? The answer, at the bottom of the bowl, isn't always what you expect. I'm Sarah Koenig, and this is Shuriel.",
       "vi": "Câu trả lời nằm ở đáy chén, không phải lúc nào anh cũng mong đợi. và đây là Shuriel."
     },
@@ -575,8 +581,8 @@
       "vi": "Áo khoác, áo khoác, dây thừng, huy hiệu cảnh sát trưởng, túi xách, xà phòng, đôi giày đẹp."
     },
     {
-      "start": 415.27,
-      "end": 420.02,
+      "start": 415.46,
+      "end": 416.78,
       "en": "Yep, this is mine.",
       "vi": "Phải, cái này là của tôi."
     },
@@ -587,8 +593,8 @@
       "vi": "Cái này sẽ đi thẳng vào đùi tôi."
     },
     {
-      "start": 423.02,
-      "end": 428.68,
+      "start": 423.31,
+      "end": 426.03,
       "en": "Now if only I could find a man to do the same.",
       "vi": "Bây giờ nếu chỉ cần tôi có thể tìm được một người đàn ông để làm tương tự."
     },
@@ -641,8 +647,8 @@
       "vi": "Phải, đúng rồi."
     },
     {
-      "start": 454.8,
-      "end": 458.3,
+      "start": 462.15,
+      "end": 463.48,
       "en": "Saved my life!",
       "vi": "Cứu mạng tôi!"
     },
@@ -671,7 +677,7 @@
       "vi": "Tôi tin là anh đã làm rơi cái này."
     },
     {
-      "start": 476.4,
+      "start": 478.4,
       "end": 481.4,
       "en": "this? The blueberries are still intact.",
       "vi": "Mấy quả việt quất vẫn còn nguyên."
@@ -701,7 +707,7 @@
       "vi": "Nó sẽ hóa lỏng từ các enzyme trong nước bọt của anh."
     },
     {
-      "start": 502.94,
+      "start": 500.1,
       "end": 506.94,
       "en": "Okay, last load. Chris, will you help me fold these sheets?",
       "vi": "Chris, cậu giúp tôi gấp mấy cái khăn này được không?"
@@ -719,8 +725,8 @@
       "vi": "Chúng đã được trang bị."
     },
     {
-      "start": 509.7,
-      "end": 518.0,
+      "start": 542.97,
+      "end": 545.71,
       "en": "Lois, I am so sorry for your loss.",
       "vi": "Lois, tôi rất tiếc vì mất mát của cô."
     },
@@ -971,13 +977,13 @@
       "vi": "Sáu, và một cái gì đó tôi gọi là con dao túi cũ."
     },
     {
-      "start": 663.41,
-      "end": 668.41,
+      "start": 664.79,
+      "end": 668.79,
       "en": "Evening. I'm looking forward to the doctor being in.",
       "vi": "Chào buổi tối, tôi rất mong gặp bác sĩ."
     },
     {
-      "start": 668.41,
+      "start": 670.9,
       "end": 674.98,
       "en": "Hello there. Maybe I could see you between periods?",
       "vi": "Xin chào, tôi có thể gặp cô trong khoảng thời gian này không?"
@@ -1103,7 +1109,7 @@
       "vi": "Sao anh không vào đây và tìm hiểu xem?"
     },
     {
-      "start": 763.81,
+      "start": 766.66,
       "end": 769.44,
       "en": "Hi, everybody. I'm your karaoke host, Peter Griffin.",
       "vi": "Chào mọi người, tôi là chủ nhà hát karaoke của mọi người, Peter Griffin."

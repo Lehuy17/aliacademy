@@ -14,7 +14,7 @@
       "start": 8.86,
       "end": 13.86,
       "en": "Dude, where have you been, man? Everybody's out looking for you.",
-      "vi": "Anh bạn, cậu đã ở đâu vậy?"
+      "vi": "Cậu đi đâu thế? Mọi người đang đi tìm cậu đấy."
     },
     {
       "start": 13.86,
@@ -26,7 +26,7 @@
       "start": 34.48,
       "end": 36.48,
       "en": "Not even close.",
-      "vi": "Thậm chí không gần gũi."
+      "vi": "Còn lâu mới phải."
     },
     {
       "start": 36.48,
@@ -53,16 +53,16 @@
       "vi": "Tôi không có linh hồn để thiêu đốt."
     },
     {
-      "start": 90.49,
-      "end": 95.12,
+      "start": 92.46,
+      "end": 94.9,
       "en": "Guess the caretaker forgot to mention that, huh?",
-      "vi": "Chắc là ông quản gia quên nhắc đến chuyện đó, hả?"
+      "vi": "Chắc ông trông coi quên nói với anh chuyện đó nhỉ?"
     },
     {
       "start": 95.12,
       "end": 97.12,
       "en": "Surprise.",
-      "vi": "Ngạc nhiên chưa."
+      "vi": "Bất ngờ chưa?"
     },
     {
       "start": 97.12,
@@ -77,8 +77,8 @@
       "vi": "Tôi sẽ không quay lại đâu."
     },
     {
-      "start": 101.12,
-      "end": 107.32,
+      "start": 102.13,
+      "end": 103.85,
       "en": "I like it here.",
       "vi": "Tôi thích ở đây."
     },
@@ -167,14 +167,14 @@
       "vi": "Còn bao lâu nữa, Trái Đất?"
     },
     {
-      "start": 192.03,
-      "end": 200.07,
+      "start": 195.18,
+      "end": 196.46,
       "en": "You have to trust me.",
       "vi": "Anh phải tin tôi."
     },
     {
-      "start": 200.07,
-      "end": 208.57,
+      "start": 199.88,
+      "end": 205.02,
       "en": "He may have my soul, but he doesn't have my spirit.",
       "vi": "Hắn có thể có linh hồn của tôi, nhưng hắn không có linh hồn của tôi."
     },
@@ -192,7 +192,7 @@
     },
     {
       "start": 221.36,
-      "end": 228.81,
+      "end": 222.82,
       "en": "He did it for the right reason.",
       "vi": "Anh ta làm thế vì lý do chính đáng."
     },
@@ -209,8 +209,8 @@
       "vi": "Chờ đã."
     },
     {
-      "start": 271.08,
-      "end": 275.98,
+      "start": 289.09,
+      "end": 290.45,
       "en": "Can you keep up?",
       "vi": "Anh có thể theo kịp không?"
     },

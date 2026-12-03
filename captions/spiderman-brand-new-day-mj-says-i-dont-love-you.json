@@ -8,16 +8,16 @@
       "start": 0.0,
       "end": 3.5,
       "en": "It worked! She's in custody. You're safe now.",
-      "vi": "Cô ấy đang bị giam giữ, giờ cô an toàn rồi."
+      "vi": "Thành công rồi! Cô ta đã bị bắt. Em an toàn rồi."
     },
     {
-      "start": 6.66,
-      "end": 15.16,
+      "start": 6.54,
+      "end": 17.34,
       "en": "You left this? Did you want me to find it?",
-      "vi": "Anh để quên cái này, anh có muốn tôi tìm nó không?"
+      "vi": "Anh để lại cái này à? Anh muốn em tìm thấy nó sao?"
     },
     {
-      "start": 17.16,
+      "start": 19.29,
       "end": 23.56,
       "en": "No. Look, I can explain.",
       "vi": "Không, nghe này, tôi có thể giải thích."
@@ -29,26 +29,26 @@
       "vi": "Anh cởi nó ra được không?"
     },
     {
-      "start": 25.06,
-      "end": 33.56,
+      "start": 28.84,
+      "end": 36.66,
       "en": "The mask. I think I deserve to have this conversation with Peter Parker.",
       "vi": "Mặt nạ, tôi nghĩ tôi xứng đáng được nói chuyện này với Peter Parker."
     },
     {
-      "start": 36.69,
-      "end": 45.19,
+      "start": 62.44,
+      "end": 64.66,
       "en": "It came to the party at our apartment the other night.",
       "vi": "Nó đến bữa tiệc ở căn hộ của chúng tôi đêm hôm trước."
     },
     {
-      "start": 64.63,
-      "end": 73.13,
+      "start": 70.8,
+      "end": 75.83,
       "en": "And the donut shop. The year I went off to school.",
       "vi": "Và cửa hàng bánh rán, năm tôi đi học."
     },
     {
-      "start": 75.68,
-      "end": 80.05,
+      "start": 78.54,
+      "end": 79.9,
       "en": "Why didn't you tell me then?",
       "vi": "Tại sao lúc đó anh không nói với em?"
     },
@@ -71,14 +71,14 @@
       "vi": "Tôi biết, tôi xin lỗi."
     },
     {
-      "start": 89.05,
-      "end": 92.05,
+      "start": 90.44,
+      "end": 92.14,
       "en": "Were you ever gonna tell me?",
       "vi": "Anh đã bao giờ định nói với em chưa?"
     },
     {
-      "start": 92.05,
-      "end": 100.55,
+      "start": 101.5,
+      "end": 104.17,
       "en": "So you just were gonna make that decision for me.",
       "vi": "Vậy là anh sẽ đưa ra quyết định đó cho tôi."
     },
@@ -113,7 +113,7 @@
       "vi": "Tôi đã mất một người."
     },
     {
-      "start": 118.28,
+      "start": 122.55,
       "end": 124.54,
       "en": "They'd still be here if it wasn't for me.",
       "vi": "Nếu không có tôi thì họ vẫn còn ở đây."

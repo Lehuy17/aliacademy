@@ -8,7 +8,7 @@
       "start": 0,
       "end": 8.22,
       "en": "Look at that expression. Is that for realizing you've put all of Textopolis at risk?",
-      "vi": "Nhìn vẻ mặt ấy xem. Có phải vì cậu nhận ra mình đã khiến cả Textopolis gặp nguy hiểm không?"
+      "vi": "Nhìn vẻ mặt ấy kìa. Cậu vừa nhận ra mình đã khiến cả Textopolis gặp nguy, phải không?"
     },
     {
       "start": 8.92,
@@ -17,7 +17,7 @@
       "vi": "Làm Alex nghi ngờ sự đáng tin cậy của mình"
     },
     {
-      "start": 13.42,
+      "start": 11.98,
       "end": 19.84,
       "en": "Hey, that's going too far even for me if we could delete this malfunction before his appointment",
       "vi": "Này, chuyện đó quá sức đối với tôi nếu chúng ta có thể xóa được lỗi này trước cuộc hẹn của anh ta"
@@ -161,7 +161,7 @@
       "vi": "Đậu số 1 không quan trọng nếu không có con số nào khác."
     },
     {
-      "start": 157.72,
+      "start": 160.17,
       "end": 162.87,
       "en": "Alex's appointment! He's deleting the phone!",
       "vi": "Cuộc hẹn của Alex, anh ta đang xóa điện thoại."
@@ -215,7 +215,7 @@
       "vi": "Anh nên qua đó."
     },
     {
-      "start": 198.23,
+      "start": 201.93,
       "end": 204.3,
       "en": "Every time I try, I screw it up.",
       "vi": "Mỗi lần tôi cố gắng, tôi lại làm hỏng nó."
@@ -330,7 +330,7 @@
     },
     {
       "start": 245.47,
-      "end": 251.22,
+      "end": 255.17,
       "en": "But I have to try.",
       "vi": "Nhưng tôi phải thử."
     },
@@ -444,7 +444,7 @@
     },
     {
       "start": 398.61,
-      "end": 407.11,
+      "end": 412.36,
       "en": "guys you can actually express his feelings yeah that's me so do you think",
       "vi": "Các cậu có thể thực sự thể hiện cảm xúc của anh ấy. Yeah đó là tôi nên bạn có nghĩ rằng"
     },

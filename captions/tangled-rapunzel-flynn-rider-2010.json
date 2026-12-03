@@ -6,25 +6,55 @@
   "cues": [
     {
       "start": 0,
-      "end": 8.5,
-      "en": "is this hair struggling struggling is pointless why you're here and I'm not",
-      "vi": "Vùng vẫy cũng vô ích! ... Sao anh lại ở đây? ..."
+      "end": 1.57,
+      "en": "Huh?",
+      "vi": "Hả?"
     },
     {
-      "start": 33.61,
-      "end": 42.11,
-      "en": "afraid of you and how did you find me ah who are you and how did you find me I",
-      "vi": "Tôi không sợ anh! Anh tìm thấy tôi bằng cách nào? Anh là ai và sao anh tìm được tôi?"
+      "start": 19.89,
+      "end": 23.48,
+      "en": "Is this… hair?",
+      "vi": "Đây là… tóc à?"
     },
     {
-      "start": 56.64,
-      "end": 65.14,
-      "en": "know not who you are nor how I came to find you but may I just say how you",
-      "vi": "Tôi chẳng biết cô là ai hay vì sao mình lại tìm thấy cô, nhưng phải nói rằng cô..."
+      "start": 23.8,
+      "end": 27.08,
+      "en": "Struggling. Struggling is pointless.",
+      "vi": "Vùng vẫy ư? Vùng vẫy cũng vô ích."
     },
     {
-      "start": 71.71,
-      "end": 79.14,
+      "start": 31.0,
+      "end": 35.23,
+      "en": "I know why you're here, and I'm not afraid of you.",
+      "vi": "Tôi biết vì sao anh tới đây, và tôi không sợ anh đâu."
+    },
+    {
+      "start": 35.54,
+      "end": 36.53,
+      "en": "What?",
+      "vi": "Gì cơ?"
+    },
+    {
+      "start": 47.6,
+      "end": 49.51,
+      "en": "And how did you find me?",
+      "vi": "Và sao anh tìm được tôi?"
+    },
+    {
+      "start": 53.16,
+      "end": 56.7,
+      "en": "Who are you? And how did you find me?",
+      "vi": "Anh là ai? Và sao anh tìm được tôi?"
+    },
+    {
+      "start": 60.06,
+      "end": 70.98,
+      "en": "I know not who you are, nor how I came to find you, but may I just say…",
+      "vi": "Tôi chẳng biết cô là ai hay vì sao mình lại tìm thấy cô, nhưng cho tôi nói một câu…"
+    },
+    {
+      "start": 71.1,
+      "end": 76.73,
       "en": "How you doing? The name's Flynn Rider. How's your day going?",
       "vi": "... Khỏe không? Tôi tên Flynn Rider. Hôm nay cô thế nào?"
     },
@@ -38,7 +68,7 @@
       "start": 82.14,
       "end": 83.14,
       "en": "All right, Blondie.",
-      "vi": "Được rồi, tóc vàng."
+      "vi": "Được rồi, cô nàng tóc vàng."
     },
     {
       "start": 83.14,
@@ -50,13 +80,13 @@
       "start": 84.14,
       "end": 86.14,
       "en": "Gesundheit. Here's the deal.",
-      "vi": "Chúc sức khỏe nhé! Nghe tôi nói này."
+      "vi": "Chúc cô khỏe! Nghe này."
     },
     {
       "start": 86.14,
       "end": 89.14,
       "en": "I was in a situation, gallivanting through the forest.",
-      "vi": "Tôi đang gặp chút rắc rối, chạy băng qua khu rừng,"
+      "vi": "Tôi gặp chút rắc rối khi đang rong ruổi trong rừng."
     },
     {
       "start": 89.14,
@@ -68,7 +98,7 @@
       "start": 91.14,
       "end": 94.14,
       "en": "Oh, oh no! Where is my satchel?",
-      "vi": "Ôi, không! Cái túi của tôi đâu?"
+      "vi": "Ôi, không! Túi đeo của tôi đâu?"
     },
     {
       "start": 94.14,
@@ -77,10 +107,10 @@
       "vi": "Tôi giấu nó rồi. Ở một nơi anh không bao giờ tìm thấy."
     },
     {
-      "start": 98.14,
-      "end": 104.74,
+      "start": 100.99,
+      "end": 102.55,
       "en": "It's in that pot, isn't it?",
-      "vi": "Trong cái nồi kia, phải không?"
+      "vi": "Trong cái chậu kia, phải không?"
     },
     {
       "start": 112.23,
@@ -143,8 +173,8 @@
       "vi": "Thật."
     },
     {
-      "start": 140.23,
-      "end": 146.83,
+      "start": 159.0,
+      "end": 160.92,
       "en": "But what choice do I have?",
       "vi": "Nhưng tôi còn lựa chọn nào khác đâu?"
     },
@@ -239,10 +269,10 @@
       "vi": "Thế nên tôi sẽ chẳng đưa cô đi đâu cả."
     },
     {
-      "start": 208.5,
-      "end": 215.1,
-      "en": "Who brought you here, Flynn Rider?",
-      "vi": "Ai đưa anh đến đây, Flynn Rider?"
+      "start": 215.61,
+      "end": 218.54,
+      "en": "Something brought you here, Flynn Rider.",
+      "vi": "Có điều gì đó đã đưa anh đến đây, Flynn Rider."
     },
     {
       "start": 218.65,
@@ -330,7 +360,7 @@
     },
     {
       "start": 253.19,
-      "end": 258.66,
+      "end": 256.23,
       "en": "I never, ever break that promise.",
       "vi": "tôi tuyệt đối không bao giờ thất hứa."
     },
@@ -353,8 +383,8 @@
       "vi": "nhưng cô không cho tôi lựa chọn nào khác."
     },
     {
-      "start": 268.09,
-      "end": 277.52,
+      "start": 267.97,
+      "end": 269.27,
       "en": "Here comes the smolder.",
       "vi": "Xem ánh nhìn quyến rũ của tôi đây."
     },

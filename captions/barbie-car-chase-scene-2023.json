@@ -5,8 +5,8 @@
   "source": "Speech recognition from the user-supplied clip with Whisper small.en; offline automatic Vietnamese translation (Helsinki-NLP/opus-mt-en-vi). Requires human review.",
   "cues": [
     {
-      "start": 0,
-      "end": 8.5,
+      "start": 65.43,
+      "end": 71.68,
       "en": "I found those Barbies we used to play with, so I started playing with them, and making drawings like we used to do, remember?",
       "vi": "Tôi tìm lại được những búp bê Barbie mà chúng ta từng chơi cùng. Tôi bắt đầu chơi với chúng và vẽ tranh như hồi trước. Nhớ không?"
     },
@@ -14,7 +14,7 @@
       "start": 71.83,
       "end": 73.83,
       "en": "Because I thought it would be joyful, was it?",
-      "vi": "Vì tôi nghĩ chuyện đó sẽ mang lại niềm vui. Thế có vui không?"
+      "vi": "Vì tôi nghĩ như thế sẽ vui. Có vui không à?"
     },
     {
       "start": 73.83,
@@ -65,8 +65,8 @@
       "vi": "Mẹ chỉ là một bà mẹ tẻ nhạt, với công việc tẻ nhạt và đứa con gái ghét mình. Con có thể trách mẹ vì muốn tìm chút niềm vui sao?"
     },
     {
-      "start": 152.54,
-      "end": 161.46,
+      "start": 151.19,
+      "end": 161.54,
       "en": "I gotta lose these chuckleheads. I think I owe you ladies an apology",
       "vi": "Tôi phải cắt đuôi mấy gã ngốc này. Tôi nghĩ mình nợ các cô một lời xin lỗi."
     },
@@ -83,8 +83,8 @@
       "vi": "Đúng là thế giới thực không hoàn hảo, nhưng cô đã truyền cảm hứng cho tôi."
     },
     {
-      "start": 170.98,
-      "end": 174.46,
+      "start": 172.36,
+      "end": 174.62,
       "en": "Hey love women. I want to help women",
       "vi": "Tôi yêu phụ nữ. Tôi muốn giúp đỡ phụ nữ."
     },
@@ -107,7 +107,7 @@
       "vi": "Mẹ hoàn toàn tỉnh táo, Sasha!"
     },
     {
-      "start": 185.78,
+      "start": 191.01,
       "end": 193.22,
       "en": "Like this. There was this guy.",
       "vi": "Ví dụ nhé, có một người đàn ông..."
@@ -125,8 +125,8 @@
       "vi": "Ừ, đúng, chính là bố."
     },
     {
-      "start": 196.22,
-      "end": 204.72,
+      "start": 228.44,
+      "end": 231.12,
       "en": "Wait, I have an idea. Can you get us to Venice Beach?",
       "vi": "Khoan, tôi nghĩ ra cách rồi! Cô đưa chúng ta đến bãi biển Venice được không?"
     }

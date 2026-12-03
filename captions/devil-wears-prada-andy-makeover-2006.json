@@ -5,7 +5,7 @@
   "source": "Speech recognition from the user-supplied clip with Whisper small.en; offline automatic Vietnamese translation (Helsinki-NLP/opus-mt-en-vi). Requires human review.",
   "cues": [
     {
-      "start": 0.82,
+      "start": 4.2,
       "end": 5.96,
       "en": "Excuse me, where do you think you're going?",
       "vi": "Xin lỗi, anh nghĩ anh đang đi đâu vậy?"
@@ -14,7 +14,7 @@
       "start": 5.96,
       "end": 11.71,
       "en": "And that's my problem because...",
-      "vi": "Và đó là vấn đề của tôi bởi vì..."
+      "vi": "Và chuyện đó liên quan gì đến tôi nhỉ?"
     },
     {
       "start": 30.42,
@@ -121,8 +121,8 @@
     {
       "start": 90.42,
       "end": 93.42,
-      "en": "Halston, Lagerfeld, DeLaRenta.",
-      "vi": "Halston, Lagerfeld, DeLaRenta."
+      "en": "Halston, Lagerfeld, de la Renta.",
+      "vi": "Halston, Lagerfeld, de la Renta."
     },
     {
       "start": 93.42,
@@ -221,14 +221,14 @@
       "vi": "và cho bạn một ngôi sao vàng trên bài tập vào cuối ngày."
     },
     {
-      "start": 147.42,
-      "end": 151.76,
+      "start": 150.68,
+      "end": 151.96,
       "en": "Wake up, sweetheart.",
       "vi": "Tỉnh dậy đi con yêu."
     },
     {
-      "start": 151.76,
-      "end": 157.51,
+      "start": 159.91,
+      "end": 161.47,
       "en": "So I'm screwing it up.",
       "vi": "Nên tôi đang phá hỏng nó."
     },
@@ -389,10 +389,10 @@
       "vi": "Cô ấy sẽ trở thành một thảm họa hoàn toàn."
     },
     {
-      "start": 249.16,
-      "end": 253.21,
-      "en": "Miranda Priest's office?",
-      "vi": "Văn phòng của Miranda Priest?"
+      "start": 260.2,
+      "end": 261.34,
+      "en": "Miranda Priestly's office.",
+      "vi": "Văn phòng của bà Miranda Priestly, xin nghe."
     },
     {
       "start": 261.69,
@@ -425,8 +425,8 @@
       "vi": "Phải, đúng vậy."
     },
     {
-      "start": 275.54,
-      "end": 279.43,
+      "start": 278.04,
+      "end": 279.1,
       "en": "You look good.",
       "vi": "Trông cậu ổn đấy."
     }

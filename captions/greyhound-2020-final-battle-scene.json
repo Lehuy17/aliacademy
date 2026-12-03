@@ -8,37 +8,37 @@
       "start": 0.3,
       "end": 2.3,
       "en": "I've got two contacts bearing zero...",
-      "vi": "Tôi có hai liên lạc với nhau ở mức không..."
+      "vi": "Tôi phát hiện hai mục tiêu ở hướng không…"
     },
     {
       "start": 2.3,
       "end": 6.3,
-      "en": "Comber reports two pits. Starboard bow bearing 099. The other at 168, sir.",
-      "vi": "Có 2 hầm mỏ, 1 mạn tàu, hướng 099, còn lại là 168, thưa sếp."
+      "en": "Combat reports two pips. Starboard bow bearing 099. The other at 168, sir.",
+      "vi": "Bộ phận tác chiến báo hai tín hiệu. Một ở phía trước mạn phải, hướng 099. Tín hiệu kia hướng 168, thưa hạm trưởng."
     },
     {
       "start": 6.3,
       "end": 7.3,
-      "en": "Close to tickets to white.",
-      "vi": "Gần như là vé đi xe trắng."
+      "en": "[Unclear radio chatter.]",
+      "vi": "[Lời thoại qua bộ đàm không rõ.]"
     },
     {
       "start": 7.3,
       "end": 8.3,
       "en": "Aye, sir.",
-      "vi": "Tuân lệnh, thưa sếp."
+      "vi": "Rõ, thưa hạm trưởng."
     },
     {
       "start": 8.3,
       "end": 12.1,
-      "en": "Charlie, East Pips.",
-      "vi": "Charlie, East Pips."
+      "en": "Charlie, [unclear].",
+      "vi": "Charlie, [không nghe rõ]."
     },
     {
       "start": 12.1,
       "end": 15.1,
       "en": "Yes, sir. We've got two skunks showing on surface radar.",
-      "vi": "Chúng ta có 2 con chồn hôi trên radar."
+      "vi": "Rõ, thưa hạm trưởng. Radar mặt biển phát hiện hai mục tiêu chưa xác định."
     },
     {
       "start": 15.1,
@@ -50,31 +50,31 @@
       "start": 20.1,
       "end": 28.6,
       "en": "Oh, that's good. It's Greyhound. I have two surface targets off to starboard. Maintain your screens.",
-      "vi": "Tốt lắm, đó là Greyhound, tôi có 2 mục tiêu ở mạn phải, duy trì màn hình."
+      "vi": "Tốt. Greyhound đây. Tôi phát hiện hai mục tiêu mặt nước bên mạn phải. Giữ nguyên đội hình hộ tống."
     },
     {
       "start": 30.82,
       "end": 33.82,
       "en": "Mr. Watson, bring us up to general quarters.",
-      "vi": "Anh Watson, đưa chúng tôi đến khu chung."
+      "vi": "Ông Watson, lệnh cho toàn tàu vào vị trí chiến đấu."
     },
     {
       "start": 33.82,
       "end": 34.82,
-      "en": "I, sir.",
-      "vi": "Tôi, thưa ngài."
+      "en": "Aye, sir.",
+      "vi": "Rõ, thưa hạm trưởng."
     },
     {
       "start": 34.82,
       "end": 36.82,
       "en": "General quarters, general quarters.",
-      "vi": "Vào vị trí chiến đấu, khu vực chung."
+      "vi": "Toàn tàu vào vị trí chiến đấu! Nhắc lại, vào vị trí chiến đấu!"
     },
     {
       "start": 36.82,
       "end": 38.82,
-      "en": "All hands, make a manifestation.",
-      "vi": "Tất cả mọi người, hãy thể hiện đi."
+      "en": "All hands, [unclear].",
+      "vi": "Toàn thể thủy thủ, [không nghe rõ]."
     },
     {
       "start": 38.82,
@@ -92,13 +92,13 @@
       "start": 43.82,
       "end": 45.82,
       "en": "Negative, Dickey. Maintain your screen.",
-      "vi": "Không được, Dickey."
+      "vi": "Không được, Dickey. Giữ nguyên vị trí hộ tống."
     },
     {
       "start": 45.82,
       "end": 46.82,
       "en": "Aye, sir.",
-      "vi": "Tuân lệnh, thưa sếp."
+      "vi": "Rõ, thưa hạm trưởng."
     },
     {
       "start": 47.82,
@@ -116,13 +116,55 @@
       "start": 51.61,
       "end": 53.61,
       "en": "I'd like more coffee, please.",
-      "vi": "Tôi muốn thêm cà phê."
+      "vi": "Cho tôi thêm cà phê nhé."
     },
     {
       "start": 53.61,
       "end": 54.61,
       "en": "Aye, sir.",
-      "vi": "Tuân lệnh, thưa sếp."
+      "vi": "Rõ, thưa hạm trưởng."
+    },
+    {
+      "start": 96.34,
+      "end": 97.32,
+      "en": "About one mile!",
+      "vi": "Khoảng một hải lý!"
+    },
+    {
+      "start": 98.23,
+      "end": 98.94,
+      "en": "There, sir!",
+      "vi": "Ở kia, thưa hạm trưởng!"
+    },
+    {
+      "start": 99.05,
+      "end": 99.85,
+      "en": "Fire!",
+      "vi": "Khai hỏa!"
+    },
+    {
+      "start": 118.05,
+      "end": 119.95,
+      "en": "Left full rudder! Left full rudder!",
+      "vi": "Hết lái trái! Hết lái trái!"
+    },
+    {
+      "start": 318.86,
+      "end": 320.59,
+      "en": "He's got us lined up, sir!",
+      "vi": "Hắn đã nhắm thẳng vào ta, thưa hạm trưởng!"
+    },
+    {
+      "start": 322.78,
+      "end": 324.11,
+      "en": "Get those guns around!",
+      "vi": "Quay pháo lại!"
+    },
+    {
+      "start": 375.76,
+      "end": 376.86,
+      "en": "Good work.",
+      "vi": "Làm tốt lắm."
     }
   ]
 }

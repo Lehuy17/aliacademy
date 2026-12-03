@@ -7,42 +7,42 @@
     {
       "start": 1.07,
       "end": 6.15,
-      "en": "I am Puss in Boots. I am no one's lab cat.",
-      "vi": "Tôi là Puss ở Boots, tôi không phải là mèo thí nghiệm của ai cả."
+      "en": "I am Puss in Boots! I am no one’s lap cat.",
+      "vi": "Ta là Mèo Đi Hia! Ta không phải mèo cưng của ai cả."
     },
     {
       "start": 6.25,
       "end": 8.45,
       "en": "The doctor is a quack and a crazy man.",
-      "vi": "Bác sĩ là một kẻ lang thang và điên rồ."
+      "vi": "Gã bác sĩ ấy là lang băm, lại còn điên nữa."
     },
     {
       "start": 8.55,
       "end": 10.25,
       "en": "You should stick to cutting hair.",
-      "vi": "Anh nên đi cắt tóc đi."
+      "vi": "Ông cứ lo cắt tóc đi thì hơn."
     },
     {
       "start": 10.35,
       "end": 11.95,
-      "en": "Last goals and your boots.",
-      "vi": "Mục tiêu cuối cùng và đôi giày của anh."
+      "en": "Last call, Señor Boots.",
+      "vi": "Lượt gọi cuối rồi, ngài Boots."
     },
     {
       "start": 12.05,
       "end": 14.75,
       "en": "Another glass of cream. Make it your heaviest.",
-      "vi": "Thêm một ly kem nữa."
+      "vi": "Cho tôi thêm một ly kem sữa. Loại béo nhất nhé."
     },
     {
-      "start": 14.85,
-      "end": 23.85,
+      "start": 14.91,
+      "end": 17.17,
       "en": "Oh, I keep the heavy stuff in the back.",
-      "vi": "Ồ, tôi giữ những thứ nặng nề ở phía sau."
+      "vi": "Ồ, loại béo nhất tôi để phía sau."
     },
     {
-      "start": 23.95,
-      "end": 30.55,
+      "start": 23.69,
+      "end": 26.49,
       "en": "You are too good-looking to retire.",
       "vi": "Anh quá đẹp trai để nghỉ hưu."
     },
@@ -50,7 +50,7 @@
       "start": 40.2,
       "end": 43.8,
       "en": "If it isn't Puss in Boots himself.",
-      "vi": "Nếu không phải là Puss ở Boots."
+      "vi": "Ồ, chẳng phải đích thân Mèo Đi Hia đây sao?"
     },
     {
       "start": 43.9,
@@ -62,13 +62,13 @@
       "start": 49.92,
       "end": 54.52,
       "en": "There's a famous hat, the feather, and, of course,",
-      "vi": "Có một cái nón nổi tiếng, một chiếc lông vũ, và, tất nhiên,"
+      "vi": "Chiếc mũ trứ danh, chiếc lông vũ và dĩ nhiên là…"
     },
     {
       "start": 54.52,
       "end": 59.03,
       "en": "The boot, my compliments to your cobbler.",
-      "vi": "Chiếc giày, lời khen của tôi với thợ đóng giày của anh."
+      "vi": "đôi hia. Gửi lời khen của tôi đến thợ đóng giày của anh nhé."
     },
     {
       "start": 61.03,
@@ -77,8 +77,8 @@
       "vi": "Cảm ơn, rất vui được gặp anh."
     },
     {
-      "start": 65.03,
-      "end": 71.96,
+      "start": 67.79,
+      "end": 71.47,
       "en": "Hey, can I get your autograph?",
       "vi": "Này, tôi xin chữ ký của anh được không?"
     },
@@ -91,14 +91,14 @@
     {
       "start": 75.96,
       "end": 79.46,
-      "en": "Sign right.",
-      "vi": "Ký bên phải."
+      "en": "Sign right there.",
+      "vi": "Ký ngay chỗ này."
     },
     {
       "start": 82.16,
       "end": 85.16,
-      "en": "The potion puts laps in the face of death.",
-      "vi": "Thuốc đã được nhồi vào lòng người ta khi đối mặt với cái chết."
+      "en": "Puss in Boots laughs in the face of death.",
+      "vi": "Mèo Đi Hia cười vào mặt tử thần."
     },
     {
       "start": 85.16,
@@ -116,13 +116,13 @@
       "start": 89.16,
       "end": 92.16,
       "en": "You will find your reward does not come easily.",
-      "vi": "Bạn sẽ tìm thấy phần thưởng của bạn không phải là dễ dàng."
+      "vi": "Anh sẽ thấy món tiền thưởng này không dễ kiếm đâu."
     },
     {
       "start": 92.16,
       "end": 94.16,
-      "en": "This I tell you",
-      "vi": "Đây là điều tôi nói với anh."
+      "en": "This I tell you.",
+      "vi": "Tôi nói trước cho anh biết."
     },
     {
       "start": 94.52,
@@ -139,20 +139,50 @@
     {
       "start": 101.36,
       "end": 103.36,
-      "en": "All right",
-      "vi": "Được rồi"
+      "en": "All right, let's get it over with.",
+      "vi": "Được rồi, giải quyết cho xong nào."
     },
     {
-      "start": 106.16,
-      "end": 114.46,
+      "start": 104.01,
+      "end": 105.82,
+      "en": "Fear me if you dare.",
+      "vi": "Sợ ta đi, nếu ngươi dám!"
+    },
+    {
+      "start": 112.43,
+      "end": 115.07,
       "en": "Okay, no more messing around",
       "vi": "Được rồi, không đùa nữa."
     },
     {
-      "start": 174.94,
-      "end": 178.99,
-      "en": "What's the matter",
-      "vi": "Có chuyện gì vậy?"
+      "start": 119.26,
+      "end": 121.56,
+      "en": "Slow, sloppy, and sad.",
+      "vi": "Chậm chạp, vụng về, thảm hại."
+    },
+    {
+      "start": 135.36,
+      "end": 137.1,
+      "en": "You're not living up to the legend.",
+      "vi": "Ngươi chẳng xứng với danh tiếng của mình."
+    },
+    {
+      "start": 173.8,
+      "end": 175.62,
+      "en": "I just love the smell of fear.",
+      "vi": "Ta thích cái mùi sợ hãi này lắm."
+    },
+    {
+      "start": 187.55,
+      "end": 191.3,
+      "en": "What's the matter? Lives flashing before your eyes?",
+      "vi": "Sao thế? Thấy những kiếp trước lướt qua trước mắt rồi à?"
+    },
+    {
+      "start": 222.38,
+      "end": 224.96,
+      "en": "Corre, gatito. [Run, little kitty.]",
+      "vi": "Chạy đi, mèo con."
     }
   ]
 }

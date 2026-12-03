@@ -14,7 +14,7 @@
       "start": 4.99,
       "end": 7.23,
       "en": "Are you guys okay? Tell me you're okay.",
-      "vi": "Các cháu không sao chứ? Nói dì nghe là các cháu đều ổn đi."
+      "vi": "Hai đứa không sao chứ? Nói dì nghe là hai đứa không sao đi."
     },
     {
       "start": 7.23,
@@ -26,7 +26,7 @@
       "start": 8.03,
       "end": 8.63,
       "en": "You're okay.",
-      "vi": "Cháu không sao chứ?"
+      "vi": "Hai đứa không sao."
     },
     {
       "start": 8.63,
@@ -41,8 +41,8 @@
       "vi": "Vậy hai đứa còn làm gì ở ngoài đường vào giờ này?"
     },
     {
-      "start": 11.63,
-      "end": 16.63,
+      "start": 13.49,
+      "end": 16.51,
       "en": "For 10 years, I have done the best I could to raise you.",
       "vi": "Suốt mười năm qua, dì đã cố hết sức để nuôi dạy hai đứa."
     },
@@ -74,7 +74,7 @@
       "start": 23.63,
       "end": 25.63,
       "en": "Where was I going with this? I had a point.",
-      "vi": "Dì đang nói đến đâu rồi nhỉ? À, dì có điều muốn nói."
+      "vi": "Dì đang nói tới đâu nhỉ? Dì định nói gì đó mà."
     },
     {
       "start": 25.63,
@@ -264,7 +264,7 @@
     },
     {
       "start": 123.6,
-      "end": 127.65,
+      "end": 125.06,
       "en": "Here's the best part.",
       "vi": "Đây mới là phần hay nhất."
     },
@@ -417,6 +417,12 @@
       "end": 206,
       "en": "is sorry my name is Hiro Hamada and I've been working on something that I",
       "vi": "Xin lỗi, tôi là Hiro Hamada. Tôi đã nghiên cứu một thứ..."
+    },
+    {
+      "start": 206.77,
+      "end": 208.65,
+      "en": "I've been working on something.",
+      "vi": "Em đang làm dở một thứ."
     },
     {
       "start": 208.67,

@@ -32,7 +32,7 @@
       "start": 11.94,
       "end": 12.94,
       "en": "Alright, come on. Go push it.",
-      "vi": "Được rồi, nào. Đẩy nó đi."
+      "vi": "Được rồi, nào. Con bấm đi."
     },
     {
       "start": 12.94,
@@ -41,8 +41,8 @@
       "vi": "Gì cơ? Mở ra, mở ra, mở ra!"
     },
     {
-      "start": 30.55,
-      "end": 34.05,
+      "start": 35.58,
+      "end": 36.94,
       "en": "What is it?",
       "vi": "Đó là gì vậy?"
     },
@@ -56,17 +56,17 @@
       "start": 39.22,
       "end": 41.22,
       "en": "You don't see all these dinosaurs?",
-      "vi": "Con không thấy bao nhiêu khủng long ở đây sao?"
+      "vi": "Con không thấy cả đám khủng long này à?"
     },
     {
-      "start": 41.22,
-      "end": 43.88,
+      "start": 43.13,
+      "end": 44.67,
       "en": "Look at all these dinosaurs.",
       "vi": "Nhìn xem, nhiều khủng long quá!"
     },
     {
-      "start": 44.88,
-      "end": 48.38,
+      "start": 51.63,
+      "end": 52.57,
       "en": "Wait, watch out!",
       "vi": "Khoan! Coi chừng!"
     },
@@ -107,10 +107,10 @@
       "vi": "Gì cơ?"
     },
     {
-      "start": 70.04,
-      "end": 78.34,
-      "en": "Mom, here's a cave, come on, go, go.",
-      "vi": "Có một cái hang ở đây! Đi nào, nhanh lên!"
+      "start": 80.49,
+      "end": 85.37,
+      "en": "A cave? Here's a cave! Come on! Right here! Go, go, go!",
+      "vi": "Một cái hang à? Hang ở đây! Nào, bên này! Mau lên!"
     }
   ],
   "editorialNotes": {
