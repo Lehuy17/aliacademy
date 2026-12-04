@@ -1062,6 +1062,60 @@ body{width:100%;min-width:0}
 }
 @media(max-width:420px){#story .j-card{padding-inline:12px}#home #hero-title .ali-title-line{white-space:normal;text-wrap:balance}}
 </style>
+<style id="ali-panorama-finish">
+/* Keep the skyline integrated with the live hero; improve tonal separation
+   and confine atmospheric softness to edges rather than blur the whole image. */
+#home .ali-panorama{position:absolute;inset:auto 0 0;width:100%;height:var(--hero-skyline-height);overflow:hidden;isolation:isolate;background:transparent;pointer-events:none}
+#home .ali-panorama img{
+ filter:brightness(1.02) contrast(1.10) saturate(1.07);
+ opacity:.98;image-rendering:auto;object-fit:cover;object-position:center 58%;
+ -webkit-mask-image:linear-gradient(180deg,transparent 0%,rgba(0,0,0,.20) 9%,rgba(0,0,0,.80) 24%,#000 39%,#000 87%,transparent 100%);
+ mask-image:linear-gradient(180deg,transparent 0%,rgba(0,0,0,.20) 9%,rgba(0,0,0,.80) 24%,#000 39%,#000 87%,transparent 100%);
+}
+#home .ali-panorama::before{
+ content:"";position:absolute;left:8%;right:8%;bottom:8%;height:24%;z-index:1;pointer-events:none;
+ background:radial-gradient(ellipse at 48% 65%,rgba(255,193,123,.20),rgba(255,193,123,.07) 48%,transparent 74%);
+ filter:blur(12px);
+}
+#home .ali-panorama::after{
+ content:"";position:absolute;left:0;right:0;bottom:0;height:23%;z-index:3;pointer-events:none;
+ background:linear-gradient(180deg,transparent 0%,rgba(255,240,220,.12) 35%,rgba(255,240,220,.64) 78%,#fff0dc 100%);
+}
+#home .ali-panorama-light{
+ background:radial-gradient(ellipse at 47% 67%,#fff9cf30,transparent 27%);
+ opacity:.35;mix-blend-mode:screen;
+}
+#home .ali-panorama-mist{
+ left:-12%;bottom:5%;height:13%;opacity:.38;
+ background:radial-gradient(ellipse at 35% 65%,#fff9ef55,transparent 67%);
+}
+#home .ali-hero-atmosphere{
+ background:radial-gradient(ellipse 72% 67% at 5% 18%,#fffaf4 0%,#fffaf4e8 30%,#fffaf480 57%,transparent 100%);
+}
+#home .agv-copy>p,#home .agv-benefits{
+ text-shadow:0 1px 3px #fffaf4,0 0 9px #fffaf4;
+}
+@media(min-width:1600px){
+ #home .ali-panorama img{object-fit:contain;object-position:center bottom}
+ #home .ali-panorama::before{filter:blur(calc(12 * var(--ali-wide-unit)))}
+}
+@media(min-width:2560px){
+ /* The original artwork is only 800px wide. On very wide CSS viewports
+    use an intentional warm, soft-focus silhouette instead of amplifying
+    compression artifacts with excessive contrast. */
+ #home .ali-panorama img{filter:sepia(.14) saturate(.78) contrast(1.05) brightness(1.035);opacity:.76}
+ #home .ali-panorama::before{opacity:.6}
+}
+@media(max-width:850px){
+ #home .ali-hero-atmosphere{background:radial-gradient(ellipse 125% 62% at 10% 10%,#fffaf4 0%,#fffaf4da 35%,transparent 100%)}
+ #home .ali-panorama img{object-position:center bottom}
+}
+@media(max-width:480px){
+ #home .ali-panorama img{object-position:center 70%;filter:brightness(1.02) contrast(1.07) saturate(1.04)}
+ #home .ali-panorama::after{height:19%}
+ #home .ali-panorama::before{filter:blur(8px)}
+}
+</style>
 </head>
 <body>
 <div class="demo-ribbon"><strong>DESIGN DEMO</strong><span>Bản xem thử độc lập · Không thay thế trang chủ ALI</span><a href="/">Về trang hiện tại ↗</a></div>
