@@ -984,8 +984,8 @@ body{width:100%;min-width:0}
  #explore .skill-card a{font-size:calc(12 * var(--ali-wide-unit))}
  .shell main>section#cinema{padding-inline:4vw;padding-block:calc(88 * var(--ali-wide-unit))}
  #cinema .cinema-heading .body{max-width:58%;flex:1 1 58%}
- #cinema .flow-cinema .ali-photo-cinema{display:none}
- #cinema .flow-cinema .world-cinema{display:block;left:auto;right:8%;top:calc(55 * var(--ali-wide-unit));bottom:auto;width:calc(330 * var(--ali-wide-unit));opacity:.78}
+
+
  #cinema .cinema-stage{padding:calc(28 * var(--ali-wide-unit));border-radius:calc(24 * var(--ali-wide-unit))}
  #cinema .cinema-rail{gap:calc(17 * var(--ali-wide-unit));padding-bottom:calc(18 * var(--ali-wide-unit))}
  #cinema .cinema-card{flex:0 0 calc((100% - 68 * var(--ali-wide-unit))/5);max-width:none;border-radius:calc(16 * var(--ali-wide-unit))}
@@ -1115,6 +1115,39 @@ body{width:100%;min-width:0}
  #home .ali-panorama::after{height:19%}
  #home .ali-panorama::before{filter:blur(8px)}
 }
+</style>
+<style id="ali-unified-cinema">
+/* The same photographic-style cinema artwork at every viewport and zoom. */
+#cinema .flow-cinema .world-cinema,#cinema .flow-cinema .flow-film{display:none!important}
+#cinema .flow-cinema .ali-photo-cinema{
+ display:block!important;position:absolute;left:auto;right:0;bottom:auto;
+ top:clamp(56px,5.2vw,90px);width:50%;height:auto;aspect-ratio:446/145;
+ background-image:url('/assets/global/global-cinema-detail.webp?v=20261204');
+ background-size:contain;background-position:right center;background-repeat:no-repeat;
+ opacity:1;filter:contrast(1.045) saturate(1.035);
+ -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 17%,#000 100%);
+ mask-image:linear-gradient(90deg,transparent 0%,#000 17%,#000 100%);
+ animation:none;transform:none;pointer-events:none;
+}
+#cinema .ali-photo-cinema::after{
+ content:"";position:absolute;inset:0;pointer-events:none;
+ background:linear-gradient(0deg,#173a6180,transparent 20%,transparent 87%,#153b6740);
+}
+#cinema .cinema-heading .body{position:relative;z-index:2}
+#cinema .cinema-heading .text-link{position:relative;z-index:2;text-shadow:0 1px 5px #102c53,0 0 8px #102c53}
+@media(min-width:1600px){
+ #cinema .flow-cinema .ali-photo-cinema{top:calc(65 * var(--ali-wide-unit));width:50%}
+}
+@media(max-width:850px){
+ #cinema .flow-cinema .ali-photo-cinema{width:48%;top:54px;opacity:.85}
+ #cinema .cinema-heading .body{max-width:68%}
+}
+@media(max-width:650px){
+ #cinema .cinema-heading .body{max-width:100%}
+ #cinema .cinema-heading{padding-bottom:clamp(95px,28vw,175px)}
+ #cinema .flow-cinema .ali-photo-cinema{top:var(--ali-cinema-art-top,230px);width:85%;opacity:1}
+}
+@media(prefers-reduced-motion:reduce){#cinema .ali-photo-cinema{animation:none!important}}
 </style>
 </head>
 <body>
@@ -1351,5 +1384,6 @@ body{width:100%;min-width:0}
  window.addEventListener('scroll',queue,{passive:true});window.addEventListener('resize',reflow,{passive:true});if('ResizeObserver' in window)new ResizeObserver(reflow).observe(list);if(document.fonts)document.fonts.ready.then(reflow);reflow();
 })();</script>
 <script id="ali-responsive-nav">(function(){const m=document.getElementById('menu-toggle'),n=document.getElementById('navlinks');if(!m||!n)return;const q=matchMedia('(max-width:1050px)');function close(){n.classList.remove('open');m.setAttribute('aria-expanded','false');m.setAttribute('aria-label','Mở menu');m.textContent='☰'}if(q.addEventListener)q.addEventListener('change',close);else if(q.addListener)q.addListener(close);document.addEventListener('pointerdown',e=>{if(n.classList.contains('open')&&!e.target.closest('.navbar'))close()});})();</script>
+<script id="ali-cinema-art-layout">(function(){const root=document.getElementById('cinema');if(!root)return;const heading=root.querySelector('.cinema-heading'),body=heading&&heading.querySelector('.body');if(!body)return;function place(){const a=root.getBoundingClientRect(),b=body.getBoundingClientRect();root.style.setProperty('--ali-cinema-art-top',Math.round(b.bottom-a.top+12)+'px')}if('ResizeObserver'in window)new ResizeObserver(place).observe(body);window.addEventListener('resize',place,{passive:true});if(document.fonts)document.fonts.ready.then(place);place();})();</script>
 </body>
 </html>
