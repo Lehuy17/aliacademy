@@ -1122,7 +1122,7 @@ body{width:100%;min-width:0}
 #cinema .flow-cinema .ali-photo-cinema{
  display:block!important;position:absolute;left:auto;right:0;bottom:auto;
  top:clamp(56px,5.2vw,90px);width:50%;height:auto;aspect-ratio:446/145;
- background-image:url('/assets/global/global-cinema-detail.webp?v=20261204');
+ background-image:url('/assets/global/global-cinema-detail.webp?v=20261204');background-image:image-set(url('/assets/global/ali-cinema-hd.avif?v=20261204') type('image/avif'),url('/assets/global/global-cinema-detail.webp?v=20261204') type('image/webp'));
  background-size:contain;background-position:right center;background-repeat:no-repeat;
  opacity:1;filter:contrast(1.045) saturate(1.035);
  -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 17%,#000 100%);
@@ -1161,6 +1161,16 @@ body{width:100%;min-width:0}
 @media(max-width:850px){#cinema .cinema-heading .body{max-width:68%;flex-basis:68%}}
 @media(max-width:650px){#cinema .cinema-heading .body{max-width:100%;flex-basis:100%}#cinema .flow-cinema .ali-photo-cinema{max-width:none}#cinema .cinema-library-cta{font-size:14px;margin-top:13px}#cinema .cinema-heading{margin-bottom:14px}}
 @media(prefers-reduced-motion:reduce){#cinema .cinema-library-cta,#cinema .cinema-library-cta span{transition:none!important;transform:none!important}}
+</style>
+<style id="ali-cinema-hd-art">
+/* Fresh high-definition artwork, not an enlargement of the small mockup crop. */
+#cinema .flow-cinema .ali-photo-cinema{width:74%;max-width:none;height:auto;aspect-ratio:1600/533;right:0;top:clamp(50px,4.3vw,78px);background-size:contain;background-position:right center;opacity:1;filter:none;mask-image:linear-gradient(90deg,transparent 0%,#000 25%,#000 100%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 25%,#000 100%)}
+#cinema .ali-photo-cinema::after{background:linear-gradient(0deg,#173a61 0%,#173a6199 5%,transparent 23%,transparent 83%,#153b6770 100%);pointer-events:none}
+#cinema .cinema-heading .body{max-width:54%;flex-basis:54%}
+#cinema .cinema-intro{position:relative;z-index:3}
+@media(min-width:1600px){#cinema .flow-cinema .ali-photo-cinema{width:74%;top:calc(65 * var(--ali-wide-unit))}}
+@media(min-width:651px) and (max-width:850px){#cinema .flow-cinema .ali-photo-cinema{width:65%;top:65px;opacity:.85}#cinema .cinema-heading .body{max-width:62%;flex-basis:62%}}
+@media(max-width:650px){#cinema .cinema-heading .body{max-width:100%;flex-basis:100%}#cinema .cinema-heading{padding-bottom:calc(33.333vw + 18px)}#cinema .flow-cinema .ali-photo-cinema{width:100%;top:var(--ali-cinema-art-top,230px);mask-image:none;-webkit-mask-image:none;opacity:1}}
 </style>
 </head>
 <body>
