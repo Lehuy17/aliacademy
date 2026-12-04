@@ -1189,10 +1189,10 @@ body{width:100%;min-width:0}
 #path .route-label.one{top:9%;left:3%;transform:rotate(-6deg);animation:pj-label-float 5s ease-in-out infinite}
 #path .pj-label-name{display:block;font-size:calc(18 * var(--pj-u));font-weight:850;color:#163b60}
 #path .route-label.one small{display:block;font-size:calc(11 * var(--pj-u));font-weight:600;margin-top:3px;color:#42566a}
-#path .route-label.two{bottom:19%;right:2%;transform:rotate(-5deg);animation:pj-label-float 5s -2s ease-in-out infinite}
+#path .route-label.two{bottom:36%;right:4%;z-index:8;max-width:88%;width:max-content;box-sizing:border-box;white-space:nowrap;transform:rotate(-4deg);animation:pj-label-float 5s -2s ease-in-out infinite}
 #path .pj-books,#path .pj-globe{position:absolute;z-index:5;pointer-events:none;filter:drop-shadow(0 5px 5px #b7884330)}
 #path .pj-books{width:28%;left:-3%;bottom:-3%;animation:pj-bob 5s ease-in-out infinite}
-#path .pj-globe{width:20%;right:-1%;bottom:-4%;animation:pj-bob 5s -2s ease-in-out infinite}
+#path .pj-globe{width:17%;right:0;bottom:-4%;z-index:5;animation:pj-bob 5s -2s ease-in-out infinite}
 #path .pj-lands{animation:pj-earth 8s linear infinite}
 #path .pj-thumbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:calc(12 * var(--pj-u));margin-top:calc(26 * var(--pj-u))}
 #path .pj-thumb{background:none;border:0;padding:0;color:#153653;text-align:center;min-width:0;cursor:pointer;font:inherit}
@@ -1234,7 +1234,7 @@ body{width:100%;min-width:0}
 @media(min-width:1600px){#path{--pj-u:var(--ali-wide-unit)}#path .path-option{min-height:calc(44 * var(--pj-u))}.shell main>section#path{padding-block:calc(90 * var(--pj-u)) calc(56 * var(--pj-u))}}
 @media(max-width:1050px){#path .pj-benefits{grid-template-columns:1fr;gap:9px}#path .pj-benefits>div{align-items:center}#path .route-copy h2{font-size:clamp(24px,3.5vw,36px)}}
 @media(max-width:850px){#path{--pj-u:1px}#path .route-layout{grid-template-columns:minmax(0,1fr);gap:25px}#path .pj-visual{width:100%;max-width:660px;margin:auto}#path .route-copy h2{font-size:clamp(25px,5.1vw,38px)}#path .route-copy .body{font-size:14px}#path .pj-benefits{grid-template-columns:repeat(3,minmax(0,1fr))}#path .pj-sign{width:11%;opacity:.26}#path .pj-scenery{width:45%;opacity:.5}}
-@media(max-width:540px){.shell main>section#path{padding-block:50px 34px}#path .route-art{border-radius:19px;aspect-ratio:1.38}#path .route-label{padding:8px 10px;font-size:10px}#path .pj-label-name{font-size:15px}#path .route-label.one small{font-size:9px}#path .pj-thumbs{gap:7px;margin-top:18px}#path .pj-thumb>span:last-child{font-size:10px}#path .path-options{gap:6px}#path .path-option{font-size:12px;padding:9px 11px}#path .path-result{min-height:0;padding:15px}#path .pj-benefits{grid-template-columns:1fr}#path .pj-paper-plane{width:20%;top:3%}#path .pj-sign{display:none}}
+@media(max-width:540px){#path .route-label.two{bottom:35%;right:3%;font-size:clamp(10px,3vw,12px);max-width:94%;transform:rotate(-3deg)}#path .pj-globe{width:17%;right:0;bottom:-3%}.shell main>section#path{padding-block:50px 34px}#path .route-art{border-radius:19px;aspect-ratio:1.38}#path .route-label{padding:8px 10px;font-size:10px}#path .pj-label-name{font-size:15px}#path .route-label.one small{font-size:9px}#path .pj-thumbs{gap:7px;margin-top:18px}#path .pj-thumb>span:last-child{font-size:10px}#path .path-options{gap:6px}#path .path-option{font-size:12px;padding:9px 11px}#path .path-result{min-height:0;padding:15px}#path .pj-benefits{grid-template-columns:1fr}#path .pj-paper-plane{width:20%;top:3%}#path .pj-sign{display:none}}
 @media(prefers-reduced-motion:reduce){#path *,#path *::before,#path *::after{animation:none!important;transition:none!important}#path .pj-frame{transform:none!important}}
 </style>
 </head>
