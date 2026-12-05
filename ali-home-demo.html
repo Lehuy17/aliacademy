@@ -1333,6 +1333,21 @@ body{width:100%;min-width:0}
 @media(max-width:700px){#events .event-feature{grid-template-columns:1fr;border-radius:22px}#events .event-feature>img{min-height:205px;height:220px}#events .event-body{padding:24px 22px 28px}#events .event-body h2{font-size:30px}#events .memory-card{flex-basis:245px;height:165px}#events .memory-card-wide{flex-basis:220px;height:150px}#events .memory-track{gap:11px;animation-duration:68s}#events .memory-marquee-reverse .memory-track{animation-duration:76s}#events .memory-footer{flex-direction:column;gap:7px}}
 @media(prefers-reduced-motion:reduce){#events .memory-track{animation:none;transform:none}#events .memory-marquee{overflow-x:auto;mask-image:none;-webkit-mask-image:none}}
 </style>
+<style id="ali-hero-render-recovery">
+/* Recovery: keep hero content above decorative artwork and visible without JS. */
+#top.navbar{position:sticky!important;z-index:100!important}
+#home.agv2{position:relative!important;isolation:isolate!important;overflow:hidden}
+#home .ali-flow-decor.flow-home{position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important}
+#home .ali-panorama,#home .ali-hero-atmosphere{pointer-events:none!important}
+#home .ali-hero-atmosphere{z-index:0!important}
+#home .agv-map,#home .global-network{z-index:1!important;pointer-events:none!important}
+#home .agv-layout{display:grid!important;position:relative!important;z-index:20!important;visibility:visible!important;opacity:1!important}
+#home .agv-copy,#home .agv-scene{position:relative!important;z-index:2!important;display:block!important;visibility:visible!important;opacity:1!important;transform:none!important;animation:none!important;filter:none!important}
+#home #hero-title,#home .agv-copy>p,#home .agv-buttons,#home .agv-benefits{visibility:visible!important;opacity:1!important}
+#home .agv-scene{display:block!important}
+#home .ali-hero-shore{z-index:21!important;pointer-events:none!important}
+@media(max-width:850px){#home .agv-layout{grid-template-columns:minmax(0,1fr)!important}}
+</style>
 </head>
 <body>
 <div class="demo-ribbon"><strong>DESIGN DEMO</strong><span>Bản xem thử độc lập · Không thay thế trang chủ ALI</span><a href="/">Về trang hiện tại ↗</a></div>
