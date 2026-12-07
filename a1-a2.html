@@ -401,8 +401,10 @@ function mount(){
    }
   }catch(e){}
   openExam();
+  window.__ALI_AUTO_START_A1A2=true;
  }$('closeApp').onclick=closeExam;
  $('studentForm').addEventListener('submit',startExam);
+ if(window.__ALI_AUTO_START_A1A2){window.__ALI_AUTO_START_A1A2=false;$('studentForm').requestSubmit();}
  $('testTabs').addEventListener('click',e=>{let el=e.target.closest('[data-tab]');if(el)showSection(Number(el.dataset.tab));});
  $('testBody').addEventListener('input',readAnswerEvent);$('testBody').addEventListener('change',readAnswerEvent);
  $('testBody').addEventListener('click',e=>{let b=e.target.closest('[data-spot]');if(b){matchNames.forEach(name=>{if(name!==activeMatch&&val('m'+name)===b.dataset.spot)delete state.answers['m'+name];});state.answers['m'+activeMatch]=b.dataset.spot;syncMatchControls();updateProgress();}if(e.target.id==='recordToggle')toggleRecording();if(e.target.id==='speakingStart')speakingStart();if(e.target.id==='speakingNext')speakingNext();if(e.target.id==='speakingMic')speakingMic();});
