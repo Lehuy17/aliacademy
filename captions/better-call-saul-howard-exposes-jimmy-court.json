@@ -8,7 +8,7 @@
       "start": 0,
       "end": 7,
       "en": "If everyone's ready to begin testimony, Mr. Ali, call your witness.",
-      "vi": "Nếu mọi người đã sẵn sàng bắt đầu phần lời khai, ông Ali, xin mời gọi nhân chứng."
+      "vi": "Nếu mọi người đã sẵn sàng nghe lời khai, mời ông Ali gọi nhân chứng. [Cần xác nhận tên.]"
     },
     {
       "start": 7,
@@ -32,13 +32,13 @@
       "start": 16,
       "end": 20,
       "en": "Objection. We haven't established the tape is evidence of anything.",
-      "vi": "Phản đối! Chúng ta chưa xác định được cuộn băng đó là bằng chứng của điều gì."
+      "vi": "Phản đối! Chưa có căn cứ xác định cuộn băng này là chứng cứ của bất cứ việc gì."
     },
     {
       "start": 20,
       "end": 22,
       "en": "The defense has only acknowledged it as a piece of property.",
-      "vi": "Phía bào chữa chỉ thừa nhận cuộn băng là một tài sản."
+      "vi": "Bên bào chữa chỉ thừa nhận đó là một tài sản."
     },
     {
       "start": 22,
@@ -74,13 +74,13 @@
       "start": 38,
       "end": 42,
       "en": "What happened after the defendant smashed this tape?",
-      "vi": "Chuyện gì xảy ra sau khi bị cáo đập nát cuộn băng?"
+      "vi": "Chuyện gì xảy ra sau khi người bị điều trần đập nát cuộn băng?"
     },
     {
       "start": 42,
       "end": 43,
       "en": "Mr. Brightbill and I...",
-      "vi": "Ông Brightbill và tôi..."
+      "vi": "Ông Brightbill và tôi… [Cần xác nhận tên.]"
     },
     {
       "start": 43,
@@ -116,7 +116,7 @@
       "start": 54,
       "end": 55,
       "en": "Certainly.",
-      "vi": "Tất nhiên."
+      "vi": "Không có gì."
     },
     {
       "start": 55,
@@ -128,7 +128,7 @@
       "start": 56,
       "end": 57,
       "en": "Ms. Wexler.",
-      "vi": "Mời cô Wexler."
+      "vi": "Mời luật sư Wexler."
     },
     {
       "start": 57,
@@ -164,7 +164,7 @@
       "start": 78.54,
       "end": 81.54,
       "en": "His brother asked to hire him in the mail room at our firm.",
-      "vi": "Anh trai anh ấy đề nghị nhận anh ấy làm việc ở phòng thư tín của hãng luật chúng tôi."
+      "vi": "Anh trai anh ấy đề nghị hãng luật chúng tôi tuyển anh ấy vào bộ phận thư tín."
     },
     {
       "start": 81.54,
@@ -188,7 +188,7 @@
       "start": 86.54,
       "end": 92.96,
       "en": "I thought he had a lot of get up and go.",
-      "vi": "Tôi thấy anh ấy rất năng nổ."
+      "vi": "Tôi thấy anh ấy rất năng động, chủ động trong công việc."
     },
     {
       "start": 92.96,
@@ -212,7 +212,7 @@
       "start": 96.96,
       "end": 99.4,
       "en": "Charlie Hustle.",
-      "vi": "Charlie Hustle."
+      "vi": "Charlie Hustle. (Biệt danh chỉ người luôn nỗ lực hết mình.)"
     },
     {
       "start": 99.4,
@@ -242,7 +242,7 @@
       "start": 107.4,
       "end": 110.4,
       "en": "and taken the bar exam without telling any of the partners.",
-      "vi": "và thi lấy chứng chỉ hành nghề mà không báo cho các cộng sự nào."
+      "vi": "và dự kỳ thi cấp phép hành nghề luật sư mà không báo cho bất kỳ thành viên hợp danh nào."
     },
     {
       "start": 110.4,
@@ -254,7 +254,7 @@
       "start": 111.4,
       "end": 113.4,
       "en": "He bootstrapped his way into a law degree",
-      "vi": "Anh ấy tự lực học để lấy bằng luật"
+      "vi": "Anh ấy tự lực lấy được bằng luật"
     },
     {
       "start": 113.4,
@@ -266,7 +266,7 @@
       "start": 115.4,
       "end": 117.4,
       "en": "Did you consider taking him on as an associate?",
-      "vi": "Ông có từng cân nhắc tuyển anh ấy làm luật sư cộng sự không?"
+      "vi": "Ông có cân nhắc tuyển anh ấy làm luật sư cộng sự không?"
     },
     {
       "start": 117.4,
@@ -278,7 +278,7 @@
       "start": 119.4,
       "end": 121.4,
       "en": "Briefly.",
-      "vi": "Nhưng chỉ trong thời gian ngắn."
+      "vi": "Chỉ cân nhắc qua thôi."
     },
     {
       "start": 121.4,
@@ -290,19 +290,19 @@
       "start": 123.4,
       "end": 124.9,
       "en": "With that kind of grit?",
-      "vi": "Dù anh ấy nỗ lực đến vậy?"
+      "vi": "Dù anh ấy có nghị lực đến vậy?"
     },
     {
       "start": 124.9,
       "end": 127.2,
       "en": "The partners decided it would be best to avoid",
-      "vi": "Các cộng sự quyết định tốt nhất là tránh"
+      "vi": "Các thành viên hợp danh quyết định tốt nhất là tránh"
     },
     {
       "start": 127.2,
       "end": 129.7,
       "en": "the appearance of nepotism.",
-      "vi": "để người khác nghĩ rằng hãng luật ưu ái người nhà."
+      "vi": "để người khác có ấn tượng rằng hãng luật thiên vị người nhà."
     },
     {
       "start": 129.7,
@@ -338,7 +338,7 @@
       "start": 144.16,
       "end": 152.64,
       "en": "Which partner was the most concerned with nepotism?",
-      "vi": "Trong các cộng sự, ai lo ngại nhất về việc ưu ái người nhà?"
+      "vi": "Thành viên hợp danh nào lo ngại nhất về chuyện thiên vị người nhà?"
     },
     {
       "start": 152.64,
@@ -350,7 +350,7 @@
       "start": 154.64,
       "end": 156.64,
       "en": "So Jimmy's own brother blocked him.",
-      "vi": "Vậy chính anh trai của Jimmy đã ngăn anh ấy được tuyển."
+      "vi": "Vậy chính anh trai Jimmy đã cản trở việc tuyển dụng anh ấy."
     },
     {
       "start": 156.64,
@@ -362,7 +362,7 @@
       "start": 158.14,
       "end": 160.14,
       "en": "How are the hiring practices of Hamlin, Hamlin, McGill",
-      "vi": "Các thông lệ tuyển dụng của Hamlin, Hamlin & McGill có liên quan gì..."
+      "vi": "Quy trình tuyển dụng của Hamlin, Hamlin & McGill liên quan gì đến vụ này?"
     },
     {
       "start": 160.14,
@@ -374,7 +374,7 @@
       "start": 164.14,
       "end": 168.42,
       "en": "We'll, uh, give you some leeway, Miss Wexler,",
-      "vi": "Chúng tôi sẽ cho cô chút linh động, cô Wexler,"
+      "vi": "Chúng tôi sẽ cho phép cô hỏi rộng hơn một chút, luật sư Wexler,"
     },
     {
       "start": 168.42,
@@ -428,13 +428,13 @@
       "start": 190.42,
       "end": 194.1,
       "en": "Um, when Charles' condition appeared,",
-      "vi": "Ừm, khi tình trạng sức khỏe của Charles bắt đầu xuất hiện,"
+      "vi": "Ừm, khi Charles bắt đầu có vấn đề về sức khỏe,"
     },
     {
       "start": 194.1,
       "end": 195.9,
       "en": "Jimmy took care of it, didn't he?",
-      "vi": "Jimmy đã chăm sóc ông ấy, đúng không?"
+      "vi": "Jimmy đã chăm sóc anh trai, đúng không?"
     },
     {
       "start": 195.9,
@@ -452,19 +452,19 @@
       "start": 200.22,
       "end": 202.66,
       "en": "and yet every single day, without fail,",
-      "vi": "nhưng ngày nào cũng vậy, không bỏ sót một ngày,"
+      "vi": "thế nhưng ngày nào anh ấy cũng đến, không sót một ngày,"
     },
     {
       "start": 202.66,
       "end": 205.82,
       "en": "he brought his brother food, supplies,",
-      "vi": "anh ấy mang thức ăn và đồ dùng thiết yếu đến cho anh trai,"
+      "vi": "mang thức ăn và đồ dùng cần thiết cho anh trai,"
     },
     {
       "start": 205.82,
       "end": 206.9,
       "en": "even his favorite newspapers.",
-      "vi": "thậm chí cả những tờ báo ông ấy thích nhất."
+      "vi": "thậm chí cả những tờ báo anh trai ưa thích."
     },
     {
       "start": 206.9,
@@ -482,13 +482,13 @@
       "start": 210.5,
       "end": 211.58,
       "en": "Could you speak to the terms",
-      "vi": "Ông có thể nói về các điều khoản"
+      "vi": "Ông có thể nói rõ về các điều kiện"
     },
     {
       "start": 211.58,
       "end": 213.14,
       "en": "of Charles' leave of absence?",
-      "vi": "liên quan đến kỳ nghỉ phép của Charles không?"
+      "vi": "nghỉ phép của Charles không?"
     },
     {
       "start": 214.3,
@@ -500,7 +500,7 @@
       "start": 215.74,
       "end": 217.82,
       "en": "It was an FMLA leave.",
-      "vi": "Đó là kỳ nghỉ theo Đạo luật Nghỉ phép Gia đình và Y tế (FMLA)."
+      "vi": "Ông ấy nghỉ phép theo Đạo luật Nghỉ phép Gia đình và Y tế (FMLA)."
     },
     {
       "start": 217.82,
@@ -524,7 +524,7 @@
       "start": 225.26,
       "end": 228.06,
       "en": "This is a smear job on the state board's upcoming witness.",
-      "vi": "Đây chỉ là nỗ lực bôi nhọ nhân chứng sắp ra trước hội đồng của bang."
+      "vi": "Đây chỉ là cách bôi nhọ người sắp ra làm chứng cho hội đồng kỷ luật của bang."
     },
     {
       "start": 228.06,
@@ -536,13 +536,13 @@
       "start": 229.14,
       "end": 231.22,
       "en": "This is not a competency hearing, Ms. Wexler.",
-      "vi": "Đây không phải phiên điều trần đánh giá năng lực, cô Wexler."
+      "vi": "Đây không phải phiên điều trần về năng lực hành vi, luật sư Wexler."
     },
     {
       "start": 231.22,
       "end": 233.58,
       "en": "Mr. Hamlin is not a psychiatric professional.",
-      "vi": "Ông Hamlin không phải chuyên gia tâm thần."
+      "vi": "Ông Hamlin không phải chuyên gia tâm thần học."
     },
     {
       "start": 233.58,
@@ -554,7 +554,7 @@
       "start": 235.22,
       "end": 236.5,
       "en": "to his experience?",
-      "vi": "đến những điều ông ấy biết không?"
+      "vi": "đến những gì ông ấy trực tiếp biết không?"
     },
     {
       "start": 237.9,
@@ -572,7 +572,7 @@
       "start": 242.18,
       "end": 243.7,
       "en": "The witness is excused.",
-      "vi": "Nhân chứng có thể rời bục."
+      "vi": "Nhân chứng được phép rời bục."
     }
   ],
   "editorialNotes": {
@@ -606,5 +606,14 @@
       89
     ],
     "reminder": "Editorial team must verify transcript, translations and timecodes against actual MP4 before setting reviewed or rightsConfirmed"
+  },
+  "translationReview": {
+    "stage": "context_edit_from_existing_english_transcript",
+    "audioVerified": false,
+    "unresolvedCueNumbers": [
+      1,
+      13
+    ],
+    "note": "Vietnamese revised using neighboring cues and scene context. English ASR and timing unchanged; flagged lines require source audio review."
   }
 }
