@@ -1,0 +1,84 @@
+name: ALI v1.1 - Recover Gratitude multilingual draft
+on:
+  push:
+    paths:
+      - '.github/workflows/recover-gratitude-v11.yml'
+      - 'scripts/prepare-multilingual-intake-v11.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: ali-gratitude-v11-recovery
+  cancel-in-progress: false
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Reuse successfully encoded MP4 and poster from previous run
+        uses: actions/download-artifact@v4
+        with:
+          name: ali-draft-believe-in-the-value-of-gratitude
+          run-id: 49207013969
+          github-token: ${{ github.token }}
+          path: intake-output/believe-in-the-value-of-gratitude
+      - name: Install multilingual transcription and translation tools
+        run: |
+          set -euo pipefail
+          python -m pip install --no-cache-dir 'gdown>=5,<6' 'faster-whisper>=1.1,<2' 'transformers>=4.44,<5' 'sentencepiece>=0.2,<1'
+          python -m pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu 'torch>=2.6,<3'
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update -qq
+            sudo apt-get install -y ffmpeg
+          fi
+      - name: Retrieve and verify exact original audio source
+        run: |
+          set -euo pipefail
+          for attempt in 1 2 3; do
+            if gdown --id 1O7vcRALUVXYQwBEoCR9vRpbzcjoTSFXv --output /tmp/ali-gratitude-original.mp4; then break; fi
+            rm -f /tmp/ali-gratitude-original.mp4
+            sleep 10
+          done
+          test "$(stat -c%s /tmp/ali-gratitude-original.mp4)" = 196467630
+          echo "6b964eb6d925ee87b1db5bc72d9d80d0  /tmp/ali-gratitude-original.mp4" | md5sum -c -
+          ffmpeg -hide_banner -loglevel error -nostdin -y -i /tmp/ali-gratitude-original.mp4 -vn -ac 1 -ar 16000 -c:a pcm_s16le /tmp/ali-intake-audio.wav
+      - name: Transcribe original language and translate EN VI drafts
+        run: python scripts/prepare-multilingual-intake-v11.py believe-in-the-value-of-gratitude
+      - name: Verify draft data only, not editorial approval
+        run: |
+          python - <<'PY'
+          import json,pathlib
+          p=pathlib.Path("intake-output/believe-in-the-value-of-gratitude")
+          d=json.loads((p/"captions.json").read_text())
+          s=json.loads((p/"source-transcript.json").read_text())
+          assert d["sourceLanguage"]==s["language"]
+          assert d["cues"] and s["cues"]
+          assert all(c["en"].strip() and c["vi"].strip() and 0<=c["start"]<c["end"]<=d["duration"]+1 for c in d["cues"])
+          assert d["translationReview"]["audioVerified"] is False
+          print("Draft files ready for editorial review; not published.")
+          PY
+      - name: Store review package
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ali-draft-gratitude-multilingual-recovery
+          path: intake-output/believe-in-the-value-of-gratitude/
+          retention-days: 7
+          if-no-files-found: warn
+      - name: Store lightweight review text separately
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ali-review-text-gratitude
+          path: |
+            intake-output/believe-in-the-value-of-gratitude/captions.json
+            intake-output/believe-in-the-value-of-gratitude/source-transcript.json
+          retention-days: 7
+          if-no-files-found: error
