@@ -1,5 +1,5 @@
 {
-  "version": 50,
+  "version": 51,
   "movies": [
     {
       "id": "spiderman-nwh-2021-doing-this-long-time",
@@ -991,6 +991,35 @@
         "desktopMobileTested": false,
         "approvedAt": "",
         "videoTechnicalChecked": true
+      }
+    },
+    {
+      "id": "the-bad-guys-2-2025-funeral-ending-scene",
+      "title": "Funeral Ending Scene - THE BAD GUYS 2 (2025)",
+      "category": "PHIM SONG NGỮ · THE BAD GUYS 2",
+      "description": "Trích đoạn kết phim The Bad Guys 2 (2025).",
+      "duration": "05:24",
+      "durationSeconds": 323.919002,
+      "driveId": "1f01oKAggYq-BYZgsbMGkXZqbA19BBNOb",
+      "poster": "https://drive.google.com/thumbnail?id=1f01oKAggYq-BYZgsbMGkXZqbA19BBNOb&sz=w1280",
+      "source": {
+        "type": "drive"
+      },
+      "subtitleStatus": "pending_bilingual_transcription",
+      "presentation": {
+        "hideSourceLink": true,
+        "background": "film-blur",
+        "layout": "video-left-captions-right"
+      },
+      "qa": {
+        "stage": "video_preview_pending_subtitles_and_review",
+        "rightsConfirmed": false,
+        "englishReviewed": false,
+        "vietnameseReviewed": false,
+        "timingsReviewed": false,
+        "desktopMobileTested": false,
+        "approvedAt": "",
+        "videoTechnicalChecked": false
       }
     }
   ]
