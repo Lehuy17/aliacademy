@@ -19,7 +19,7 @@
       "start": 13.102,
       "end": 16.832,
       "en": "Buddy, I am the Dragon Warrior.",
-      "vi": "Anh bạn, ta là Thần Long Đại Hiệp."
+      "vi": "Này anh bạn, ta chính là Thần Long Đại Hiệp."
     },
     {
       "start": 20.642,
@@ -43,7 +43,7 @@
       "start": 24.938,
       "end": 25.768,
       "en": "You're a panda.",
-      "vi": "Ngươi cũng là gấu trúc."
+      "vi": "Ngươi là gấu trúc mà!"
     },
     {
       "start": 25.917,
@@ -55,7 +55,7 @@
       "start": 26.558,
       "end": 27.209,
       "en": "big guy?",
-      "vi": "anh bạn to xác?"
+      "vi": "hả, tên to xác?"
     },
     {
       "start": 27.339,
@@ -121,7 +121,7 @@
       "start": 221.056,
       "end": 222.744,
       "en": "There is no secret ingredient",
-      "vi": "Chẳng có nguyên liệu bí mật nào cả."
+      "vi": "Không có bí quyết nào cả."
     },
     {
       "start": 226.201,
@@ -169,7 +169,7 @@
       "start": 331.979,
       "end": 333.738,
       "en": "I'm the big fat panda.",
-      "vi": "Ta chính là con gấu trúc béo ú đó!"
+      "vi": "Ta là con gấu trúc béo ú độc nhất vô nhị!"
     },
     {
       "start": 336.426,
@@ -217,7 +217,7 @@
       "start": 344.97,
       "end": 345.887,
       "en": "I figured it out.",
-      "vi": "Ta tự nghĩ ra đấy."
+      "vi": "Ta tự lĩnh ngộ được đấy."
     },
     {
       "start": 346.72,
@@ -229,7 +229,7 @@
       "start": 449.061,
       "end": 449.277,
       "en": "Archer!",
-      "vi": "Cung thủ! [Cần đối chiếu âm thanh]"
+      "vi": "[Tiếng gọi chưa rõ, cần nghe lại.]"
     },
     {
       "start": 450.169,
@@ -241,7 +241,7 @@
       "start": 459.48,
       "end": 460.622,
       "en": "Master, I didn't die.",
-      "vi": "Sư phụ, con chưa chết."
+      "vi": "Sư phụ, con không chết. [Cần nghe lại.]"
     },
     {
       "start": 461.317,
@@ -265,7 +265,7 @@
       "start": 470.3,
       "end": 472.856,
       "en": "It is as Oogway foretold.",
-      "vi": "Đúng như lời Oogway tiên đoán."
+      "vi": "Đúng như lời tiên đoán của sư tổ Oogway."
     },
     {
       "start": 474.299,
@@ -331,13 +331,13 @@
       "start": 517.006,
       "end": 517.366,
       "en": "Finally",
-      "vi": "Cuối cùng cũng vậy."
+      "vi": "Cuối cùng ta cũng thanh thản."
     },
     {
       "start": 519.964,
       "end": 523.173,
       "en": "Oh, so, um, I should stop talking?",
-      "vi": "Ồ, vậy... con nên ngừng nói chứ?"
+      "vi": "Ồ, vậy… con nên im lặng sao?"
     },
     {
       "start": 524.499,
@@ -349,7 +349,7 @@
       "start": 544.318,
       "end": 545.203,
       "en": "Wanna get something to eat?",
-      "vi": "Muốn đi ăn gì không?"
+      "vi": "Sư phụ có muốn đi ăn gì không?"
     },
     {
       "start": 548.59,
@@ -357,5 +357,15 @@
       "en": "Yeah.",
       "vi": "Ừ."
     }
-  ]
+  ],
+  "translationReview": {
+    "stage": "context_edit_from_existing_english_transcript",
+    "audioVerified": false,
+    "unresolvedCueNumbers": [
+      6,
+      37,
+      39
+    ],
+    "note": "Vietnamese revised using neighboring cues and scene context. English ASR and timing unchanged; flagged lines require source audio review."
+  }
 }
