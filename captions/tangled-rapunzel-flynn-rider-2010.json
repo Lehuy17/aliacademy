@@ -8,13 +8,13 @@
       "start": 0,
       "end": 8.5,
       "en": "is this hair struggling struggling is pointless why you're here and I'm not",
-      "vi": "Vùng vẫy cũng vô ích! ... Sao anh lại ở đây? ..."
+      "vi": "[Phần đầu chưa rõ.] Vùng vẫy cũng vô ích. Tại sao anh lại ở đây? Tôi không"
     },
     {
       "start": 33.61,
       "end": 42.11,
       "en": "afraid of you and how did you find me ah who are you and how did you find me I",
-      "vi": "Tôi không sợ anh! Anh tìm thấy tôi bằng cách nào? Anh là ai và sao anh tìm được tôi?"
+      "vi": "sợ anh đâu. Anh tìm thấy tôi bằng cách nào? Anh là ai, và sao anh tìm được tôi?"
     },
     {
       "start": 56.64,
@@ -26,7 +26,7 @@
       "start": 71.71,
       "end": 79.14,
       "en": "How you doing? The name's Flynn Rider. How's your day going?",
-      "vi": "... Khỏe không? Tôi tên Flynn Rider. Hôm nay cô thế nào?"
+      "vi": "Cô khỏe không? Tôi là Flynn Rider. Hôm nay cô thế nào?"
     },
     {
       "start": 79.14,
@@ -38,7 +38,7 @@
       "start": 82.14,
       "end": 83.14,
       "en": "All right, Blondie.",
-      "vi": "Được rồi, tóc vàng."
+      "vi": "Được rồi, cô tóc vàng."
     },
     {
       "start": 83.14,
@@ -50,7 +50,7 @@
       "start": 84.14,
       "end": 86.14,
       "en": "Gesundheit. Here's the deal.",
-      "vi": "Chúc sức khỏe nhé! Nghe tôi nói này."
+      "vi": "Chúc cô khỏe! Nghe này. (Flynn giả vờ tưởng Rapunzel vừa hắt hơi.)"
     },
     {
       "start": 86.14,
@@ -110,7 +110,7 @@
       "start": 121.23,
       "end": 127.23,
       "en": "No! Listen, the only thing I want to do with your hair is to get out of it. Literally.",
-      "vi": "Không! Nghe này, điều duy nhất tôi muốn làm với tóc cô là thoát khỏi nó. Theo đúng nghĩa đen!"
+      "vi": "Không! Nghe này, tôi chỉ muốn thoát khỏi mớ tóc của cô thôi. Theo đúng nghĩa đen ấy!"
     },
     {
       "start": 127.23,
@@ -200,7 +200,7 @@
       "start": 192.86,
       "end": 197.46,
       "en": "Then, and only then, will I return your satchel to you.",
-      "vi": "Đến lúc ấy, và chỉ khi ấy, tôi mới trả túi lại cho anh."
+      "vi": "Chỉ khi đó tôi mới trả lại túi cho anh."
     },
     {
       "start": 197.46,
@@ -230,7 +230,7 @@
       "start": 204.94,
       "end": 206.54,
       "en": "as simpatico at the moment.",
-      "vi": "không được hòa thuận cho lắm."
+      "vi": "đang không ưa nhau cho lắm."
     },
     {
       "start": 206.54,
@@ -266,7 +266,7 @@
       "start": 225.45,
       "end": 226.65,
       "en": "A horrible decision, really.",
-      "vi": "Một quyết định tồi tệ thật đấy."
+      "vi": "Thật ra là một quyết định tồi tệ."
     },
     {
       "start": 226.65,
@@ -356,13 +356,13 @@
       "start": 268.09,
       "end": 277.52,
       "en": "Here comes the smolder.",
-      "vi": "Xem ánh nhìn quyến rũ của tôi đây."
+      "vi": "Đây là ánh mắt quyến rũ trứ danh của tôi."
     },
     {
       "start": 277.52,
       "end": 279.04,
       "en": "This is kind of an off day for me.",
-      "vi": "Hôm nay tôi không được phong độ lắm."
+      "vi": "Hôm nay tôi hơi xuống phong độ."
     },
     {
       "start": 279.04,
@@ -405,5 +405,14 @@
       "A few English phrases were corrected contextually; review against original audio."
     ],
     "rightsConfirmed": false
+  },
+  "translationReview": {
+    "stage": "context_edit_from_existing_english_transcript",
+    "audioVerified": false,
+    "unresolvedCueNumbers": [
+      1,
+      2
+    ],
+    "note": "Vietnamese revised using neighboring cues and scene context. English ASR and timing unchanged; flagged lines require source audio review."
   }
 }
