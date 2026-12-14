@@ -32,7 +32,7 @@
       "start": 11.94,
       "end": 12.94,
       "en": "Alright, come on. Go push it.",
-      "vi": "Được rồi, nào. Đẩy nó đi."
+      "vi": "Được rồi, nào. Bấm đi."
     },
     {
       "start": 12.94,
@@ -80,13 +80,13 @@
       "start": 53.57,
       "end": 55.57,
       "en": "Don't step in the fire. We're cavemen.",
-      "vi": "Đừng giẫm vào đống lửa. Chúng ta là người tiền sử mà."
+      "vi": "Đừng giẫm vào lửa! Bố con mình là người tiền sử mà."
     },
     {
       "start": 55.57,
       "end": 59.57,
       "en": "But we need this fire because there's no electricity and it's cold out here, okay?",
-      "vi": "Nhưng chúng ta cần ngọn lửa này vì ở đây không có điện, ngoài trời lại lạnh, hiểu không?"
+      "vi": "Nhưng bố con mình cần lửa vì ở đây không có điện, trời lại lạnh, hiểu không?"
     },
     {
       "start": 59.57,
@@ -98,7 +98,7 @@
       "start": 60.57,
       "end": 69.04,
       "en": "Whoa, oh my goodness, a T-Rex, that's a T, get your stuff, get your stuff, get it, we gotta find someplace safe.",
-      "vi": "Ôi trời! Một con T-Rex! Mau lấy đồ đi, nhanh lên! Chúng ta phải tìm một chỗ an toàn!"
+      "vi": "Ôi trời! Khủng long bạo chúa! Mau lấy đồ đi, nhanh lên! Bố con mình phải tìm chỗ an toàn."
     },
     {
       "start": 69.04,
@@ -110,7 +110,7 @@
       "start": 70.04,
       "end": 78.34,
       "en": "Mom, here's a cave, come on, go, go.",
-      "vi": "Có một cái hang ở đây! Đi nào, nhanh lên!"
+      "vi": "Đây có một cái hang! Mau vào nào! [Cần nghe lại tiếng gọi đầu câu.]"
     }
   ],
   "editorialNotes": {
@@ -124,5 +124,15 @@
     ],
     "note": "Whisper machine transcript has ambiguous English phrases at 2/4/6/16/18; cue 18 sounds like 'Mom' despite father-child context. Check the source soundtrack, last ~60 seconds after 01:10, and exact cue timing before marking reviewed.",
     "rightsConfirmed": false
+  },
+  "translationReview": {
+    "stage": "context_edit_from_existing_english_transcript",
+    "audioVerified": false,
+    "unresolvedCueNumbers": [
+      2,
+      5,
+      18
+    ],
+    "note": "Vietnamese revised using neighboring cues and scene context. English ASR and timing unchanged; flagged lines require source audio review."
   }
 }
