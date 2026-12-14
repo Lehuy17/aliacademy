@@ -8,121 +8,137 @@
       "start": 0.3,
       "end": 2.3,
       "en": "I've got two contacts bearing zero...",
-      "vi": "Tôi có hai liên lạc với nhau ở mức không..."
+      "vi": "Tôi phát hiện hai mục tiêu, phương vị không… [cần nghe lại số liệu]"
     },
     {
       "start": 2.3,
       "end": 6.3,
       "en": "Comber reports two pits. Starboard bow bearing 099. The other at 168, sir.",
-      "vi": "Có 2 hầm mỏ, 1 mạn tàu, hướng 099, còn lại là 168, thưa sếp."
+      "vi": "Comber báo hai tín hiệu radar. Một ở phía mũi bên mạn phải, phương vị 099; mục tiêu còn lại ở 168, thưa hạm trưởng."
     },
     {
       "start": 6.3,
       "end": 7.3,
       "en": "Close to tickets to white.",
-      "vi": "Gần như là vé đi xe trắng."
+      "vi": "[Mệnh lệnh chưa rõ, cần đối chiếu âm thanh.]"
     },
     {
       "start": 7.3,
       "end": 8.3,
       "en": "Aye, sir.",
-      "vi": "Tuân lệnh, thưa sếp."
+      "vi": "Rõ, thưa hạm trưởng."
     },
     {
       "start": 8.3,
       "end": 12.1,
       "en": "Charlie, East Pips.",
-      "vi": "Charlie, East Pips."
+      "vi": "[Lời thoại vô tuyến chưa rõ.]"
     },
     {
       "start": 12.1,
       "end": 15.1,
       "en": "Yes, sir. We've got two skunks showing on surface radar.",
-      "vi": "Chúng ta có 2 con chồn hôi trên radar."
+      "vi": "Vâng, thưa hạm trưởng. Có hai mục tiêu chưa xác định trên radar mặt biển."
     },
     {
       "start": 15.1,
       "end": 20.1,
       "en": "They're heading straight for us. Just two hours to the rendezvous, boy, Ernie. God willing.",
-      "vi": "Họ đang hướng thẳng về phía chúng ta chỉ còn 2 tiếng nữa là đến điểm hẹn, Ernie."
+      "vi": "Chúng đang tiến thẳng về phía ta. Chỉ còn hai giờ nữa là tới điểm hội quân, nếu Chúa phù hộ."
     },
     {
       "start": 20.1,
       "end": 28.6,
       "en": "Oh, that's good. It's Greyhound. I have two surface targets off to starboard. Maintain your screens.",
-      "vi": "Tốt lắm, đó là Greyhound, tôi có 2 mục tiêu ở mạn phải, duy trì màn hình."
+      "vi": "Tốt lắm. Đây là Greyhound. Tôi có hai mục tiêu mặt biển ở mạn phải. Duy trì đội hình hộ tống."
     },
     {
       "start": 30.82,
       "end": 33.82,
       "en": "Mr. Watson, bring us up to general quarters.",
-      "vi": "Anh Watson, đưa chúng tôi đến khu chung."
+      "vi": "Sĩ quan Watson, lệnh toàn tàu vào vị trí chiến đấu."
     },
     {
       "start": 33.82,
       "end": 34.82,
       "en": "I, sir.",
-      "vi": "Tôi, thưa ngài."
+      "vi": "Rõ, thưa hạm trưởng."
     },
     {
       "start": 34.82,
       "end": 36.82,
       "en": "General quarters, general quarters.",
-      "vi": "Vào vị trí chiến đấu, khu vực chung."
+      "vi": "Toàn tàu vào vị trí chiến đấu! Toàn tàu vào vị trí chiến đấu!"
     },
     {
       "start": 36.82,
       "end": 38.82,
       "en": "All hands, make a manifestation.",
-      "vi": "Tất cả mọi người, hãy thể hiện đi."
+      "vi": "Toàn thể thủy thủ đoàn… [phần mệnh lệnh sau chưa rõ]."
     },
     {
       "start": 38.82,
       "end": 40.82,
       "en": "Sorry, it's Dickey Greyhound, I am engaging targets.",
-      "vi": "Xin lỗi, Dickey Greyhund, tôi đang truy cập mục tiêu."
+      "vi": "Đây là Greyhound. Tôi đang giao chiến với các mục tiêu. [Phần đầu cần nghe lại.]"
     },
     {
       "start": 40.82,
       "end": 43.82,
       "en": "Request permission to come down there and bounce them with you, sir.",
-      "vi": "Xin phép được xuống đó và đưa họ đi cùng ngài."
+      "vi": "Xin phép đến hỗ trợ ngài giao chiến, thưa hạm trưởng."
     },
     {
       "start": 43.82,
       "end": 45.82,
       "en": "Negative, Dickey. Maintain your screen.",
-      "vi": "Không được, Dickey."
+      "vi": "Không được, Dickey. Duy trì đội hình hộ tống."
     },
     {
       "start": 45.82,
       "end": 46.82,
       "en": "Aye, sir.",
-      "vi": "Tuân lệnh, thưa sếp."
+      "vi": "Rõ, thưa hạm trưởng."
     },
     {
       "start": 47.82,
       "end": 48.82,
       "en": "Messenger.",
-      "vi": "Người đưa tin."
+      "vi": "Liên lạc viên!"
     },
     {
       "start": 48.82,
       "end": 51.61,
       "en": "Sir.",
-      "vi": "Thưa ngài."
+      "vi": "Thưa hạm trưởng."
     },
     {
       "start": 51.61,
       "end": 53.61,
       "en": "I'd like more coffee, please.",
-      "vi": "Tôi muốn thêm cà phê."
+      "vi": "Cho tôi thêm cà phê, làm ơn."
     },
     {
       "start": 53.61,
       "end": 54.61,
       "en": "Aye, sir.",
-      "vi": "Tuân lệnh, thưa sếp."
+      "vi": "Rõ, thưa hạm trưởng."
     }
-  ]
+  ],
+  "translationReview": {
+    "stage": "context_edit_from_existing_english_transcript",
+    "audioVerified": false,
+    "unresolvedCueNumbers": [
+      1,
+      2,
+      3,
+      5,
+      7,
+      10,
+      12,
+      13,
+      14
+    ],
+    "note": "Vietnamese revised using neighboring cues and scene context. English ASR and timing unchanged; flagged lines require source audio review."
+  }
 }
