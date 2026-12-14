@@ -56,19 +56,19 @@
       "start": 39.647,
       "end": 41.345,
       "en": "Barf Boy and Vomit Girl.",
-      "vi": "Chàng trai Nôn Mửa và Cô gái Ói Mửa."
+      "vi": "Cậu bé Ói Mửa và cô bé Nôn Thốc."
     },
     {
       "start": 41.721,
       "end": 42.7,
       "en": "Does everyone hear me?",
-      "vi": "Cả lớp có nghe tôi nói không?"
+      "vi": "Cả lớp có nghe thầy nói không?"
     },
     {
       "start": 43.045,
       "end": 44.184,
       "en": "I'm a teacher, right?",
-      "vi": "Tôi là giáo viên, đúng không?"
+      "vi": "Thầy là giáo viên, đúng không?"
     },
     {
       "start": 44.968,
@@ -80,7 +80,7 @@
       "start": 46.099,
       "end": 52.172,
       "en": "I'm an awakener, only I'm finding it more and more difficult to keep my class awake.",
-      "vi": "Tôi là người đánh thức tri thức, nhưng việc giữ cho cả lớp tỉnh táo ngày càng khó khăn."
+      "vi": "Thầy là người đánh thức các em, chỉ có điều càng ngày càng khó giữ cho cả lớp tỉnh ngủ."
     },
     {
       "start": 53.105,
@@ -98,7 +98,7 @@
       "start": 56.241,
       "end": 58.431,
       "en": "There are more boogers on your homework than there is homework.",
-      "vi": "Bài tập của em toàn nước mũi, còn nhiều hơn cả chữ viết."
+      "vi": "Bài tập của em có nhiều gỉ mũi hơn cả nội dung bài làm."
     },
     {
       "start": 59.127,
@@ -224,13 +224,13 @@
       "start": 112.649,
       "end": 113.255,
       "en": "Minus.",
-      "vi": "Minus."
+      "vi": "Minus. (Điểm trừ.)"
     },
     {
       "start": 114.238,
       "end": 116.884,
       "en": "I mean Linus, you get a minus for misconduct.",
-      "vi": "Ý tôi là Linus, em bị trừ điểm vì hành vi sai trái."
+      "vi": "Ý thầy là Linus. Em bị trừ điểm vì cư xử không đúng mực."
     },
     {
       "start": 117.499,
@@ -242,7 +242,7 @@
       "start": 121.404,
       "end": 124.884,
       "en": "One more time, Linus, and we'll have to change your name to Minus.",
-      "vi": "Thêm lần nữa, Linus, chúng ta sẽ phải đổi tên em thành Minus."
+      "vi": "Thêm lần nữa, Linus, là thầy đổi tên em thành Minus mất."
     },
     {
       "start": 132.942,
@@ -266,13 +266,13 @@
       "start": 141.364,
       "end": 144.056,
       "en": "You're in my class, not the other way around.",
-      "vi": "Em học trong lớp của tôi, chứ không phải ngược lại."
+      "vi": "Em học lớp của thầy, chứ không phải thầy học lớp của em."
     },
     {
       "start": 144.541,
       "end": 147.786,
       "en": "I know everything, and you know nothing.",
-      "vi": "Tôi biết tất cả, còn em chẳng biết gì."
+      "vi": "Thầy biết hết, còn em chẳng biết gì."
     },
     {
       "start": 148.523,
@@ -290,7 +290,7 @@
       "start": 252.924,
       "end": 254.573,
       "en": "I can't go with you. Why not?",
-      "vi": "Tớ không thể đi cùng các cậu. Tại sao không?"
+      "vi": "Tớ không thể đi cùng các cậu. — Tại sao không?"
     },
     {
       "start": 254.893,
@@ -338,7 +338,7 @@
       "start": 290.458,
       "end": 291.167,
       "en": "Everyone follow me.",
-      "vi": "Mọi người đi theo tớ."
+      "vi": "Mọi người theo tôi!"
     },
     {
       "start": 291.545,
@@ -350,7 +350,7 @@
       "start": 293.616,
       "end": 297.664,
       "en": "I can't believe I'm finally getting to ditch this place and go to Planet Drool.",
-      "vi": "Không thể tin cuối cùng tớ cũng được rời nơi này để đến Hành tinh Drool."
+      "vi": "Không thể tin cuối cùng mình cũng được chuồn khỏi đây để đến Hành tinh Drool!"
     },
     {
       "start": 298.734,
@@ -362,7 +362,7 @@
       "start": 312.506,
       "end": 313.347,
       "en": "Put these on, everybody.",
-      "vi": "Mọi người đeo cái này vào."
+      "vi": "Mọi người đeo kính này vào."
     },
     {
       "start": 314.578,
@@ -374,7 +374,7 @@
       "start": 318.669,
       "end": 320.211,
       "en": "Do you have another pair of boy goggles?",
-      "vi": "Cậu còn đôi kính nam nào khác không?"
+      "vi": "Cậu còn cặp kính dành cho con trai nào không?"
     },
     {
       "start": 326.59,
@@ -398,7 +398,7 @@
       "start": 330.478,
       "end": 331.083,
       "en": "Duh.",
-      "vi": "Rõ ràng rồi."
+      "vi": "Chứ còn gì nữa!"
     },
     {
       "start": 331.78,
@@ -412,5 +412,11 @@
       "en": "You press go.",
       "vi": "Cứ bấm nút đi thôi."
     }
-  ]
+  ],
+  "translationReview": {
+    "stage": "context_edit_from_existing_english_transcript",
+    "audioVerified": false,
+    "unresolvedCueNumbers": [],
+    "note": "Vietnamese revised using neighboring cues and scene context. English ASR and timing unchanged; flagged lines require source audio review."
+  }
 }
