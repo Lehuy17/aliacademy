@@ -1,0 +1,84 @@
+name: ALI - Refresh Gratitude movie poster
+on:
+  push:
+    paths:
+      - '.github/workflows/refresh-gratitude-poster.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ali-gratitude-poster
+  cancel-in-progress: false
+jobs:
+  replace-poster:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Ensure FFmpeg and FFprobe are available
+        run: |
+          set -euo pipefail
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then
+            sudo apt-get update -qq
+            sudo DEBIAN_FRONTEND=noninteractive apt-get install -y ffmpeg
+          fi
+      - name: Select a visible, detailed frame from the middle of the exact published movie
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, subprocess, pathlib, statistics
+          video=pathlib.Path("media/believe-in-the-value-of-gratitude/video.mp4")
+          duration=float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","default=noprint_wrappers=1:nokey=1",str(video)],text=True))
+          assert duration>30
+          candidates=[]
+          for i in range(25,76,2):
+              t=duration*i/100
+              raw=subprocess.check_output(["ffmpeg","-v","error","-ss",f"{t:.3f}","-i",str(video),"-frames:v","1","-vf","scale=160:90:force_original_aspect_ratio=decrease,pad=160:90:(ow-iw)/2:(oh-ih)/2","-pix_fmt","rgb24","-f","rawvideo","-"])
+              if len(raw)!=160*90*3: continue
+              pixels=[(raw[k]*0.2126+raw[k+1]*0.7152+raw[k+2]*0.0722) for k in range(0,len(raw),3)]
+              # Exclude outer edges and letterboxing when assessing visible content.
+              center=[pixels[y*160+x] for y in range(12,78) for x in range(12,148)]
+              mean=statistics.mean(center)
+              contrast=statistics.pstdev(center)
+              dark=sum(v<24 for v in center)/len(center)
+              bright=sum(v>245 for v in center)/len(center)
+              edge=statistics.mean(abs(pixels[y*160+x]-pixels[y*160+x-1])+abs(pixels[y*160+x]-pixels[(y-1)*160+x]) for y in range(13,78) for x in range(13,148))
+              if 45<=mean<=220 and contrast>=22 and dark<0.30 and bright<0.35 and edge>=8:
+                  score=min(contrast,65)+min(edge,35)*1.4-dark*45-bright*20-abs(i-50)*0.12
+                  candidates.append((score,t,mean,contrast,dark,edge))
+          if not candidates:
+              raise RuntimeError("No suitable non-black frame; retain current poster and request visual review")
+          score,t,mean,contrast,dark,edge=max(candidates)
+          print(f"Selected frame at {t:.3f}s / {duration:.3f}s; mean={mean:.1f}, contrast={contrast:.1f}, dark={dark:.3f}, edge={edge:.1f}")
+          subprocess.run(["ffmpeg","-v","error","-y","-ss",f"{t:.3f}","-i",str(video),"-frames:v","1","-vf","scale=960:-2:force_original_aspect_ratio=decrease","-q:v","2","/tmp/ali-gratitude-new-poster.jpg"],check=True)
+          assert pathlib.Path("/tmp/ali-gratitude-new-poster.jpg").stat().st_size>2000
+          pathlib.Path("/tmp/ali-gratitude-poster-selection.json").write_text(json.dumps({"timestampSeconds":round(t,3),"durationSeconds":duration,"meanLuma":mean,"contrast":contrast,"darkFraction":dark,"edgeScore":edge},indent=2))
+          PY
+      - name: Publish only the replacement poster with safe retries
+        run: |
+          set -euo pipefail
+          git config user.name 'ALI Academy Website Bot'
+          git config user.email 'ali-website-bot@users.noreply.github.com'
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            cp /tmp/ali-gratitude-new-poster.jpg media/believe-in-the-value-of-gratitude/poster.jpg
+            git add media/believe-in-the-value-of-gratitude/poster.jpg
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m "Replace Gratitude black intro poster with visible mid-film frame"
+            if git push origin HEAD:main; then exit 0; fi
+            sleep $((attempt*5))
+          done
+          exit 1
+      - name: Preserve selected frame and timestamp for visual inspection
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gratitude-poster-review
+          path: |
+            /tmp/ali-gratitude-new-poster.jpg
+            /tmp/ali-gratitude-poster-selection.json
+          if-no-files-found: warn
+          retention-days: 7
