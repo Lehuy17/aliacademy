@@ -25,7 +25,14 @@ function checkTranslationReview(id,movie,d,editorialRequired){
  const r=d.translationReview;
  // Fixed migration exception: existing unreviewed films remain available, not certified.
  const required=!contextBaselineIds.has(id)||d.status==='reviewed'||movie.subtitleStatus==='reviewed';
- const report=required?fail:warn;
+ // Explicit one-time public preview authorized by ALI on 2026-12-14.
+ // This is NOT a contextual review or a precedent for future films.
+ const authorizedBatch=new Set(['tmnt-history-of-the-turtles','harry-potter-sorcerers-stone-sorting','believe-in-the-value-of-gratitude','strong-girl-bong-soon-im-very-strong']);
+ const batchPreview=authorizedBatch.has(id)&&!editorialRequired&&d.status==='machine_transcript_bilingual_unreviewed'&&movie.subtitleStatus==='machine_transcript_bilingual_unreviewed'&&movie.qa?.stage==='public_preview_pending_editorial_review'&&movie.qa?.publicPreviewExplicitlyApproved===true&&movie.qa?.previewException==='ali-four-movies-20261214';
+ if(batchPreview){
+  warn(id,'Explicit one-time public preview: full context and source-audio review pending; not certified under v1.1');
+ }
+ const report=required&&!batchPreview?fail:warn;
  if(!r||typeof r!=='object'||Array.isArray(r)){
   report(id,'Missing v1.1 contextual translation review');return;
  }
@@ -41,7 +48,7 @@ function checkTranslationReview(id,movie,d,editorialRequired){
  if(marked)report(id,marked+' cues contain internal review notes');
  if(r.audioVerified===true&&r.stage!=='reviewed_with_source_audio')report(id,'Audio verification and review stage disagree');
  if(r.stage==='reviewed_with_source_audio'&&r.audioVerified!==true)report(id,'Source audio review requires audioVerified=true');
- if(required){
+ if(required&&!batchPreview){
   if(!present(r.reviewedBy)||!/^\d{4}-\d{2}-\d{2}$/.test(r.reviewedAt||''))fail(id,'Missing actual contextual reviewer or review date');
   const finalReview=editorialRequired||d.status==='reviewed'||movie.subtitleStatus==='reviewed';
   if(finalReview){
