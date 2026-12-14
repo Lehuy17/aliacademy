@@ -26,7 +26,7 @@
       "start": 122.809,
       "end": 123.249,
       "en": "Sent them?",
-      "vi": "Gửi chúng đi à?"
+      "vi": "[Lời thoại chưa rõ, cần nghe lại.]"
     },
     {
       "start": 124.563,
@@ -38,7 +38,7 @@
       "start": 143.761,
       "end": 145.399,
       "en": "Bunny, think fast!",
-      "vi": "Bunny, đỡ lấy!"
+      "vi": "Bunny, phản ứng nhanh nào!"
     },
     {
       "start": 160.231,
@@ -56,7 +56,7 @@
       "start": 182.622,
       "end": 183.551,
       "en": "Party so soon?",
-      "vi": "Tiệc tàn sớm vậy sao?"
+      "vi": "Rời tiệc sớm thế sao? [Cần nghe lại.]"
     },
     {
       "start": 183.754,
@@ -68,19 +68,19 @@
       "start": 187.124,
       "end": 187.726,
       "en": "A quarter.",
-      "vi": "Một đồng xu."
+      "vi": "Một đồng 25 xu."
     },
     {
       "start": 188.513,
       "end": 190.166,
       "en": "Whoa, whoa!",
-      "vi": "Chà, chà!"
+      "vi": "Khoan, khoan!"
     },
     {
       "start": 193.981,
       "end": 195.067,
       "en": "And that's for my fairies.",
-      "vi": "Cái này là dành cho các nàng tiên của ta."
+      "vi": "Còn cái này là để trả đũa cho các nàng tiên của ta."
     },
     {
       "start": 196.766,
@@ -152,7 +152,7 @@
       "start": 263.515,
       "end": 265.558,
       "en": "Jack, to make it official...",
-      "vi": "Jack, để mọi chuyện được chính thức hóa..."
+      "vi": "Jack, để chính thức công nhận cháu…"
     },
     {
       "start": 270.588,
@@ -206,7 +206,17 @@
       "start": 323.989,
       "end": 326.7,
       "en": "Keep it together, girls.",
-      "vi": "Bình tĩnh nào, các cô gái."
+      "vi": "Giữ bình tĩnh nào, các cô gái."
     }
-  ]
+  ],
+  "translationReview": {
+    "stage": "context_edit_from_existing_english_transcript",
+    "audioVerified": false,
+    "unresolvedCueNumbers": [
+      4,
+      9,
+      11
+    ],
+    "note": "Vietnamese revised using neighboring cues and scene context. English ASR and timing unchanged; flagged lines require source audio review."
+  }
 }
