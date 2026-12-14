@@ -1,0 +1,98 @@
+name: ALI v1.1 - Stage four movies for editorial review
+on:
+  push:
+    paths:
+      - '.github/workflows/stage-four-movies-v11.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: ali-four-movies-editorial-stage
+  cancel-in-progress: false
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 49207013969
+          github-token: ${{ github.token }}
+          name: ali-draft-tmnt-history-of-the-turtles
+          path: /tmp/ali-stage/tmnt-history-of-the-turtles
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 49207013969
+          github-token: ${{ github.token }}
+          name: ali-draft-harry-potter-sorcerers-stone-sorting
+          path: /tmp/ali-stage/harry-potter-sorcerers-stone-sorting
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 49207013969
+          github-token: ${{ github.token }}
+          name: ali-draft-strong-girl-bong-soon-im-very-strong
+          path: /tmp/ali-stage/strong-girl-bong-soon-im-very-strong
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 49208964431
+          github-token: ${{ github.token }}
+          name: ali-draft-gratitude-multilingual-recovery
+          path: /tmp/ali-stage/believe-in-the-value-of-gratitude
+      - name: Prepare review branch without altering public catalog
+        run: |
+          set -euo pipefail
+          branch=review/ali-four-movies-v11-20261214
+          if git ls-remote --exit-code --heads origin "$branch" >/dev/null 2>&1; then
+            echo "Review branch already exists; preserving all editorial edits."
+            exit 0
+          fi
+          git switch -c "$branch"
+          python3 - <<'PY'
+          import json,pathlib,shutil,subprocess
+          root=pathlib.Path(".")
+          titles={
+              "tmnt-history-of-the-turtles":("The History of the Turtles | Teenage Mutant Ninja Turtles","TEENAGE MUTANT NINJA TURTLES"),
+              "harry-potter-sorcerers-stone-sorting":("The Sorting | Harry Potter and the Sorcerer's Stone","HARRY POTTER"),
+              "believe-in-the-value-of-gratitude":("Believe in the Value of Gratitude","SHORT FILM"),
+              "strong-girl-bong-soon-im-very-strong":("I'm Very Strong | Strong Girl Bong-soon","STRONG GIRL BONG-SOON"),
+          }
+          for slug,(title,category) in titles.items():
+              src=pathlib.Path("/tmp/ali-stage")/slug
+              draft=json.loads((src/"captions.json").read_text(encoding="utf-8"))
+              assert draft["movieId"]==slug and draft["cues"]
+              assert all(c["en"].strip() and c["vi"].strip() and 0<=c["start"]<c["end"]<=draft["duration"]+1 for c in draft["cues"])
+              assert (src/"video.mp4").stat().st_size <90*1048576
+              assert (src/"poster.jpg").stat().st_size>0
+              media=root/"media"/slug
+              media.mkdir(parents=True,exist_ok=True)
+              for filename in ("video.mp4","poster.jpg"):
+                  shutil.copy2(src/filename,media/filename)
+              shutil.copy2(src/"captions.json",root/"captions"/(slug+".json"))
+              intake=root/"movie-intake"/slug
+              intake.mkdir(parents=True,exist_ok=True)
+              if (src/"source-transcript.json").exists():
+                  shutil.copy2(src/"source-transcript.json",intake/"source-transcript.json")
+              duration=float(draft["duration"])
+              secs=int(duration+0.5)
+              entry={"id":slug,"title":title,"category":"PHIM SONG NGỮ · "+category,
+                  "description":"","duration":f"{secs//60:02d}:{secs%60:02d}","durationSeconds":duration,
+                  "poster":f"./media/{slug}/poster.jpg","source":{"type":"url","url":f"./media/{slug}/video.mp4"},
+                  "captions":f"./captions/{slug}.json","subtitleStatus":"machine_transcript_bilingual_unreviewed",
+                  "presentation":{"hideSourceLink":True,"background":"film-blur","layout":"video-left-captions-right"},
+                  "qa":{"stage":"pending_human_review","rightsConfirmed":False,"englishReviewed":False,
+                  "vietnameseReviewed":False,"timingsReviewed":False,"desktopMobileTested":False,"approvedAt":"",
+                  "videoTechnicalChecked":False,"publicPreviewExplicitlyApproved":False}}
+              (intake/"catalog-entry.json").write_text(json.dumps(entry,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+              print(slug,len(draft["cues"]),"draft cues staged")
+          PY
+          git config user.name 'ALI Academy Website Bot'
+          git config user.email 'ali-website-bot@users.noreply.github.com'
+          git add media captions movie-intake
+          git diff --cached --quiet && exit 0
+          git commit -m "Stage four ALI movie assets and unapproved captions for editorial review"
+          git push origin HEAD:"$branch"
