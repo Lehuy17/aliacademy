@@ -21,6 +21,38 @@ function resolveLocal(url,folder,id,label){
  if(!fs.existsSync(absolute)){fail(id,'Missing '+label+': '+clean);return null}
  return absolute;
 }
+function checkTranslationReview(id,movie,d,editorialRequired){
+ const r=d.translationReview;
+ // Fixed migration exception: existing unreviewed films remain available, not certified.
+ const required=!contextBaselineIds.has(id)||d.status==='reviewed'||movie.subtitleStatus==='reviewed';
+ const report=required?fail:warn;
+ if(!r||typeof r!=='object'||Array.isArray(r)){
+  report(id,'Missing v1.1 contextual translation review');return;
+ }
+ const stages=['context_edit_from_existing_english_transcript','reviewed_with_source_audio'];
+ if(!stages.includes(r.stage))report(id,'Contextual translation review incomplete');
+ if(r.checkedCueCount!==d.cues.length)report(id,'Context review must cover all '+d.cues.length+' cues');
+ if(typeof r.audioVerified!=='boolean')report(id,'audioVerified must be boolean');
+ if(!Array.isArray(r.unresolvedCueNumbers)||r.unresolvedCueNumbers.some(n=>!Number.isInteger(n)||n<1||n>d.cues.length)||new Set(r.unresolvedCueNumbers||[]).size!==(r.unresolvedCueNumbers||[]).length){
+  report(id,'Invalid unresolved cue list');
+ }else if(r.unresolvedCueNumbers.length)report(id,r.unresolvedCueNumbers.length+' unresolved subtitle cues; review source audio');
+ const qaMarker=/\[(?:[^\]]*?(?:cần nghe lại|cần đối chiếu|chưa rõ|cần xác nhận|cần kiểm tra)[^\]]*)\]/iu;
+ const marked=d.cues.filter(c=>qaMarker.test(String(c.en||''))||qaMarker.test(String(c.vi||''))).length;
+ if(marked)report(id,marked+' cues contain internal review notes');
+ if(r.audioVerified===true&&r.stage!=='reviewed_with_source_audio')report(id,'Audio verification and review stage disagree');
+ if(r.stage==='reviewed_with_source_audio'&&r.audioVerified!==true)report(id,'Source audio review requires audioVerified=true');
+ if(required){
+  if(!present(r.reviewedBy)||!/^\d{4}-\d{2}-\d{2}$/.test(r.reviewedAt||''))fail(id,'Missing actual contextual reviewer or review date');
+  const finalReview=editorialRequired||d.status==='reviewed'||movie.subtitleStatus==='reviewed';
+  if(finalReview){
+   if(r.stage!=='reviewed_with_source_audio'||r.audioVerified!==true)fail(id,'Full approval requires verification against source audio');
+   if(d.status!=='reviewed'||movie.subtitleStatus!=='reviewed')fail(id,'Full approval requires reviewed status in both caption and catalog');
+   if(['rightsConfirmed','englishReviewed','vietnameseReviewed','timingsReviewed','desktopMobileTested'].some(k=>movie.qa?.[k]!==true)||!/^\d{4}-\d{2}-\d{2}$/.test(movie.qa?.approvedAt||''))fail(id,'Full approval requires all QA confirmations and approval date');
+  }else if(movie.qa?.publicPreviewExplicitlyApproved!==true){
+   fail(id,'Public preview requires explicit administrator approval');
+  }
+ }
+}
 function checkCaption(id,movie,strict){
  const file=resolveLocal(movie.captions,'captions',id,'caption');
  if(!file)return;
@@ -40,6 +72,7 @@ function checkCaption(id,movie,strict){
   prev=c.start;
  }
  if(overlaps)warn(id,overlaps+' subtitle overlaps need checking');
+ checkTranslationReview(id,movie,d,strict);
 }
 function checkMedia(id,movie){
  const video=resolveLocal(movie.source.url,'media',id,'MP4');
@@ -62,10 +95,12 @@ function checkMedia(id,movie){
  try{const count=fs.readSync(fd,buf,0,buf.length,0);if(!buf.subarray(0,count).includes(Buffer.from('moov')))warn(id,'MP4 moov metadata not at start; use +faststart')}
  finally{fs.closeSync(fd)}
 }
-let catalog,baseline;
-try{catalog=read('ali-movies.json');baseline=read('docs/ALI_MOVIE_LEGACY_BASELINE.json')}
+let catalog,baseline,contextBaseline;
+try{catalog=read('ali-movies.json');baseline=read('docs/ALI_MOVIE_LEGACY_BASELINE.json');contextBaseline=read('docs/ALI_SUBTITLE_CONTEXT_BASELINE.json')}
 catch(e){console.error('FAIL: Cannot load catalog/baseline',e.message);process.exit(1)}
 if(!Array.isArray(catalog.movies)||!Array.isArray(baseline.movies)){console.error('FAIL: Invalid catalog');process.exit(1)}
+if(!Array.isArray(contextBaseline.movieIds)||contextBaseline.movieIds.length!==34||new Set(contextBaseline.movieIds).size!==34){console.error('FAIL: Invalid fixed v1.1 context baseline');process.exit(1)}
+const contextBaselineIds=new Set(contextBaseline.movieIds);
 const legacyIds=new Set(baseline.movies.map(m=>m.id));
 const seen=new Set();
 let newCount=0,oldCount=0;
@@ -120,5 +155,5 @@ for(const m of catalog.movies){
 }
 for(const w of warnings)console.warn('WARN',w);
 for(const e of errors)console.error('FAIL',e);
-console.log('ALI-CINEMA-STD-01:',catalog.movies.length,'movies,',newCount,'new,',oldCount,'legacy,',errors.length,'errors,',warnings.length,'warnings');
+console.log('ALI-CINEMA-STD-01 v1.1:',catalog.movies.length,'movies,',newCount,'new,',oldCount,'legacy,',errors.length,'errors,',warnings.length,'warnings');
 if(errors.length)process.exitCode=1;
