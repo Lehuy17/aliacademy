@@ -5,22 +5,22 @@
   "source": "Speech recognition from the user-supplied clip with Whisper small.en; offline automatic Vietnamese translation (Helsinki-NLP/opus-mt-en-vi). Requires human review.",
   "cues": [
     {
-      "start": 0.0,
-      "end": 4.0,
+      "start": 0,
+      "end": 4,
       "en": "Jacob was in that bathroom the night of the party.",
-      "vi": "Jacob đã ở trong phòng tắm đó vào đêm tiệc."
+      "vi": "Jacob ở trong nhà vệ sinh đó vào đêm diễn ra bữa tiệc."
     },
     {
-      "start": 4.0,
+      "start": 4,
       "end": 6.8,
       "en": "Oh, that's where you were all night.",
-      "vi": "Oh, đó là nơi anh đã ở suốt đêm."
+      "vi": "Ồ, hóa ra cả tối con ở đó."
     },
     {
       "start": 6.8,
       "end": 9.3,
       "en": "What the hell were you doing in the bathroom all night?",
-      "vi": "Anh làm cái quái gì trong nhà vệ sinh cả đêm vậy?"
+      "vi": "Con làm cái quái gì trong nhà vệ sinh cả đêm thế?"
     },
     {
       "start": 9.3,
@@ -32,25 +32,25 @@
       "start": 9.8,
       "end": 11.3,
       "en": "Swatting Syrian refugees.",
-      "vi": "Xâm phạm những người tị nạn Syria."
+      "vi": "Gọi cảnh sát bằng tin báo giả để quấy rối người tị nạn Syria."
     },
     {
       "start": 11.3,
       "end": 12.4,
       "en": "No, I was not.",
-      "vi": "Không, tôi không có."
+      "vi": "Không, cháu không làm thế."
     },
     {
       "start": 12.4,
       "end": 13.4,
       "en": "Alt-right troll.",
-      "vi": "Alt-right troll."
+      "vi": "Thằng nhóc chuyên gây hấn trên mạng theo phe cực hữu."
     },
     {
       "start": 13.4,
       "end": 14.5,
       "en": "There was no thing.",
-      "vi": "Chẳng có gì cả."
+      "vi": "Chẳng có chuyện gì như thế cả."
     },
     {
       "start": 14.5,
@@ -60,57 +60,57 @@
     },
     {
       "start": 16.2,
-      "end": 18.0,
+      "end": 18,
       "en": "It means your son's a little creep.",
-      "vi": "Nghĩa là con trai anh hơi ghê tởm."
+      "vi": "Nghĩa là con trai anh là một thằng nhóc đáng sợ."
     },
     {
-      "start": 18.0,
+      "start": 18,
       "end": 20.6,
       "en": "Oh, my son's a creep.",
-      "vi": "Ôi, con trai tôi ghê quá."
+      "vi": "Ồ, con trai tôi đáng sợ cơ đấy!"
     },
     {
       "start": 20.6,
       "end": 23.7,
       "en": "Guys, Walt, he was in the bathroom.",
-      "vi": "Walt, anh ấy đang ở trong nhà vệ sinh."
+      "vi": "Mọi người, Walt, thằng bé ở trong nhà vệ sinh."
     },
     {
       "start": 23.7,
-      "end": 25.0,
+      "end": 25,
       "en": "Yeah, he was in the bathroom.",
-      "vi": "Phải, hắn ở trong nhà vệ sinh."
+      "vi": "Ừ, nó ở trong nhà vệ sinh."
     },
     {
-      "start": 25.0,
+      "start": 25,
       "end": 29.4,
       "en": "Joylessly masturbating to pictures of dead deer.",
-      "vi": "Thủ dâm không vui với hình con nai đã chết."
+      "vi": "Thủ dâm mà chẳng vui vẻ gì trước ảnh những con hươu chết."
     },
     {
       "start": 29.4,
       "end": 31.76,
       "en": "Oh, you know what, Richard? You wanna go?",
-      "vi": "Anh biết không, Richard, anh muốn đi không?"
+      "vi": "À, Richard, anh muốn đánh nhau hả?"
     },
     {
       "start": 31.76,
       "end": 33.4,
       "en": "You bet, Skippy. Let's go.",
-      "vi": "Dám chắc không Skippy, đi thôi."
+      "vi": "Chắc chắn rồi, Skippy. Tới luôn!"
     },
     {
       "start": 33.4,
       "end": 34.9,
       "en": "You wanna go? Come on, man.",
-      "vi": "Muốn đi không?"
+      "vi": "Muốn đánh nhau à? Tới đây!"
     },
     {
       "start": 34.9,
       "end": 36.4,
       "en": "No, no, no, no. Watch out, baby.",
-      "vi": "Không, không, không."
+      "vi": "Không, không! Cẩn thận, con yêu."
     },
     {
       "start": 36.4,
@@ -128,13 +128,13 @@
       "start": 39.4,
       "end": 41.4,
       "en": "I've been waiting for that my whole life!",
-      "vi": "Tôi đã chờ đợi điều đó cả đời rồi!"
+      "vi": "Tôi chờ dịp này cả đời rồi!"
     },
     {
       "start": 41.4,
       "end": 43.4,
       "en": "Stop it! It's right here!",
-      "vi": "Dừng lại ngay đây!"
+      "vi": "Dừng lại! [Phần sau cần nghe lại.]"
     },
     {
       "start": 43.4,
@@ -158,7 +158,7 @@
       "start": 46.4,
       "end": 48.4,
       "en": "You gotta do this more often.",
-      "vi": "Anh phải làm việc này thường xuyên hơn."
+      "vi": "Mọi người nên làm thế thường xuyên hơn."
     },
     {
       "start": 48.4,
@@ -170,31 +170,31 @@
       "start": 50.4,
       "end": 53.4,
       "en": "Jacob, we know where this is going.",
-      "vi": "Jacob, chúng ta biết chuyện này sẽ đi đến đâu."
+      "vi": "Jacob, mọi người biết chuyện này đang đi đến đâu rồi."
     },
     {
       "start": 53.4,
       "end": 55.4,
       "en": "You were in the bathroom next to Harlan's office,",
-      "vi": "Anh ở trong nhà vệ sinh cạnh văn phòng Harlan,"
+      "vi": "Cháu ở trong nhà vệ sinh cạnh phòng làm việc của ông Harlan,"
     },
     {
       "start": 55.4,
       "end": 57.4,
       "en": "where he had the fight with Ransom.",
-      "vi": "nơi anh ta đánh nhau với Ransom."
+      "vi": "nơi ông ấy cãi nhau với Ransom."
     },
     {
       "start": 57.4,
       "end": 62.16,
       "en": "Now, you heard something. Spill it.",
-      "vi": "Bây giờ, anh nghe thấy gì đó, nói đi."
+      "vi": "Cháu đã nghe thấy gì đó. Nói ra đi."
     },
     {
       "start": 62.16,
       "end": 70.06,
       "en": "I just heard two things. My will.",
-      "vi": "Tôi vừa nghe hai điều, ý chí của tôi."
+      "vi": "Cháu chỉ nghe được hai câu. 'Di chúc của tôi.'"
     },
     {
       "start": 70.06,
@@ -212,55 +212,55 @@
       "start": 77.06,
       "end": 80.56,
       "en": "I'm warning you.",
-      "vi": "Tôi cảnh báo anh."
+      "vi": "Tôi cảnh cáo ông đấy."
     },
     {
       "start": 82.9,
       "end": 85.9,
       "en": "Ransom? What's that mean?",
-      "vi": "Ransom?"
+      "vi": "Ransom? Thế nghĩa là sao?"
     },
     {
       "start": 85.9,
       "end": 88.9,
       "en": "I think it means our father finally came to his senses",
-      "vi": "Tôi nghĩ rằng nó có nghĩa là cha của chúng tôi cuối cùng đã đi đến giác quan của mình"
+      "vi": "Tôi nghĩ nghĩa là cuối cùng bố chúng ta cũng tỉnh ngộ,"
     },
     {
       "start": 88.9,
       "end": 91.9,
       "en": "and cut this worthless little brat out of his will.",
-      "vi": "và cắt cái thằng nhóc vô dụng này ra khỏi di chúc của nó."
+      "vi": "và gạch tên thằng nhóc vô dụng này khỏi di chúc."
     },
     {
       "start": 91.9,
       "end": 94.9,
       "en": "So I guess you're gonna have to sell the Beamer",
-      "vi": "Vậy tôi đoán anh sẽ phải bán chiếc Beamer."
+      "vi": "Thế thì chắc mày phải bán chiếc BMW đi,"
     },
     {
       "start": 94.9,
       "end": 100.46,
       "en": "your notice at the country club and kick whatever fashion drug you're on, because if you think",
-      "vi": "thông báo của bạn tại câu lạc bộ đồng quê và đá bất cứ loại thuốc thời trang nào bạn đang dùng, bởi vì nếu bạn nghĩ"
+      "vi": "[Phần đầu cần nghe lại] rồi cai cái thứ ma túy thời thượng mày đang dùng, vì nếu mày nghĩ"
     },
     {
       "start": 100.46,
       "end": 104.82,
       "en": "that after all the bridges you burned, after all the shit you said, after everything that",
-      "vi": "sau tất cả những gì anh nói, sau tất cả những gì anh đã nói."
+      "vi": "sau khi phá hết các mối quan hệ, sau bao lời khốn nạn đã nói, sau mọi chuyện"
     },
     {
       "start": 104.82,
       "end": 110.02,
       "en": "you put this family through for the last ten years, that any of us are gonna support you,",
-      "vi": "Anh đưa gia đình này qua đi trong 10 năm qua, rằng bất cứ ai trong chúng tôi sẽ ủng hộ anh,"
+      "vi": "mày khiến gia đình này phải chịu đựng suốt mười năm qua, rằng có ai trong chúng tao sẽ nuôi mày,"
     },
     {
       "start": 110.02,
       "end": 118.52,
       "en": "that any of us are gonna give you, like Dad liked to say, a single red dime, you're nuts!",
-      "vi": "Rằng bất cứ ai trong chúng tôi sẽ cho anh, như cha tôi muốn nói, một xu đỏ, anh điên rồi!"
+      "vi": "rằng ai đó sẽ cho mày dù chỉ một xu, như bố vẫn nói, thì mày điên rồi!"
     },
     {
       "start": 121.86,
@@ -272,37 +272,37 @@
       "start": 124.04,
       "end": 126.06,
       "en": "Father.",
-      "vi": "Cha."
+      "vi": "Bố."
     },
     {
       "start": 126.06,
       "end": 131.22,
       "en": "Did Harlan tell you he was going to cut you out of the will?",
-      "vi": "Harlan có nói với anh là hắn sẽ cắt đứt ý chí của anh không?"
+      "vi": "Ông Harlan có bảo con rằng ông sẽ gạch tên con khỏi di chúc không?"
     },
     {
       "start": 131.22,
       "end": 135.42,
       "en": "Yep.",
-      "vi": "Ừ."
+      "vi": "Vâng."
     },
     {
       "start": 135.42,
       "end": 141.5,
       "en": "Well, and he's done what none of us were strong enough to do.",
-      "vi": "Và hắn đã làm điều mà không ai trong chúng ta đủ mạnh để làm."
+      "vi": "Vậy là ông đã làm được điều không ai trong chúng ta đủ cứng rắn để làm."
     },
     {
       "start": 141.5,
       "end": 146.5,
       "en": "Maybe this might finally make you grow up.",
-      "vi": "Có lẽ điều này cuối cùng có thể làm cho bạn lớn lên."
+      "vi": "Có lẽ cuối cùng chuyện này sẽ khiến con trưởng thành."
     },
     {
       "start": 146.5,
       "end": 150.02,
       "en": "This might be the best thing that could ever happen to you.",
-      "vi": "Đây có thể là điều tốt nhất có thể xảy ra với anh."
+      "vi": "Có khi đây là điều tốt đẹp nhất từng xảy đến với con."
     },
     {
       "start": 150.02,
@@ -314,13 +314,13 @@
       "start": 150.94,
       "end": 152.52,
       "en": "My mother, ladies and gentlemen.",
-      "vi": "Mẹ tôi, thưa quý vị."
+      "vi": "Mẹ tôi đấy, thưa quý vị."
     },
     {
       "start": 152.52,
       "end": 155.22,
       "en": "Look, this is not going to be easy for you.",
-      "vi": "Nghe này, chuyện này không dễ dàng gì với anh đâu."
+      "vi": "Nghe này, chuyện này sẽ không dễ dàng với cậu."
     },
     {
       "start": 155.22,
@@ -338,25 +338,25 @@
       "start": 159.26,
       "end": 162.8,
       "en": "Up your ass, Joanie. You've had your teeth in this family's tit for a long time.",
-      "vi": "Bà đã để hàm răng của bà trong bộ ngực của gia đình này từ lâu lắm rồi."
+      "vi": "Biến đi, Joni. Bà đã bòn rút tiền của gia đình này từ lâu lắm rồi."
     },
     {
       "start": 162.8,
       "end": 163.8,
       "en": "Up your ass?",
-      "vi": "Mày bị sao vậy?"
+      "vi": "Biến đi á?"
     },
     {
       "start": 163.8,
       "end": 164.8,
       "en": "Oh, very nice.",
-      "vi": "Oh, rất đẹp."
+      "vi": "Ồ, hay ho quá nhỉ!"
     },
     {
       "start": 164.8,
       "end": 166.8,
       "en": "As a matter of fact, eat shit.",
-      "vi": "Thật ra mà nói, ăn cứt đi."
+      "vi": "Nói thẳng ra thì, ăn cứt đi."
     },
     {
       "start": 166.8,
@@ -368,61 +368,74 @@
       "start": 167.8,
       "end": 168.8,
       "en": "Eat shit?",
-      "vi": "Ăn cứt không?"
+      "vi": "Ăn cứt đi á?"
     },
     {
       "start": 168.8,
       "end": 169.8,
       "en": "Do not use that word in front of myself.",
-      "vi": "Đừng dùng từ đó trước mặt tôi."
+      "vi": "Đừng nói từ đó trước mặt tôi. [Cần nghe lại phần cuối.]"
     },
     {
       "start": 169.8,
       "end": 170.8,
       "en": "Eat shit?",
-      "vi": "Ăn cứt không?"
+      "vi": "Ăn cứt đi?"
     },
     {
       "start": 170.8,
       "end": 171.8,
       "en": "Eat shit?",
-      "vi": "Ăn cứt không?"
+      "vi": "Ăn cứt đi?"
     },
     {
       "start": 171.8,
       "end": 172.8,
       "en": "Eat shit?",
-      "vi": "Ăn cứt không?"
+      "vi": "Ăn cứt đi?"
     },
     {
       "start": 172.8,
       "end": 173.8,
       "en": "I would slap that smug smile.",
-      "vi": "Tôi sẽ vỗ vào nụ cười tự mãn đó."
+      "vi": "Tôi muốn tát cho bay cái nụ cười tự mãn đó."
     },
     {
       "start": 173.8,
       "end": 174.8,
       "en": "Definitely eat shit.",
-      "vi": "Chắc chắn là ăn phân rồi."
+      "vi": "Chắc chắn là ăn cứt đi."
     },
     {
       "start": 174.8,
       "end": 175.8,
       "en": "Eat shit?",
-      "vi": "Ăn cứt không?"
+      "vi": "Ăn cứt đi?"
     },
     {
       "start": 175.8,
       "end": 176.8,
       "en": "The Molly shit.",
-      "vi": "Vụ Molly chết tiệt."
+      "vi": "[Lời thoại chưa rõ.]"
     },
     {
       "start": 176.8,
       "end": 178.8,
       "en": "and I'll each other.",
-      "vi": "và ta sẽ cùng nhau."
+      "vi": "[Lời thoại chưa rõ.]"
     }
-  ]
+  ],
+  "translationReview": {
+    "stage": "context_edit_from_existing_english_transcript",
+    "audioVerified": false,
+    "unresolvedCueNumbers": [
+      22,
+      32,
+      40,
+      62,
+      69,
+      70
+    ],
+    "note": "Vietnamese revised using neighboring cues and scene context. English ASR and timing unchanged; flagged lines require source audio review."
+  }
 }
