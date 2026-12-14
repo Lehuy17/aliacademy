@@ -8,7 +8,7 @@
       "start": 0.3,
       "end": 3.3,
       "en": "Mr. Huff, Mr. Geener is ready for your interview.",
-      "vi": "Ông Huff, ông Geener đã sẵn sàng phỏng vấn anh."
+      "vi": "Anh Huff, ông Geener đã sẵn sàng phỏng vấn anh. [Cần xác nhận tên.]"
     },
     {
       "start": 3.3,
@@ -20,13 +20,13 @@
       "start": 5.3,
       "end": 7.3,
       "en": "We're here to fuck shit up.",
-      "vi": "Bọn tôi đến đây để quậy tung mọi thứ."
+      "vi": "Bọn tôi đến đây để làm cho ra trò."
     },
     {
       "start": 12.3,
       "end": 13.3,
       "en": "Move in.",
-      "vi": "Tiến vào."
+      "vi": "Vào thôi."
     },
     {
       "start": 22.08,
@@ -38,7 +38,7 @@
       "start": 26.94,
       "end": 29.94,
       "en": "I'm a bit of a spark plug and a human resources lady.",
-      "vi": "Tôi khá năng nổ, thưa cô nhân sự."
+      "vi": "Tôi thuộc dạng người rất năng nổ, thưa cô phụ trách nhân sự."
     },
     {
       "start": 29.94,
@@ -68,7 +68,7 @@
       "start": 37.78,
       "end": 40.52,
       "en": "Were you saying pan or pam?",
-      "vi": "Anh nói 'Pan' hay 'Pam' vậy?"
+      "vi": "Cô nói 'Pan' hay 'Pam' vậy?"
     },
     {
       "start": 40.52,
@@ -98,7 +98,7 @@
       "start": 47.56,
       "end": 48.52,
       "en": "I'm Brennan's step-brother,",
-      "vi": "Tôi là anh em kế của Brennan,"
+      "vi": "Tôi là anh em cùng cha mẹ kế với Brennan,"
     },
     {
       "start": 48.52,
@@ -152,7 +152,7 @@
       "start": 58.46,
       "end": 59.3,
       "en": "There's a D on the end.",
-      "vi": "Có chữ D ở cuối."
+      "vi": "Có chữ D ở cuối à?"
     },
     {
       "start": 59.3,
@@ -170,7 +170,7 @@
       "start": 60.98,
       "end": 61.82,
       "en": "It's like calm.",
-      "vi": "Nghe giống từ 'calm' ấy."
+      "vi": "Phát âm giống 'calm' ấy."
     },
     {
       "start": 61.82,
@@ -266,7 +266,7 @@
       "start": 85.82,
       "end": 87.42,
       "en": "Okay, here's a shout out of a cannon.",
-      "vi": "Được rồi, câu hỏi bất ngờ đây."
+      "vi": "Được rồi, một câu hỏi bất ngờ nhé."
     },
     {
       "start": 87.42,
@@ -290,7 +290,7 @@
       "start": 93.94,
       "end": 96.86,
       "en": "Mr. Huff, under your references,",
-      "vi": "Ông Huff, trong mục người tham chiếu của anh,"
+      "vi": "Anh Huff, trong mục người giới thiệu của hồ sơ,"
     },
     {
       "start": 96.86,
@@ -308,7 +308,7 @@
       "start": 102.42,
       "end": 105.1,
       "en": "Yeah, we are looking for people we can contact.",
-      "vi": "Chúng tôi cần những người tham chiếu có thể liên hệ được."
+      "vi": "Chúng tôi cần những người có thể liên hệ để xác minh."
     },
     {
       "start": 105.1,
@@ -380,7 +380,7 @@
       "start": 126.46,
       "end": 128.06,
       "en": "I take stuff.",
-      "vi": "Tôi còn hay lấy đồ của người khác."
+      "vi": "Tôi hay tiện tay lấy đồ."
     },
     {
       "start": 128.06,
@@ -428,13 +428,13 @@
       "start": 140.14,
       "end": 142.02,
       "en": "We're also slow learners.",
-      "vi": "Chúng tôi cũng là những người học chậm."
+      "vi": "Bọn tôi cũng tiếp thu chậm."
     },
     {
       "start": 142.02,
       "end": 143.98,
       "en": "Okay, first of all, I needed someone to learn this.",
-      "vi": "Được rồi, trước tiên, tôi cần người có thể học việc này."
+      "vi": "Trước hết, tôi cần một người có thể học được công việc này."
     },
     {
       "start": 143.98,
@@ -500,13 +500,13 @@
       "start": 152.62,
       "end": 153.82,
       "en": "You're just coming off stupid.",
-      "vi": "Anh đang khiến mình trông như một gã ngốc đấy."
+      "vi": "Ông nói thế nghe ngớ ngẩn lắm."
     },
     {
       "start": 153.82,
       "end": 155.24,
       "en": "I'm coming off as stupid.",
-      "vi": "Tôi trông như một gã ngốc á?"
+      "vi": "Tôi nói nghe ngớ ngẩn á?"
     },
     {
       "start": 155.24,
@@ -584,7 +584,7 @@
       "start": 174.62,
       "end": 175.46,
       "en": "It's ironic.",
-      "vi": "Đúng là tréo ngoe."
+      "vi": "Có ý mỉa mai đấy."
     },
     {
       "start": 175.46,
@@ -596,7 +596,7 @@
       "start": 176.28,
       "end": 177.94,
       "en": "You're kind of underplaying the whole formality of it.",
-      "vi": "Các cậu cố tình không quá coi trọng tính trang trọng của buổi phỏng vấn."
+      "vi": "Các cậu đang làm nhẹ đi tính trang trọng của buổi phỏng vấn."
     },
     {
       "start": 177.94,
@@ -614,13 +614,13 @@
       "start": 180.86,
       "end": 181.94,
       "en": "You know, you guys are hired.",
-      "vi": "Các cậu được nhận."
+      "vi": "Các cậu được tuyển."
     },
     {
       "start": 181.94,
       "end": 185.24,
       "en": "You're in, you know, unless you're like the weirdest guys ever and I don't see it.",
-      "vi": "Các cậu vào làm, trừ khi thực ra các cậu là những gã kỳ quặc nhất mà tôi chưa nhận ra."
+      "vi": "Các cậu được nhận, trừ khi thực ra hai cậu kỳ quặc hết mức mà tôi không nhận ra."
     },
     {
       "start": 185.24,
@@ -644,7 +644,7 @@
       "start": 207.16,
       "end": 209.26,
       "en": "I can taste it.",
-      "vi": "Tôi còn cảm nhận được cả mùi vị."
+      "vi": "Tôi còn nếm được mùi đó."
     },
     {
       "start": 209.26,
@@ -674,7 +674,7 @@
       "start": 217.66,
       "end": 218.76,
       "en": "This is a small room.",
-      "vi": "Đây là một căn phòng nhỏ."
+      "vi": "Phòng này chật lắm."
     },
     {
       "start": 218.76,
@@ -686,13 +686,13 @@
       "start": 220.26,
       "end": 223.86,
       "en": "Okay, now the tuxedos seem kind of fucked up.",
-      "vi": "Giờ thì mấy bộ lễ phục ấy trông thật kỳ cục."
+      "vi": "Giờ thì mấy bộ tuxedo ấy trông kỳ quặc thật."
     },
     {
       "start": 223.86,
       "end": 227.96,
       "en": "God, you're so close.",
-      "vi": "Chúa ơi, suýt nữa thì được rồi."
+      "vi": "Trời ạ, suýt nữa thì được rồi. [Cần nghe lại.]"
     },
     {
       "start": 227.96,
@@ -764,7 +764,7 @@
       "start": 252.18,
       "end": 255.34,
       "en": "I can shred on the drums, and I'm a marketing wiz.",
-      "vi": "Tớ đánh trống cực đỉnh, lại còn là thiên tài tiếp thị."
+      "vi": "Tớ đánh trống cực đỉnh, lại là cao thủ marketing."
     },
     {
       "start": 255.34,
@@ -782,7 +782,7 @@
       "start": 260.06,
       "end": 262.82,
       "en": "No, that's been done before, even better.",
-      "vi": "Không, người ta làm thế rồi. Phải hơn thế nữa!"
+      "vi": "Không, người ta làm thế rồi. Còn hay hơn thế cơ."
     },
     {
       "start": 262.82,
@@ -794,7 +794,7 @@
       "start": 266.74,
       "end": 268.08,
       "en": "the biggest and the best.",
-      "vi": "lớn nhất và giỏi nhất."
+      "vi": "lớn nhất và xuất sắc nhất."
     },
     {
       "start": 269.82,
@@ -824,7 +824,7 @@
       "start": 282.18,
       "end": 284.18,
       "en": "We're brothers, this is why we met.",
-      "vi": "Chúng ta là anh em, và đó là lý do chúng ta gặp nhau."
+      "vi": "Chúng ta là anh em. Đây chính là lý do ta gặp nhau."
     },
     {
       "start": 285.06,
@@ -860,7 +860,7 @@
       "start": 293.52,
       "end": 294.52,
       "en": "We hit the beat laboratory right now.",
-      "vi": "Giờ đi thẳng đến phòng làm nhạc nào."
+      "vi": "Giờ đến phòng làm nhạc ngay thôi."
     },
     {
       "start": 294.52,
@@ -944,7 +944,7 @@
       "start": 314.02,
       "end": 315.02,
       "en": "Chris Cardocki.",
-      "vi": "Chris Cardocki."
+      "vi": "Chris Cardocki. [Cần xác nhận tên.]"
     },
     {
       "start": 315.02,
@@ -956,7 +956,7 @@
       "start": 316.02,
       "end": 319.02,
       "en": "He gets in my face, and I just don't want to deal with the hassle right now because",
-      "vi": "Hắn cứ gây sự với tớ, mà bây giờ tớ chẳng muốn chuốc lấy phiền phức, vì..."
+      "vi": "Hắn cứ gây sự ngay trước mặt tớ, mà lúc này tớ chẳng muốn chuốc phiền phức, vì…"
     },
     {
       "start": 319.02,
@@ -992,19 +992,19 @@
       "start": 327.18,
       "end": 328.46,
       "en": "You're gonna shame me into doing this.",
-      "vi": "Cậu đang làm tớ thấy xấu hổ đến mức phải đi đường đó."
+      "vi": "Cậu định khiến tớ xấu hổ đến mức phải đi qua đó à."
     },
     {
       "start": 328.46,
       "end": 329.3,
       "en": "I'll do it.",
-      "vi": "Tôi sẽ làm."
+      "vi": "Tớ sẽ làm."
     },
     {
       "start": 329.3,
       "end": 330.14,
       "en": "No, you sound stupid.",
-      "vi": "Không, anh nói nghe ngớ ngẩn quá."
+      "vi": "Không, cậu nói nghe ngớ ngẩn quá."
     },
     {
       "start": 330.14,
@@ -1022,7 +1022,7 @@
       "start": 331.8,
       "end": 332.533333,
       "en": "Okay, I'm stupid.",
-      "vi": "Được rồi, tôi thật ngu ngốc."
+      "vi": "Rồi, tớ ngốc."
     }
   ],
   "editorialNotes": {
@@ -1046,5 +1046,23 @@
       170
     ],
     "contentNotice": "Film clip includes explicit profanity, crude sexual references, and flatulence humor. Review suitability for learners before certified publication."
+  },
+  "translationReview": {
+    "stage": "context_edit_from_existing_english_transcript",
+    "audioVerified": false,
+    "unresolvedCueNumbers": [
+      1,
+      6,
+      29,
+      30,
+      44,
+      115,
+      157,
+      160,
+      166,
+      167,
+      170
+    ],
+    "note": "Vietnamese revised using neighboring cues and scene context. English ASR and timing unchanged; flagged lines require source audio review."
   }
 }
