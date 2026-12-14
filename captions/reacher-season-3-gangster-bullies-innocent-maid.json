@@ -5,160 +5,160 @@
   "source": "Speech recognition from the user-supplied clip with Whisper base.en; offline automatic Vietnamese translation (Helsinki-NLP/opus-mt-en-vi). Requires human review.",
   "cues": [
     {
-      "start": 0.0,
-      "end": 1.0,
+      "start": 0,
+      "end": 1,
       "en": "You guys okay?",
       "vi": "Mọi người ổn chứ?"
     },
     {
-      "start": 1.0,
-      "end": 2.0,
+      "start": 1,
+      "end": 2,
       "en": "We're good.",
       "vi": "Chúng tôi ổn."
     },
     {
-      "start": 2.0,
-      "end": 5.0,
+      "start": 2,
+      "end": 5,
       "en": "Thanks for saving my s*** today.",
-      "vi": "Cảm ơn vì đã cứu tôi hôm nay."
+      "vi": "Cảm ơn vì hôm nay đã cứu mạng tôi."
     },
     {
-      "start": 5.0,
-      "end": 6.0,
+      "start": 5,
+      "end": 6,
       "en": "I owe you.",
       "vi": "Tôi nợ anh."
     },
     {
-      "start": 6.0,
-      "end": 10.0,
+      "start": 6,
+      "end": 10,
       "en": "Saving the life of a good person is a pretty low bar for praise.",
-      "vi": "Cứu mạng một người tốt là một cây gậy khá thấp để ca ngợi."
+      "vi": "Cứu mạng người tốt đâu có gì đáng để tung hô."
     },
     {
-      "start": 10.0,
-      "end": 11.0,
+      "start": 10,
+      "end": 11,
       "en": "Next moves.",
-      "vi": "Bước tiếp theo."
+      "vi": "Tiếp theo tính sao?"
     },
     {
-      "start": 11.0,
-      "end": 13.0,
+      "start": 11,
+      "end": 13,
       "en": "Billy's back in the cab and getting his car.",
-      "vi": "Billy quay lại xe và lấy xe."
+      "vi": "Billy quay lại… lấy xe của anh ấy. [Cần nghe lại.]"
     },
     {
-      "start": 13.0,
-      "end": 15.0,
+      "start": 13,
+      "end": 15,
       "en": "We're going to split up to cover more ground.",
-      "vi": "Chúng ta sẽ tách ra để bao phủ nhiều mặt đất hơn."
+      "vi": "Chúng ta sẽ chia nhau ra để kiểm tra được nhiều nơi hơn."
     },
     {
-      "start": 15.0,
-      "end": 17.0,
+      "start": 15,
+      "end": 17,
       "en": "Check on some of the addresses from Angel Joel's laptop.",
-      "vi": "Kiểm tra một số địa chỉ từ laptop của Angel Joel."
+      "vi": "Kiểm tra một số địa chỉ trong laptop của Angel… [cần xác nhận tên]."
     },
     {
-      "start": 17.0,
-      "end": 19.0,
+      "start": 17,
+      "end": 19,
       "en": "You wrote him down?",
-      "vi": "Anh ghi lại à?"
+      "vi": "Anh ghi chúng lại à?"
     },
     {
-      "start": 19.0,
-      "end": 22.0,
+      "start": 19,
+      "end": 22,
       "en": "Why would I do that? They were on a laptop.",
-      "vi": "Tại sao tôi phải làm thế?"
+      "vi": "Sao tôi phải ghi? Chúng có trên laptop mà."
     },
     {
-      "start": 22.0,
-      "end": 23.0,
+      "start": 22,
+      "end": 23,
       "en": "Good point.",
-      "vi": "Ý hay đấy."
+      "vi": "Cũng đúng."
     },
     {
-      "start": 23.0,
-      "end": 25.0,
+      "start": 23,
+      "end": 25,
       "en": "No, we remembered about five of them.",
-      "vi": "Không, chúng tôi nhớ về năm người trong số họ."
+      "vi": "Không, bọn tôi nhớ được khoảng năm địa chỉ."
     },
     {
-      "start": 25.0,
-      "end": 27.0,
+      "start": 25,
+      "end": 27,
       "en": "I'm going to hit a place that makes storage crates.",
-      "vi": "Tôi sẽ đến một nơi làm thùng chứa đồ."
+      "vi": "Tôi sẽ tới chỗ sản xuất thùng đựng hàng."
     },
     {
-      "start": 27.0,
-      "end": 29.0,
+      "start": 27,
+      "end": 29,
       "en": "Figure they use them to move the rugs.",
-      "vi": "Có lẽ họ dùng chúng để di chuyển tấm thảm."
+      "vi": "Chắc họ dùng thùng để vận chuyển thảm."
     },
     {
-      "start": 29.0,
-      "end": 33.0,
+      "start": 29,
+      "end": 33,
       "en": "Billy is going to run down some kind of industrial lubricant plant.",
-      "vi": "Billy sẽ tìm một nhà máy bôi trơn công nghiệp nào đó."
+      "vi": "Billy sẽ kiểm tra một nhà máy sản xuất chất bôi trơn công nghiệp."
     },
     {
-      "start": 33.0,
-      "end": 36.0,
+      "start": 33,
+      "end": 36,
       "en": "I have no idea what that's for, but from what I can find online,",
       "vi": "Tôi không biết nó dùng để làm gì, nhưng từ những gì tôi có thể tìm thấy trên mạng,"
     },
     {
-      "start": 36.0,
-      "end": 40.0,
+      "start": 36,
+      "end": 40,
       "en": "it looks like a legit operation that Quinn might buy product from for some reason.",
-      "vi": "Có vẻ như một chiến dịch hợp pháp mà Quinn có thể mua sản phẩm vì một lý do nào đó."
+      "vi": "có vẻ đó là doanh nghiệp hoạt động hợp pháp mà Quinn mua hàng vì lý do nào đó."
     },
     {
-      "start": 40.0,
-      "end": 43.0,
+      "start": 40,
+      "end": 43,
       "en": "These guys could be waiting for you now that Quinn knows Fets are snooping around.",
-      "vi": "Những gã này có thể đang chờ anh lúc này khi Quinn biết Fets đang rình mò xung quanh."
+      "vi": "Bọn chúng có thể đang chờ anh, giờ Quinn biết đặc vụ liên bang đang dò xét."
     },
     {
-      "start": 43.0,
-      "end": 44.0,
+      "start": 43,
+      "end": 44,
       "en": "They got no choice.",
       "vi": "Họ không còn lựa chọn nào khác."
     },
     {
-      "start": 44.0,
-      "end": 48.0,
+      "start": 44,
+      "end": 48,
       "en": "The location has been compromised, so they'll have to move to Risa.",
-      "vi": "Vị trí đã bị xâm nhập, nên họ sẽ phải chuyển đến Risa."
+      "vi": "Địa điểm đã bị lộ, nên họ sẽ phải chuyển đi. [Cần nghe lại địa danh.]"
     },
     {
-      "start": 48.0,
-      "end": 53.0,
+      "start": 48,
+      "end": 53,
       "en": "If we're lucky, maybe we catch him in the act, and if we do, I'm taking him out.",
-      "vi": "Nếu chúng ta may mắn, có lẽ chúng ta sẽ bắt được hắn trong màn diễn, và nếu có, tôi sẽ hạ hắn."
+      "vi": "May thì ta bắt quả tang được hắn. Nếu vậy, tôi sẽ hạ hắn."
     },
     {
-      "start": 53.0,
-      "end": 55.0,
+      "start": 53,
+      "end": 55,
       "en": "Sounds like a plan.",
-      "vi": "Nghe có vẻ là một kế hoạch."
+      "vi": "Kế hoạch được đấy."
     },
     {
-      "start": 55.0,
-      "end": 57.0,
+      "start": 55,
+      "end": 57,
       "en": "Anything else?",
       "vi": "Còn gì nữa không?"
     },
     {
-      "start": 57.0,
+      "start": 57,
       "end": 60.84,
       "en": "Yeah, I have your badge.",
-      "vi": "Phải, tôi có huy hiệu của anh."
+      "vi": "Ừ, phù hiệu của anh đang ở chỗ tôi."
     },
     {
       "start": 60.84,
       "end": 63.12,
       "en": "I didn't notice I lost it.",
-      "vi": "Tôi không để ý là tôi làm mất nó."
+      "vi": "Tôi còn chẳng nhận ra mình làm mất nó."
     },
     {
       "start": 63.12,
@@ -170,7 +170,7 @@
       "start": 65.12,
       "end": 66.8,
       "en": "Reach her.",
-      "vi": "Liên lạc với cô ấy."
+      "vi": "Reacher!"
     },
     {
       "start": 66.8,
@@ -182,31 +182,31 @@
       "start": 69.86,
       "end": 72.58,
       "en": "Reach her, where the hell are you?",
-      "vi": "Liên lạc với cô ấy đi, anh đang ở chỗ quái nào vậy?"
+      "vi": "Reacher, anh đang ở chỗ quái nào thế?"
     },
     {
       "start": 72.58,
       "end": 74.14,
       "en": "What the hell were you doing behind there?",
-      "vi": "Anh làm cái quái gì sau đó vậy?"
+      "vi": "Anh làm cái quái gì ở đằng sau đó?"
     },
     {
       "start": 74.14,
       "end": 75.58,
       "en": "Had to take a piss.",
-      "vi": "Tôi phải đi tiểu."
+      "vi": "Tôi đi tiểu."
     },
     {
       "start": 75.58,
       "end": 78.14,
       "en": "I have nine bathrooms inside this house.",
-      "vi": "Tôi có chín phòng tắm trong nhà này."
+      "vi": "Trong nhà tôi có tới chín nhà vệ sinh."
     },
     {
       "start": 78.14,
       "end": 80.86,
       "en": "Yeah, that was outside.",
-      "vi": "Phải, nó ở bên ngoài."
+      "vi": "Ừ, nhưng tôi đang ở ngoài."
     },
     {
       "start": 80.86,
@@ -218,7 +218,7 @@
       "start": 82.02,
       "end": 83.82,
       "en": "Were those guys really feds?",
-      "vi": "Mấy gã đó có thật sự là FBI không?"
+      "vi": "Mấy tên đó thực sự là đặc vụ liên bang à?"
     },
     {
       "start": 83.82,
@@ -230,7 +230,7 @@
       "start": 85.14,
       "end": 86.7,
       "en": "Hardly got a better look than I did.",
-      "vi": "Khó mà có được một cái nhìn tốt hơn tôi."
+      "vi": "[Cần nghe lại chủ thể.] … cũng chẳng nhìn rõ hơn tôi."
     },
     {
       "start": 86.7,
@@ -248,13 +248,13 @@
       "start": 89.18,
       "end": 91.46,
       "en": "It's your house. You don't like it telling the leaf.",
-      "vi": "Đây là nhà anh, anh không thích nó nói chuyện với lá cây."
+      "vi": "Đây là nhà anh. Không thích thì bảo họ biến đi. [Cần nghe lại.]"
     },
     {
       "start": 91.46,
       "end": 92.62,
       "en": "It doesn't work that way.",
-      "vi": "Nó không hoạt động theo cách đó."
+      "vi": "Chuyện không đơn giản thế đâu."
     },
     {
       "start": 92.62,
@@ -266,37 +266,37 @@
       "start": 94.22,
       "end": 95.66,
       "en": "First, the angel dog will...",
-      "vi": "Đầu tiên, con chó thiên thần sẽ..."
+      "vi": "[Lời thoại chưa rõ, cần nghe lại tên người.]"
     },
     {
       "start": 95.66,
       "end": 96.9,
       "en": "And now these Feds.",
-      "vi": "Và giờ là mấy tay FBI."
+      "vi": "Giờ lại thêm đặc vụ liên bang."
     },
     {
       "start": 96.9,
       "end": 98.94,
       "en": "He's on edge and pissed.",
-      "vi": "Anh ta đang bực mình."
+      "vi": "Hắn đang căng thẳng và nổi điên."
     },
     {
       "start": 98.94,
       "end": 100.78,
       "en": "Two things you don't want that guy to be.",
-      "vi": "Có hai điều anh không muốn gã đó trở thành."
+      "vi": "Hai trạng thái mà anh chẳng muốn thấy ở hắn đâu."
     },
     {
       "start": 100.78,
       "end": 117.56,
       "en": "You're my head of security. Do your f***ing job.",
-      "vi": "Anh là trưởng ban an ninh của tôi, làm công việc của anh đi."
+      "vi": "Anh là trưởng bộ phận an ninh của tôi. Làm việc của mình đi, chết tiệt!"
     },
     {
       "start": 117.56,
       "end": 119.72,
       "en": "You heard things been tough lately.",
-      "vi": "Gần đây anh nghe nói mọi chuyện rất khó khăn."
+      "vi": "[Lời thoại chưa rõ, cần nghe lại.]"
     },
     {
       "start": 119.72,
@@ -308,13 +308,13 @@
       "start": 121.4,
       "end": 126.41,
       "en": "Calgary's here.",
-      "vi": "Dạo này anh có chuyện gì vậy?"
+      "vi": "[Lời thoại chưa rõ, cần nghe lại.]"
     },
     {
       "start": 126.41,
       "end": 128.53,
       "en": "What is hell? Black is pitch.",
-      "vi": "Cái quái gì vậy?"
+      "vi": "[Lời thoại về cà phê chưa rõ.]"
     },
     {
       "start": 128.53,
@@ -332,37 +332,37 @@
       "start": 137.09,
       "end": 138.25,
       "en": "It's okay.",
-      "vi": "Không sao đâu."
+      "vi": "Cũng được."
     },
     {
       "start": 138.25,
       "end": 140.65,
       "en": "It's from a feline f***hole.",
-      "vi": "Nó là từ một f**hole."
+      "vi": "Từ hậu môn của một con mèo đấy. [Cần nghe lại cách nói.]"
     },
     {
       "start": 140.65,
       "end": 143.57,
       "en": "Some posh bran Zachary likes.",
-      "vi": "Một vài con chó giống như nhà Zachary vậy."
+      "vi": "Một loại cà phê cao cấp mà Zachary thích. [Cần nghe lại.]"
     },
     {
       "start": 143.57,
       "end": 145.49,
       "en": "They feed coffee beans to cats,",
-      "vi": "Họ cho mèo ăn đậu cà phê,"
+      "vi": "Họ cho mèo ăn hạt cà phê,"
     },
     {
       "start": 145.49,
       "end": 147.21,
       "en": "then dig through the litter box",
-      "vi": "Sau đó đào thông qua các thùng rác"
+      "vi": "rồi bới khay cát vệ sinh"
     },
     {
       "start": 147.21,
       "end": 149.45,
       "en": "after they pass them through.",
-      "vi": "Sau khi họ đi ngang qua."
+      "vi": "sau khi mèo thải hạt ra ngoài."
     },
     {
       "start": 149.45,
@@ -374,37 +374,37 @@
       "start": 150.81,
       "end": 153.93,
       "en": "Something in their digestive system improves the taste.",
-      "vi": "Một cái gì đó trong hệ tiêu hóa của họ cải thiện hương vị."
+      "vi": "Có gì đó trong hệ tiêu hóa của chúng làm hương vị ngon hơn."
     },
     {
       "start": 155.33,
       "end": 157.33,
       "en": "It tastes like coffee.",
-      "vi": "Nó có vị như cà phê."
+      "vi": "Vị cũng chỉ như cà phê thôi."
     },
     {
       "start": 157.33,
       "end": 159.21,
       "en": "I want to leave the cat out of it.",
-      "vi": "Tôi muốn để con mèo ra khỏi đó."
+      "vi": "Tôi muốn bỏ qua công đoạn con mèo."
     },
     {
       "start": 159.21,
       "end": 161.57,
       "en": "You owe me 20 bucks, I don't you.",
-      "vi": "Anh nợ tôi 20 đô, tôi không nợ anh."
+      "vi": "Anh nợ tôi 20 đô, đúng không? [Cần nghe lại.]"
     },
     {
       "start": 161.57,
       "end": 165.85,
       "en": "You don't like fucking speaking of fucking.",
-      "vi": "Anh không thích nói về chuyện làm tình."
+      "vi": "[Lời thoại chưa rõ, cần nghe lại.]"
     },
     {
       "start": 165.85,
       "end": 168.05,
       "en": "I've never been so jealous of a fork in my life.",
-      "vi": "Tôi chưa bao giờ ghen tị với một cái nĩa trong đời."
+      "vi": "Chưa bao giờ trong đời tôi lại ghen với một cái nĩa đến thế."
     },
     {
       "start": 169.41,
@@ -416,7 +416,7 @@
       "start": 170.41,
       "end": 173.41,
       "en": "I know where you'd get some more.",
-      "vi": "Tôi biết anh lấy thêm ở đâu."
+      "vi": "Tôi biết chỗ anh có thể lấy thêm đấy."
     },
     {
       "start": 173.41,
@@ -434,13 +434,13 @@
       "start": 177.78,
       "end": 182.42,
       "en": "She said the cream came from your mother.",
-      "vi": "Cô ấy nói kem đến từ mẹ cậu."
+      "vi": "Cô ấy nói kem này lấy từ mẹ cậu."
     },
     {
       "start": 182.42,
       "end": 184.42,
       "en": "Probably because she's a big fat cow.",
-      "vi": "Có lẽ vì cô ta là một con bò mập."
+      "vi": "Chắc vì bà ấy là một con bò béo ú."
     },
     {
       "start": 184.42,
@@ -452,13 +452,34 @@
       "start": 186.42,
       "end": 193.67,
       "en": "You have any thoughts on dessert?",
-      "vi": "Anh có nghĩ gì về món tráng miệng không?"
+      "vi": "Anh có muốn dùng món tráng miệng không?"
     },
     {
       "start": 193.67,
       "end": 196.67,
       "en": "No, ma'am. I got diabetes.",
-      "vi": "Không, tôi bị tiểu đường."
+      "vi": "Không, thưa bà. Tôi bị tiểu đường."
     }
-  ]
+  ],
+  "translationReview": {
+    "stage": "context_edit_from_existing_english_transcript",
+    "audioVerified": false,
+    "unresolvedCueNumbers": [
+      7,
+      9,
+      19,
+      21,
+      38,
+      41,
+      44,
+      49,
+      51,
+      52,
+      56,
+      57,
+      65,
+      66
+    ],
+    "note": "Vietnamese revised using neighboring cues and scene context. English ASR and timing unchanged; flagged lines require source audio review."
+  }
 }
