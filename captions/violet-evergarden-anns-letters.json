@@ -5,142 +5,142 @@
   "source": "Speech recognition from the user-supplied clip with Whisper small.en; offline automatic Vietnamese translation (Helsinki-NLP/opus-mt-en-vi). Requires human review.",
   "cues": [
     {
-      "start": 0.0,
+      "start": 0,
       "end": 4.4,
       "en": "Anne, happy 8th birthday.",
-      "vi": "Anne, chúc mừng sinh nhật lần thứ 8."
+      "vi": "Ann, chúc mừng sinh nhật 8 tuổi của con."
     },
     {
       "start": 4.4,
       "end": 7.76,
       "en": "There might be many sad things happening,",
-      "vi": "Có thể có rất nhiều điều buồn đang xảy ra,"
+      "vi": "Có lẽ nhiều chuyện buồn đang xảy đến với con,"
     },
     {
       "start": 7.76,
       "end": 11.36,
       "en": "and you might be feeling really overwhelmed right now.",
-      "vi": "Và bạn có thể cảm thấy thực sự choáng ngợp ngay lúc này."
+      "vi": "và lúc này con đang cảm thấy mọi thứ thật quá sức."
     },
     {
       "start": 11.36,
       "end": 13.64,
       "en": "But don't give up hope.",
-      "vi": "Nhưng đừng từ bỏ hy vọng."
+      "vi": "Nhưng con đừng mất hy vọng nhé."
     },
     {
       "start": 13.64,
       "end": 17.52,
       "en": "I know you may be sad and feel like crying sometimes,",
-      "vi": "Anh biết em có thể buồn và thỉnh thoảng cảm thấy muốn khóc,"
+      "vi": "Mẹ biết đôi khi con sẽ buồn và muốn khóc,"
     },
     {
       "start": 17.52,
       "end": 22.4,
       "en": "but please don't ever forget, your mother loves you very much,",
-      "vi": "Nhưng xin đừng bao giờ quên, mẹ con yêu con rất nhiều,"
+      "vi": "nhưng xin con đừng bao giờ quên rằng mẹ yêu con rất nhiều,"
     },
     {
       "start": 22.4,
       "end": 26.4,
       "en": "even now.",
-      "vi": "Ngay cả bây giờ."
+      "vi": "ngay cả lúc này."
     },
     {
       "start": 38.7,
       "end": 42.14,
       "en": "Dear Anne, happy 10th birthday.",
-      "vi": "Anne thân mến, chúc mừng sinh nhật lần thứ 10."
+      "vi": "Ann yêu dấu, chúc mừng sinh nhật 10 tuổi của con."
     },
     {
       "start": 42.14,
       "end": 45.3,
       "en": "I'm sure you've grown up quite a lot,",
-      "vi": "Tôi chắc là cô đã trưởng thành khá nhiều,"
+      "vi": "Mẹ tin chắc con đã lớn hơn nhiều rồi,"
     },
     {
       "start": 45.3,
       "end": 49.06,
       "en": "but I imagine you still love reading and dancing,",
-      "vi": "Nhưng tôi tưởng tượng anh vẫn thích đọc sách và nhảy múa,"
+      "vi": "nhưng mẹ nghĩ con vẫn thích đọc sách và nhảy múa,"
     },
     {
       "start": 49.06,
       "end": 51.02,
       "en": "just like you always did.",
-      "vi": "Như mọi khi."
+      "vi": "như con vẫn luôn thích từ trước đến nay."
     },
     {
       "start": 51.02,
       "end": 56.44,
       "en": "Perhaps you've moved on from riddles and bugs.",
-      "vi": "Có lẽ anh đã thoát khỏi những câu đố và những con bọ."
+      "vi": "Có lẽ con không còn mê những câu đố và côn trùng nữa."
     },
     {
       "start": 56.44,
       "end": 58.52,
       "en": "Happy 18th birthday.",
-      "vi": "Chúc mừng sinh nhật 18 tuổi."
+      "vi": "Chúc mừng sinh nhật 18 tuổi của con."
     },
     {
       "start": 59.78,
       "end": 61.3,
       "en": "You're a young lady now.",
-      "vi": "Bây giờ cô là một cô gái trẻ."
+      "vi": "Giờ con đã là một thiếu nữ rồi."
     },
     {
       "start": 62.58,
       "end": 64.1,
       "en": "Have you fallen in love?",
-      "vi": "Anh đã yêu chưa?"
+      "vi": "Con đã biết yêu chưa?"
     },
     {
       "start": 65.1,
       "end": 68.02,
       "en": "I might not be able to help you with that,",
-      "vi": "Tôi có thể không giúp được anh."
+      "vi": "Có lẽ mẹ không thể giúp con trong chuyện ấy,"
     },
     {
       "start": 68.02,
       "end": 77.23,
       "en": "but I'm sure whoever you choose is a wonderful person.",
-      "vi": "Nhưng tôi chắc rằng bất cứ ai cô chọn là một người tuyệt vời."
+      "vi": "nhưng mẹ tin người con chọn sẽ là một người tuyệt vời."
     },
     {
       "start": 77.23,
       "end": 85.03,
       "en": "Happy birthday Anne. You're already 20 years old now. That's amazing. But remember that",
-      "vi": "Chúc mừng sinh nhật Anne, cô đã 20 tuổi rồi."
+      "vi": "Chúc mừng sinh nhật, Ann. Con đã 20 tuổi rồi. Thật tuyệt vời! Nhưng con hãy nhớ rằng"
     },
     {
       "start": 85.03,
       "end": 91.35,
       "en": "even adults are allowed to complain sometimes. Whenever you're feeling down, remember that",
-      "vi": "Ngay cả người lớn đôi khi cũng được phép phàn nàn bất cứ khi nào bạn cảm thấy chán nản, hãy nhớ rằng"
+      "vi": "ngay cả người lớn đôi khi cũng có thể than thở. Mỗi khi buồn lòng, con hãy nhớ rằng"
     },
     {
       "start": 91.35,
       "end": 99.65,
       "en": "I am with you. Be watching over you.",
-      "vi": "Tôi ở bên anh, trông chừng anh."
+      "vi": "mẹ luôn bên con và dõi theo con."
     },
     {
       "start": 102.98,
       "end": 111.48,
       "en": "I can't believe it. She received a letter like this every year on her birthday. Great",
-      "vi": "Không thể tin được, năm nào cô ấy cũng nhận được một lá thư như thế này vào ngày sinh nhật."
+      "vi": "Thật khó tin. Năm nào vào sinh nhật, bà cũng nhận được một lá thư như thế này."
     },
     {
       "start": 124.8,
       "end": 129.8,
       "en": "My Grandma, to have done all of this, she must have been so worried.",
-      "vi": "Bà tôi, để làm tất cả những việc này, chắc bà ấy đã rất lo lắng."
+      "vi": "Bà đã làm tất cả những việc này. Chắc hẳn bà đã lo lắng biết bao."
     },
     {
       "start": 129.8,
       "end": 135.55,
       "en": "A newspaper article from then?",
-      "vi": "Một bài báo từ lúc đó?"
+      "vi": "Một bài báo từ thời đó sao?"
     },
     {
       "start": 144.74,
@@ -148,5 +148,15 @@
       "en": "Who is this person?",
       "vi": "Người này là ai?"
     }
-  ]
+  ],
+  "translationReview": {
+    "stage": "context_edit_from_existing_english_transcript",
+    "audioVerified": false,
+    "unresolvedCueNumbers": [
+      20,
+      21,
+      22
+    ],
+    "note": "Vietnamese revised using neighboring cues and scene context. English ASR and timing unchanged; flagged lines require source audio review."
+  }
 }
