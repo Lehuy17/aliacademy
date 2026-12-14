@@ -20,7 +20,7 @@
       "start": 3.038,
       "end": 4.404,
       "en": "How did you meet Greg Falcone?",
-      "vi": "Cô gặp Greg Falcone như thế nào?"
+      "vi": "Cô gặp Greg Focker như thế nào? [Cần xác nhận họ trong lời thoại.]"
     },
     {
       "start": 7.225,
@@ -32,7 +32,7 @@
       "start": 9.497,
       "end": 11.724,
       "en": "You'll need to use the lavatory in your assigned cabin.",
-      "vi": "Anh phải dùng nhà vệ sinh ở khoang được chỉ định."
+      "vi": "Anh phải sử dụng nhà vệ sinh dành cho hạng khoang của mình."
     },
     {
       "start": 11.728,
@@ -62,7 +62,7 @@
       "start": 18.323,
       "end": 21.613,
       "en": "We have a hazmat situation in the rear lavatory.",
-      "vi": "Chúng tôi gặp sự cố vệ sinh nghiêm trọng ở nhà vệ sinh phía sau."
+      "vi": "Nhà vệ sinh phía sau đang có một sự cố chất thải sinh học."
     },
     {
       "start": 28.238,
@@ -98,7 +98,7 @@
       "start": 33.064,
       "end": 33.994,
       "en": "Can I help you, sweetie?",
-      "vi": "Tôi giúp gì được cho cô, cô bé?"
+      "vi": "Cô có cần giúp gì không, cưng?"
     },
     {
       "start": 34.043,
@@ -110,7 +110,7 @@
       "start": 35.726,
       "end": 37.01,
       "en": "I barely grazed the zipper.",
-      "vi": "Tôi chỉ vừa chạm nhẹ vào khóa kéo thôi."
+      "vi": "Tôi mới chạm nhẹ vào khóa kéo thôi mà."
     },
     {
       "start": 37.031,
@@ -158,7 +158,7 @@
       "start": 45.626,
       "end": 48.655,
       "en": "Uh, besides the Bowie knife and that hypodermic needle, yes.",
-      "vi": "Ờ, ngoài con dao Bowie và chiếc kim tiêm đó ra thì có đấy."
+      "vi": "Ờ, ngoài con dao Bowie và kim tiêm dưới da thì còn có đấy."
     },
     {
       "start": 48.655,
@@ -230,13 +230,13 @@
       "start": 65.79,
       "end": 69.092,
       "en": "Henry, I test all the potential new family members with this machine.",
-      "vi": "Henry, ông dùng chiếc máy này để kiểm tra tất cả thành viên tương lai của gia đình."
+      "vi": "Henry, ông dùng máy này để kiểm tra mọi thành viên tương lai của gia đình."
     },
     {
       "start": 71.686,
       "end": 72.991,
       "en": "Is your name Olivia Jones?",
-      "vi": "Cô có tên là Olivia Jones phải không?"
+      "vi": "Cháu tên là Olivia Jones phải không?"
     },
     {
       "start": 73.05,
@@ -248,19 +248,19 @@
       "start": 74.802,
       "end": 75.831,
       "en": "Do you love Henry Focker?",
-      "vi": "Cô có yêu Henry Focker không?"
+      "vi": "Cháu có yêu Henry Focker không?"
     },
     {
       "start": 76.777,
       "end": 77.524,
       "en": "Very much.",
-      "vi": "Rất nhiều ạ."
+      "vi": "Rất yêu ạ."
     },
     {
       "start": 77.748,
       "end": 80.389,
       "en": "Do you have a positive impression of Henry's family so far?",
-      "vi": "Cho đến giờ, cô có ấn tượng tốt với gia đình Henry chứ?"
+      "vi": "Đến giờ cháu có ấn tượng tốt về gia đình Henry chứ?"
     },
     {
       "start": 81.024,
@@ -290,7 +290,7 @@
       "start": 84.741,
       "end": 87.118,
       "en": "It's funny to be on the outside, used to being in the hot seat.",
-      "vi": "Lạ thật khi ngồi bên ngoài, trước đây tôi toàn là người bị tra hỏi."
+      "vi": "Lạ thật khi được ngồi ngoài. Trước giờ tôi toàn ngồi ghế bị thẩm vấn."
     },
     {
       "start": 87.175,
@@ -308,19 +308,19 @@
       "start": 90.072,
       "end": 92.551,
       "en": "Uh, Olivia, do you think I hold Henry emotionally hostage?",
-      "vi": "Ờ, Olivia, cô có nghĩ tôi đang thao túng cảm xúc của Henry không?"
+      "vi": "Olivia, cháu có nghĩ bác đang khống chế Henry về mặt tình cảm không?"
     },
     {
       "start": 93.283,
       "end": 94.098,
       "en": "I mean, yeah.",
-      "vi": "Ý tôi là, có đấy."
+      "vi": "Dạ, cháu nghĩ là có."
     },
     {
       "start": 94.126,
       "end": 95.196,
       "en": "You call him Wee Wee.",
-      "vi": "Anh gọi cậu ấy là Wee Wee mà."
+      "vi": "Bác gọi anh ấy là Wee Wee mà."
     },
     {
       "start": 95.35,
@@ -332,13 +332,13 @@
       "start": 96.435,
       "end": 100,
       "en": "What is that, like, a joke about his wee-wee or— Oh, nope.",
-      "vi": "Đó là trò đùa về cái ấy của nó hay là... Ồ, thôi khỏi."
+      "vi": "Đó là biệt danh đùa về 'cậu nhỏ' của nó hay… Ồ, thôi bỏ đi."
     },
     {
       "start": 100.051,
       "end": 101.414,
       "en": "No jokes about Henry's little penis.",
-      "vi": "Không được đùa về cậu nhỏ bé xíu của Henry."
+      "vi": "Không đùa về cậu nhỏ của Henry nữa."
     },
     {
       "start": 101.459,
@@ -350,13 +350,13 @@
       "start": 102.884,
       "end": 104.95,
       "en": "You probably have more up-to-date info on it.",
-      "vi": "Chắc cô nắm thông tin cập nhật hơn tôi."
+      "vi": "Chắc cháu biết tình hình hiện tại rõ hơn bác."
     },
     {
       "start": 105.459,
       "end": 107.361,
       "en": "I haven't seen it for a while, so— Dad, please stop talking.",
-      "vi": "Lâu rồi tôi chưa thấy nên... Bố ơi, bố đừng nói nữa!"
+      "vi": "Bác lâu rồi không thấy nên… — Bố ơi, bố đừng nói nữa!"
     },
     {
       "start": 107.368,
@@ -380,7 +380,7 @@
       "start": 114.186,
       "end": 117.349,
       "en": "Zas, good boy.",
-      "vi": "Zas, giỏi lắm."
+      "vi": "Zas, ngoan lắm. [Cần xác nhận tên.]"
     },
     {
       "start": 117.729,
@@ -392,7 +392,7 @@
       "start": 118.932,
       "end": 122.572,
       "en": "With one sniff, dogs can tell more about a person's character than a human could.",
-      "vi": "Chỉ cần ngửi một cái, chó có thể hiểu tính cách một người hơn cả con người."
+      "vi": "Chỉ ngửi một cái, chó đã hiểu tính cách một người hơn cả chúng ta."
     },
     {
       "start": 122.648,
@@ -404,25 +404,25 @@
       "start": 125.92,
       "end": 130.687,
       "en": "I don't know if you're aware, Greg, but when we first met, I didn't think you were good enough for my... Yeah, I didn't notice.",
-      "vi": "Không biết anh có nhớ không, Greg, nhưng lần đầu gặp, tôi không nghĩ anh đủ tốt cho con tôi... Ừ, tôi chẳng nhận ra đấy."
+      "vi": "Greg, không biết anh có nhận ra không, nhưng lần đầu gặp, tôi nghĩ anh không xứng với con gái tôi… — Ồ, tôi chẳng nhận ra đâu."
     },
     {
       "start": 131.092,
       "end": 132.35,
       "en": "But Olivia's a powerhouse.",
-      "vi": "Nhưng Olivia đúng là một người rất bản lĩnh."
+      "vi": "Nhưng Olivia là một cô gái rất bản lĩnh."
     },
     {
       "start": 133.984,
       "end": 138.105,
       "en": "People underestimate me, but actually I was an FBI hostage negotiator.",
-      "vi": "Mọi người thường đánh giá thấp tôi, nhưng thực ra tôi từng là chuyên viên đàm phán con tin của FBI."
+      "vi": "Mọi người thường đánh giá thấp tôi, nhưng thật ra tôi từng là chuyên viên đàm phán giải cứu con tin của FBI."
     },
     {
       "start": 138.122,
       "end": 138.899,
       "en": "Oh, bada.",
-      "vi": "Ồ, tuyệt nhỉ."
+      "vi": "[Lời thoại ngắn chưa rõ.]"
     },
     {
       "start": 139.146,
@@ -434,13 +434,13 @@
       "start": 141.134,
       "end": 144.643,
       "en": "I pull the strings of the hostage takers, like strategic emotional puppetry.",
-      "vi": "Tôi điều khiển tâm lý những kẻ bắt cóc con tin, như một màn múa rối cảm xúc có chiến lược."
+      "vi": "Tôi giật dây tâm lý những kẻ bắt cóc, như điều khiển con rối bằng chiến thuật cảm xúc."
     },
     {
       "start": 144.679,
       "end": 146.641,
       "en": "That's how I'm gonna free Henry from you, Greg.",
-      "vi": "Đó là cách tôi sẽ giải thoát Henry khỏi anh, Greg."
+      "vi": "Đó là cách tôi sẽ giúp Henry thoát khỏi sự kiểm soát của bác, Greg."
     },
     {
       "start": 148.854,
@@ -458,7 +458,7 @@
       "start": 155.006,
       "end": 157.392,
       "en": "Oh my God, you baby-birdied Grandpa Jay.",
-      "vi": "Ôi trời, ông vừa mớm thức ăn kiểu chim mẹ cho ông Jay!"
+      "vi": "Trời ơi, ông vừa nhai rồi mớm thức ăn cho ông Jay như chim mẹ!"
     },
     {
       "start": 159.74,
@@ -482,7 +482,7 @@
       "start": 162.478,
       "end": 163.631,
       "en": "Hey, you sure she's the one?",
-      "vi": "Này, con chắc cô ấy là người phù hợp chứ?"
+      "vi": "Này, con chắc cô ấy là người con muốn cưới chứ?"
     },
     {
       "start": 164.026,
@@ -512,7 +512,7 @@
       "start": 171.785,
       "end": 174.711,
       "en": "I love the lengths that you go to for your mishpocha.",
-      "vi": "Tôi rất thích cách anh làm mọi thứ vì gia đình mình."
+      "vi": "Tôi rất thích việc anh sẵn sàng làm đến mức nào vì gia đình mình."
     },
     {
       "start": 174.907,
@@ -542,7 +542,7 @@
       "start": 180.621,
       "end": 183.416,
       "en": "I'm considering inviting Olivia into the circle of trust.",
-      "vi": "Tôi đang cân nhắc mời Olivia gia nhập vòng tròn tin tưởng."
+      "vi": "Tôi đang cân nhắc cho Olivia gia nhập vòng tròn tin cậy."
     },
     {
       "start": 183.45,
@@ -560,7 +560,7 @@
       "start": 186.195,
       "end": 188.153,
       "en": "Watch me running up like flame.",
-      "vi": "Nhìn tôi lao lên như ngọn lửa này."
+      "vi": "[Lời thoại chưa rõ, cần nghe lại.]"
     },
     {
       "start": 188.401,
@@ -572,7 +572,7 @@
       "start": 189.78,
       "end": 191.622,
       "en": "I worked my ass off to get in there.",
-      "vi": "Tôi đã vất vả hết sức mới được vào đấy."
+      "vi": "Tôi đã nỗ lực hết sức mới được vào đấy."
     },
     {
       "start": 192.746,
@@ -584,7 +584,7 @@
       "start": 195.201,
       "end": 195.959,
       "en": "Are you not entertained?",
-      "vi": "Mọi người chưa thấy đã mắt sao?"
+      "vi": "Các vị chưa thấy mãn nhãn sao?"
     },
     {
       "start": 196.726,
@@ -602,13 +602,13 @@
       "start": 198.494,
       "end": 199.601,
       "en": "Born got no brain.",
-      "vi": "Sinh ra đã chẳng có não rồi."
+      "vi": "[Lời thoại chưa rõ, cần nghe lại.]"
     },
     {
       "start": 212.887,
       "end": 215.409,
       "en": "Thought this would be an opportunity to get to know me, to bond.",
-      "vi": "Tôi tưởng đây là cơ hội để hiểu nhau hơn, để gắn kết."
+      "vi": "Tôi tưởng đây là cơ hội để cô hiểu tôi hơn, để chúng ta gắn kết."
     },
     {
       "start": 215.409,
@@ -620,7 +620,7 @@
       "start": 217.283,
       "end": 219.772,
       "en": "I won't be your little Pinocchio, Geppetto.",
-      "vi": "Tôi sẽ không làm Pinocchio bé nhỏ của ông đâu, Geppetto."
+      "vi": "Tôi sẽ không làm con rối Pinocchio bé nhỏ của ông đâu, Geppetto."
     },
     {
       "start": 220.085,
@@ -632,7 +632,19 @@
       "start": 223.56,
       "end": 224.68,
       "en": "I'm a real boy.",
-      "vi": "Tôi là một cậu bé thực sự!"
+      "vi": "Tôi là một cậu bé bằng xương bằng thịt!"
     }
-  ]
+  ],
+  "translationReview": {
+    "stage": "context_edit_from_existing_english_transcript",
+    "audioVerified": false,
+    "unresolvedCueNumbers": [
+      3,
+      63,
+      70,
+      93,
+      100
+    ],
+    "note": "Vietnamese revised using neighboring cues and scene context. English ASR and timing unchanged; flagged lines require source audio review."
+  }
 }
