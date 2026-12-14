@@ -7,6 +7,8 @@ on:
       - 'captions/**'
       - 'media/**'
       - 'scripts/validate-ali-movies.cjs'
+      - 'docs/ALI_SUBTITLE_CONTEXT_BASELINE.json'
+      - 'docs/ALI_MOVIE_ENTRY_TEMPLATE.json'
       - 'docs/ALI_MOVIE_STANDARD.md'
       - 'docs/ALI_MOVIE_LEGACY_BASELINE.json'
       - '.github/workflows/validate-ali-movies.yml'
@@ -16,6 +18,8 @@ on:
       - 'captions/**'
       - 'media/**'
       - 'scripts/validate-ali-movies.cjs'
+      - 'docs/ALI_SUBTITLE_CONTEXT_BASELINE.json'
+      - 'docs/ALI_MOVIE_ENTRY_TEMPLATE.json'
       - '.github/workflows/validate-ali-movies.yml'
   workflow_dispatch:
 
