@@ -1,5 +1,5 @@
 # ALI ENGLISH — QUY CHUẨN XUẤT BẢN VIDEO SONG NGỮ
-**Mã chuẩn:** ALI-CINEMA-STD-01 · **Phiên bản:** 1.0 · **Ngày áp dụng:** 10/11/2026  
+**Mã chuẩn:** ALI-CINEMA-STD-01 · **Phiên bản:** 1.1 · **Ngày áp dụng gốc:** 10/11/2026 · **Cập nhật:** 14/12/2026  
 **Trạng thái:** Quy chuẩn chuẩn hóa cho mọi video *mới* của thư viện ALI English.  
 **Mẫu trực quan:** Video quay màn hình do ALI cung cấp ngày 10/11/2026 (24,27 giây, desktop 1834 × 934), ghi lại bài “Video luyện nghe ALI · 01”.  
 **Tệp kỹ thuật:** `movies.html`, `ali-cinema-page.css`, `ali-cinema-player.js`, `ali-movies.json`, `captions/*.json`.
@@ -132,7 +132,7 @@ Mỗi phim mới thêm **đúng một** object; xem file mẫu `docs/ALI_MOVIE_E
 | 01. Tiếp nhận | Quản trị nội dung | Tên phim, bản gốc, xác nhận quyền sử dụng, thời lượng |
 | 02. Chuẩn hóa media | Kỹ thuật | `video.mp4` H.264/AAC, poster từ chính clip, thử phát và tua |
 | 03. Tạo transcript | Biên tập phụ đề | Phụ đề EN, đủ câu, có timecode |
-| 04. Dịch và rà soát | Biên tập Anh–Việt | Phụ đề VI tự nhiên, chính xác, xem đối chiếu từng đoạn |
+| 04. Dịch và rà soát | Biên tập Anh–Việt | Phụ đề VI sát nghĩa theo ngữ cảnh, rà soát 100% cue theo mục 13, đối chiếu âm thanh nguồn |
 | 05. Xuất bản thử | Kỹ thuật | Cặp MP4 + JSON + poster cùng ID trong nhánh thử |
 | 06. Kiểm tra tự động | GitHub Actions | `Validate ALI bilingual movies` **PASS** |
 | 07. Kiểm thử thực tế | Nhân sự QA | Qua toàn bộ checklist ở mục 7 trên desktop/mobile |
@@ -217,3 +217,42 @@ Khi người quản trị ALI **yêu cầu đăng trước** dù phụ đề m�
 - **Không xóa metadata thật:** thời lượng hiển thị riêng tại nhãn thời lượng trên poster, nguồn video giữ ở `source`, phụ đề ở `captions`, và mức kiểm duyệt ở `subtitleStatus` cùng `qa` để theo dõi độc lập.
 - Khi thêm video mới, người biên tập cần đọc/nghe nội dung, viết tóm tắt ngắn **trước khi công bố**, không sao chép nguyên mô tả kỹ thuật được sinh bởi script xử lý MP4. Những tập có nội dung nhạy cảm vẫn phải giữ cảnh báo phù hợp tại khu vực dành cho giáo viên/quản trị.
 
+
+## 13. Kiểm duyệt ngữ cảnh từng câu — phiên bản 1.1 (14/12/2026)
+
+**Bắt buộc đối với mọi ID phim mới, kể cả bản xem trước công khai.** Faster Whisper, dịch máy và mô hình ngôn ngữ chỉ tạo bản nháp. Không được dùng bản dịch tự động theo từng câu riêng lẻ làm bản xuất bản mặc định.
+
+### 13.1 Quy trình biên tập
+1. Nghe/xem đúng bản cắt nguồn, đối chiếu toàn bộ lời thoại EN; kiểm tra tên riêng, từ đồng âm, phủ định, số liệu, giọng nói chồng nhau, câu bị bỏ sót hoặc nhận dạng vô nghĩa. Nhận dạng lại vùng âm thanh nghi vấn; không suy đoán rồi ghi thành lời thoại chắc chắn.
+2. Xác định tình huống, nhân vật, quan hệ, sắc thái và thuật ngữ; đọc câu trước/sau và cả lượt thoại. Dịch theo ý nghĩa trong ngữ cảnh, không dịch từng từ; giữ ý, sắc thái, thông tin, mức độ trang trọng và lối chơi chữ. Không tự ý thêm lời giải thích vào phụ đề học viên; chú giải nếu cần để riêng.
+3. Rà soát **100% cue** Anh–Việt, kể cả câu ngắn; thống nhất xưng hô, tên riêng, thuật ngữ, dấu câu và phân vai. Giữ câu dễ đọc trên mobile, chia cue theo nhịp nói nếu cần và kiểm tra lại timecode; không cắt mất ý để rút ngắn.
+4. Đánh dấu cue nghi vấn trong dữ liệu QA bằng số thứ tự bắt đầu từ 1, nghe lại và xử lý trước khi công bố phim mới. Không thay bằng bản dịch đoán mò, không đưa ghi chú nội bộ như [Cần nghe lại], [Lời thoại chưa rõ] vào phụ đề xuất bản mới. Nếu âm thanh thực sự không thể hiểu, người duyệt phải đánh giá lại bản cắt; không ghi là đã xác minh.
+5. Chỉ tạo/cập nhật câu hỏi luyện tập từ lời thoại và nghĩa đã kiểm tra; không dùng câu còn nghi vấn. Thử đọc và tua trên desktop/mobile, giữ nguyên giao diện chung.
+6. Ghi nhận người chịu trách nhiệm và kết quả thực tế. AI có thể hỗ trợ biên tập theo ngữ cảnh nhưng không tự xác nhận đã nghe/xem hay nghiệm thu bởi con người.
+
+### 13.2 Metadata bắt buộc trong captions/<id>.json
+Bổ sung trường `translationReview` bên cạnh `cues`, ví dụ **cấu trúc bản nháp, không phải phê duyệt**:
+
+```json
+{
+  "stage": "draft",
+  "checkedCueCount": 0,
+  "audioVerified": false,
+  "unresolvedCueNumbers": [],
+  "reviewedBy": "",
+  "reviewedAt": ""
+}
+```
+
+- `stage`: `draft` khi chưa rà soát; `context_edit_from_existing_english_transcript` khi đã đọc/biên tập toàn bộ EN–VI theo ngữ cảnh nhưng chưa xác minh âm thanh; `reviewed_with_source_audio` chỉ sau khi đã đối chiếu toàn bộ với video gốc.
+- `checkedCueCount` phải bằng số cue thực tế sau khi hoàn thành rà soát; `unresolvedCueNumbers` liệt kê các cue chưa xử lý (1-based). Mọi chỉnh sửa nội dung cần tái kiểm tra metadata theo dữ liệu mới.
+- `audioVerified` chỉ được true khi đã nghe/xem đối chiếu thực tế. `reviewedBy` ghi danh tính/định danh người duyệt thực tế; `reviewedAt` là ngày YYYY-MM-DD. Không tự điền tên người hoặc xác nhận QA khi chưa thực hiện.
+- Để nghiệm thu: `stage=reviewed_with_source_audio`, `audioVerified=true`, không còn cue nghi vấn, có người/ngày duyệt thực tế, `status=reviewed`, và toàn bộ cờ QA tại mục 5 đã được xác nhận.
+- Ngoại lệ mục 11 vẫn chỉ dành cho trường hợp quản trị viên **yêu cầu rõ ràng**; phim mới phải hoàn thành ít nhất rà soát ngữ cảnh 100% cue, không còn cue nghi vấn đã biết và không có chú thích nội bộ trong nội dung phụ đề. Catalog phải ghi `qa.publicPreviewExplicitlyApproved=true` chỉ khi có yêu cầu thực tế. Không đánh đồng bản xem trước với nghiệm thu.
+
+### 13.3 Cổng kiểm tra và chuyển tiếp
+Validator kiểm tra số cue đã rà soát, trạng thái, danh sách nghi vấn, dấu hiệu ghi chú QA và các xác nhận bắt buộc đối với phim mới. Validator chỉ kiểm tra dữ liệu khai báo, không tự đánh giá được độ sát nghĩa hay xác minh người duyệt đã nghe video. Chất lượng ngôn ngữ vẫn cần biên tập và nghiệm thu thực tế.
+
+Danh sách cố định 34 ID đang công bố tại thời điểm áp dụng lưu ở `docs/ALI_SUBTITLE_CONTEXT_BASELINE.json`. Các phim này không bị gỡ vì thiếu metadata mới; các lỗi/đoạn nghi vấn vẫn là cảnh báo cần xử lý, không được coi là đã duyệt. Không thêm ID mới vào baseline để né cổng kiểm tra. Khi nghiệm thu một phim cũ, áp dụng đầy đủ tiêu chuẩn 1.1. Các workflow xuất bản trước đây phải bổ sung bước rà soát ngữ cảnh và nghiệm thu (hoặc ngoại lệ xem trước rõ ràng) trước khi chạy validator và push. Không tự động đánh dấu hoàn thành chỉ vì ASR/dịch máy đã chạy xong.
+
+Ví dụ lỗi cần tránh: dịch thành ngữ theo nghĩa đen, nhầm vai người nói, dịch tên riêng thành danh từ thông thường, dịch thuật ngữ pháp lý/quân sự theo nghĩa ngoài chuyên ngành, dịch từ câu ASR vô nghĩa. Ưu tiên bản dịch trung thành và dễ đối chiếu để học tiếng Anh, không phóng tác.
