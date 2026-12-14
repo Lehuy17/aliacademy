@@ -30,8 +30,7 @@ jobs:
       - name: Install tools and verify FFprobe
         run: |
           set -euo pipefail
-          python -m pip install --no-cache-dir 'gdown>=5,<6' 'faster-whisper>=1.1,<2' 'transformers>=4.44,<5' 'sentencepiece>=0.2,<1'
-          python -m pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu 'torch>=2.6,<3'
+          python -m pip install --no-cache-dir 'gdown>=5,<6'
           if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then
             sudo apt-get update -qq
             sudo apt-get install -y ffmpeg
@@ -48,7 +47,44 @@ jobs:
           test "$(stat -c%s /tmp/ali-intake-original.mp4)" = 381247653
           echo "efda756741b8142f9f95a62ac440ccba  /tmp/ali-intake-original.mp4" | md5sum -c -
           ffprobe -v error -select_streams a -show_streams -of json /tmp/ali-intake-original.mp4 | tee intake-output/dragon-ball-super-goku-ultra-instinct/audio-streams.json
-          ffmpeg -v error -nostdin -y -i /tmp/ali-intake-original.mp4 -map 0:a:0 -vn -ac 1 -ar 16000 -c:a pcm_s16le /tmp/ali-intake-audio.wav
+          ffprobe -v error -select_streams s -show_streams -of json /tmp/ali-intake-original.mp4 > intake-output/dragon-ball-super-goku-ultra-instinct/subtitle-streams.json
+      - name: Diagnose both stereo channels before attempting ASR
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import array, json, math, pathlib, shutil, subprocess, sys, wave
+          source="/tmp/ali-intake-original.mp4"
+          root=pathlib.Path("intake-output/dragon-ball-super-goku-ultra-instinct")
+          stats={}
+          for label,filter_expr in (("mix",None),("left","pan=mono|c0=c0"),("right","pan=mono|c0=c1")):
+              dest=f"/tmp/ali-audio-{label}.wav"
+              cmd=["ffmpeg","-v","error","-nostdin","-y","-i",source,"-map","0:a:0","-vn"]
+              if filter_expr: cmd+=["-af",filter_expr]
+              subprocess.run(cmd+["-ac","1","-ar","16000","-c:a","pcm_s16le",dest],check=True)
+              with wave.open(dest,"rb") as wav:
+                  samples=array.array("h",wav.readframes(wav.getnframes()))
+              if sys.byteorder!="little": samples.byteswap()
+              stats[label]={"samples":len(samples),"nonzeroSamples":sum(x!=0 for x in samples),"peak":max((abs(x) for x in samples),default=0)/32768,"rms":math.sqrt(sum(x*x for x in samples)/max(1,len(samples)))/32768}
+          print(json.dumps(stats,indent=2),flush=True)
+          (root/"audio-channel-diagnostics.json").write_text(json.dumps(stats,indent=2))
+          valid=[k for k,v in stats.items() if v["rms"]>=0.0001 and v["peak"]>=0.001]
+          if not valid:
+              raise SystemExit("No usable signal in either stereo channel or mono mix. Replacement source with audible dialogue required. Do not publish a silent lesson.")
+          chosen="mix" if "mix" in valid else max(valid,key=lambda k:stats[k]["rms"])
+          shutil.copyfile(f"/tmp/ali-audio-{chosen}.wav","/tmp/ali-intake-audio.wav")
+          print("Audio selected:",chosen,flush=True)
+          if chosen!="mix":
+              # Preserve the encoded picture and restore the usable source channel.
+              target=root/"video.mp4"
+              temp=root/"video-recovered.mp4"
+              subprocess.run(["ffmpeg","-v","error","-nostdin","-y","-i",str(target),"-i",source,"-map","0:v:0","-map","1:a:0","-af",f"pan=mono|c0=c{0 if chosen=='left' else 1}","-c:v","copy","-c:a","aac","-b:a","128k","-ar","48000","-ac","2","-movflags","+faststart",str(temp)],check=True)
+              assert temp.stat().st_size<90*1048576
+              temp.replace(target)
+          PY
+      - name: Install speech recognition only if source audio is usable
+        run: |
+          python -m pip install --no-cache-dir 'gdown>=5,<6' 'faster-whisper>=1.1,<2' 'transformers>=4.44,<5' 'sentencepiece>=0.2,<1'
+          python -m pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu 'torch>=2.6,<3'
       - name: Recover timed subtitles with conservative fallback recognition
         run: python scripts/recover-dragon-ball-intake-v11.py dragon-ball-super-goku-ultra-instinct
       - name: Save recovery output for review
