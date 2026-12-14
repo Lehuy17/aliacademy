@@ -68,3 +68,7 @@ Khi thêm một phim mới, giữ nguyên **toàn bộ** cấu trúc trang `movi
 - **Quy chuẩn bắt buộc, cập nhật và nghiệm thu:** [ALI_MOVIE_STANDARD.md](./ALI_MOVIE_STANDARD.md).
 
 **Lưu ý bản quyền:** Với phim điện ảnh thương mại, ALI cần có quyền sử dụng nội dung phù hợp.
+
+## Bắt buộc cho phim mới — ALI-CINEMA-STD-01 v1.1 (14/12/2026)
+
+Áp dụng [mục 13 của quy chuẩn chính thức](./ALI_MOVIE_STANDARD.md) trước khi xuất bản. Phụ đề tự động chỉ là nháp: rà soát 100% cue theo ngữ cảnh, đối chiếu âm thanh, xử lý mọi đoạn nghi vấn, ghi metadata `translationReview` và QA thực tế. Chỉ đăng xem trước khi quản trị viên yêu cầu rõ ràng và đã hoàn thành cổng kiểm duyệt ngữ cảnh. Không dùng hướng dẫn Drive dự phòng phía trên làm quy trình đăng phim mới. Các bước cũ trái với quy chuẩn chính thức được thay thế bởi quy chuẩn 1.1.
