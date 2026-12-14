@@ -43,6 +43,16 @@ jobs:
           github-token: ${{ github.token }}
           name: ali-draft-gratitude-multilingual-recovery
           path: /tmp/ali-stage/believe-in-the-value-of-gratitude
+      - name: Install and verify required FFprobe media validator
+        run: |
+          set -euo pipefail
+          if ! command -v ffprobe >/dev/null 2>&1; then
+            sudo apt-get update -qq
+            sudo DEBIAN_FRONTEND=noninteractive apt-get install -y ffmpeg
+          fi
+          command -v ffprobe
+          ffprobe -version
+          node --version
       - name: Publish four previews after technical validation
         run: |
           set -euo pipefail
