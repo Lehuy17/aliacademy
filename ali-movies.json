@@ -1,5 +1,5 @@
 {
-  "version": 49,
+  "version": 50,
   "movies": [
     {
       "id": "spiderman-nwh-2021-doing-this-long-time",
@@ -955,6 +955,35 @@
       },
       "qa": {
         "stage": "public_preview_pending_editorial_review",
+        "rightsConfirmed": false,
+        "englishReviewed": false,
+        "vietnameseReviewed": false,
+        "timingsReviewed": false,
+        "desktopMobileTested": false,
+        "approvedAt": "",
+        "videoTechnicalChecked": true
+      }
+    },
+    {
+      "id": "violet-evergarden-anns-letters",
+      "title": "Ann's Letters | Violet Evergarden",
+      "category": "PHIM SONG NGỮ · VIOLET EVERGARDEN",
+      "description": "Câu chuyện những lá thư Ann nhận được qua nhiều năm trong Violet Evergarden. Bản xem trước đang chờ hoàn thiện phụ đề Anh–Việt.",
+      "duration": "02:44",
+      "durationSeconds": 163.654,
+      "driveId": "1ItsUz_HfbxHQeu0yE3ycMP2CrGCoF9am",
+      "poster": "https://drive.google.com/thumbnail?id=1ItsUz_HfbxHQeu0yE3ycMP2CrGCoF9am&sz=w1280",
+      "source": {
+        "type": "drive"
+      },
+      "subtitleStatus": "pending_bilingual_transcription",
+      "presentation": {
+        "hideSourceLink": true,
+        "background": "film-blur",
+        "layout": "video-left-captions-right"
+      },
+      "qa": {
+        "stage": "video_preview_pending_subtitles_and_review",
         "rightsConfirmed": false,
         "englishReviewed": false,
         "vietnameseReviewed": false,
