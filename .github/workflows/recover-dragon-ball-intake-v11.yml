@@ -1,0 +1,98 @@
+name: ALI v1.1 - Recover Dragon Ball Super subtitles
+on:
+  push:
+    paths:
+      - '.github/workflows/recover-dragon-ball-intake-v11.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: ali-dragon-ball-ultra-instinct-recovery
+  cancel-in-progress: false
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          name: ali-draft-dragon-ball-super-goku-ultra-instinct
+          run-id: 49237434863
+          github-token: ${{ github.token }}
+          path: intake-output/dragon-ball-super-goku-ultra-instinct
+      - name: Install tools and verify FFprobe
+        run: |
+          set -euo pipefail
+          python -m pip install --no-cache-dir 'gdown>=5,<6' 'faster-whisper>=1.1,<2' 'transformers>=4.44,<5' 'sentencepiece>=0.2,<1'
+          python -m pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu 'torch>=2.6,<3'
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y ffmpeg
+          fi
+          ffprobe -version
+      - name: Retrieve original source and inspect audio tracks
+        run: |
+          set -euo pipefail
+          for attempt in 1 2 3; do
+            if gdown --id 1jD4LmOFEvP4PttFShTdeKXyAcNPmCOsO --output /tmp/ali-intake-original.mp4; then break; fi
+            rm -f /tmp/ali-intake-original.mp4
+            sleep 10
+          done
+          test "$(stat -c%s /tmp/ali-intake-original.mp4)" = 381247653
+          echo "efda756741b8142f9f95a62ac440ccba  /tmp/ali-intake-original.mp4" | md5sum -c -
+          ffprobe -v error -select_streams a -show_streams -of json /tmp/ali-intake-original.mp4 | tee intake-output/dragon-ball-super-goku-ultra-instinct/audio-streams.json
+          ffmpeg -v error -nostdin -y -i /tmp/ali-intake-original.mp4 -map 0:a:0 -vn -ac 1 -ar 16000 -c:a pcm_s16le /tmp/ali-intake-audio.wav
+      - name: Recover timed subtitles with conservative fallback recognition
+        run: python scripts/recover-dragon-ball-intake-v11.py dragon-ball-super-goku-ultra-instinct
+      - name: Save recovery output for review
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ali-dragon-ball-recovery
+          path: intake-output/dragon-ball-super-goku-ultra-instinct/
+          retention-days: 7
+          if-no-files-found: error
+      - name: Stage reviewable captions and media on isolated branch
+        if: success()
+        run: |
+          set -euo pipefail
+          branch=review/dragon-ball-super-goku-ultra-instinct-v11
+          if git ls-remote --exit-code --heads origin "$branch" >/dev/null 2>&1; then
+            echo "Review branch exists; preserve editorial work."
+            exit 0
+          fi
+          git switch -c "$branch"
+          python3 - <<'PY'
+          import json,pathlib,shutil
+          slug="dragon-ball-super-goku-ultra-instinct"
+          src=pathlib.Path("intake-output")/slug
+          draft=json.loads((src/"captions.json").read_text(encoding="utf-8"))
+          assert draft["movieId"]==slug and draft["cues"]
+          assert all(c["en"].strip() and c["vi"].strip() and 0<=c["start"]<c["end"]<=draft["duration"]+1 for c in draft["cues"])
+          media=pathlib.Path("media")/slug
+          media.mkdir(parents=True,exist_ok=True)
+          for file in ("video.mp4","poster.jpg"):
+              shutil.copy2(src/file,media/file)
+          shutil.copy2(src/"captions.json",pathlib.Path("captions")/(slug+".json"))
+          intake=pathlib.Path("movie-intake")/slug
+          intake.mkdir(parents=True,exist_ok=True)
+          for file in ("source-transcript.json","poster-selection.json"):
+              if (src/file).exists(): shutil.copy2(src/file,intake/file)
+          duration=draft["duration"]
+          secs=int(duration+0.5)
+          entry={"id":slug,"title":"Dragon Ball Super – Goku Becomes Ultra Instinct","category":"PHIM SONG NGỮ · DRAGON BALL SUPER","description":"Goku đạt trạng thái Bản Năng Vô Cực.","duration":f"{secs//60:02d}:{secs%60:02d}","durationSeconds":duration,"poster":f"./media/{slug}/poster.jpg","source":{"type":"url","url":f"./media/{slug}/video.mp4"},"captions":f"./captions/{slug}.json","subtitleStatus":"machine_transcript_bilingual_unreviewed","sourceLanguage":draft.get("sourceLanguage"),"englishMode":draft.get("englishMode"),"presentation":{"hideSourceLink":True,"background":"film-blur","layout":"video-left-captions-right"},"qa":{"stage":"pending_human_review","rightsConfirmed":False,"englishReviewed":False,"vietnameseReviewed":False,"timingsReviewed":False,"desktopMobileTested":False,"approvedAt":"","videoTechnicalChecked":False,"publicPreviewExplicitlyApproved":False}}
+          (intake/"catalog-entry.json").write_text(json.dumps(entry,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+          print(f"Staged {len(draft['cues'])} cues. No public catalog modification.")
+          PY
+          git config user.name 'ALI Academy Website Bot'
+          git config user.email 'ali-website-bot@users.noreply.github.com'
+          git add media/dragon-ball-super-goku-ultra-instinct captions/dragon-ball-super-goku-ultra-instinct.json movie-intake/dragon-ball-super-goku-ultra-instinct
+          git commit -m "Stage Dragon Ball Super media and captions for v1.1 review"
+          git push origin HEAD:"$branch"
