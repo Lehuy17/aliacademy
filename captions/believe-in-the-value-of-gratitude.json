@@ -1,0 +1,246 @@
+{
+  "movieId": "believe-in-the-value-of-gratitude",
+  "duration": 383.919,
+  "status": "machine_transcript_bilingual_unreviewed",
+  "sourceLanguage": "th",
+  "englishMode": "translated_from_source_audio",
+  "source": "Whisper medium source transcription and, for non-English audio, English speech translation; Marian EN-VI draft. Source-language transcript retained separately. Full contextual and source-audio review required.",
+  "translationReview": {
+    "stage": "draft",
+    "checkedCueCount": 0,
+    "audioVerified": false,
+    "unresolvedCueNumbers": [],
+    "reviewedBy": "",
+    "reviewedAt": ""
+  },
+  "cues": [
+    {
+      "start": 8.82,
+      "end": 10.82,
+      "en": "Don't you go to school?",
+      "vi": "Con không đi học sao?"
+    },
+    {
+      "start": 26.03,
+      "end": 29.44,
+      "en": "Suthee, what's wrong with the next grade?",
+      "vi": "Suthee, lớp tiếp theo thì sao?"
+    },
+    {
+      "start": 35.34,
+      "end": 36.34,
+      "en": "I'm sorry.",
+      "vi": "Tôi xin lỗi."
+    },
+    {
+      "start": 36.34,
+      "end": 39.9,
+      "en": "School is not a home.",
+      "vi": "Trường học không phải là nhà."
+    },
+    {
+      "start": 40.9,
+      "end": 41.9,
+      "en": "That's right.",
+      "vi": "Đúng vậy."
+    },
+    {
+      "start": 41.9,
+      "end": 43.9,
+      "en": "Where do you want to concentrate to study?",
+      "vi": "Anh muốn tập trung học ở đâu?"
+    },
+    {
+      "start": 44.9,
+      "end": 47.9,
+      "en": "I heard from my son that sometimes you have to give him a bath.",
+      "vi": "Tôi nghe con trai tôi nói rằng đôi khi cô phải tắm cho nó."
+    },
+    {
+      "start": 50.22,
+      "end": 53.22,
+      "en": "You bring me here every day like this. I feel sorry for you.",
+      "vi": "Anh đưa em tới đây mỗi ngày như thế này, em thấy tiếc cho anh."
+    },
+    {
+      "start": 54.22,
+      "end": 57.22,
+      "en": "Actually, it's better to find someone to take care of you.",
+      "vi": "Thật ra, tìm ai đó để chăm sóc cho anh thì tốt hơn."
+    },
+    {
+      "start": 58.22,
+      "end": 60.22,
+      "en": "I'm thinking of taking my son to another school.",
+      "vi": "Tôi đang nghĩ đến việc đưa con trai tôi đi học trường khác."
+    },
+    {
+      "start": 61.22,
+      "end": 62.22,
+      "en": "Hello, my son.",
+      "vi": "Chào con trai."
+    },
+    {
+      "start": 68.08,
+      "end": 70.08,
+      "en": "Teacher Pajak, can I talk to you?",
+      "vi": "Cô Pajak, tôi nói chuyện với cô được không?"
+    },
+    {
+      "start": 71.08,
+      "end": 72.08,
+      "en": "Yes.",
+      "vi": "Phải."
+    },
+    {
+      "start": 79.73,
+      "end": 81.73,
+      "en": "Teacher, I have to go now.",
+      "vi": "Phu tử, con phải đi rồi."
+    },
+    {
+      "start": 81.73,
+      "end": 82.73,
+      "en": "Yes, goodbye.",
+      "vi": "Vâng, tạm biệt."
+    },
+    {
+      "start": 82.73,
+      "end": 91.38,
+      "en": "You talk a lot. I think you should think about this seriously.",
+      "vi": "Tôi nghĩ anh nên suy nghĩ nghiêm túc về chuyện này."
+    },
+    {
+      "start": 92.38,
+      "end": 95.26,
+      "en": "Yes.",
+      "vi": "Phải."
+    },
+    {
+      "start": 95.26,
+      "end": 97.26,
+      "en": "I'm happy to find someone to take care of your mother.",
+      "vi": "Tôi rất vui khi tìm được người chăm sóc cho mẹ cô."
+    },
+    {
+      "start": 98.26,
+      "end": 99.26,
+      "en": "Thank you, Director.",
+      "vi": "Cảm ơn, Giám đốc."
+    },
+    {
+      "start": 99.26,
+      "end": 102.26,
+      "en": "But my mother, I can't let anyone else take care of her.",
+      "vi": "Nhưng mẹ tôi, tôi không thể để ai chăm sóc bà ấy."
+    },
+    {
+      "start": 104.26,
+      "end": 112.1,
+      "en": "I think you should take care of her for a while.",
+      "vi": "Tôi nghĩ anh nên chăm sóc cô ấy một thời gian."
+    },
+    {
+      "start": 116.53,
+      "end": 167.35,
+      "en": "Mom.",
+      "vi": "Mẹ."
+    },
+    {
+      "start": 167.35,
+      "end": 170.35,
+      "en": "When I grow up, I will drive for you to sit.",
+      "vi": "Khi tôi lớn lên, tôi sẽ lái xe đến chỗ anh ngồi."
+    },
+    {
+      "start": 171.35,
+      "end": 172.35,
+      "en": "What's wrong?",
+      "vi": "Có chuyện gì vậy?"
+    },
+    {
+      "start": 203.75,
+      "end": 208.75,
+      "en": "The reason why I received this certificate today is because many students have come to school.",
+      "vi": "Lý do tại sao tôi nhận được giấy chứng nhận này ngày hôm nay là bởi vì nhiều học sinh đã đến trường."
+    },
+    {
+      "start": 210.75,
+      "end": 211.75,
+      "en": "That's about Teacher Pajak.",
+      "vi": "Đó là về cô Pajak."
+    },
+    {
+      "start": 211.75,
+      "end": 225.98,
+      "en": "Teacher Pajak's mother has a severe brain disease.",
+      "vi": "Mẹ của cô Pajak bị một căn bệnh não nặng."
+    },
+    {
+      "start": 226.98,
+      "end": 231.54,
+      "en": "And the fact that she brought her mother to school,",
+      "vi": "Và sự thật là cô ấy đã đưa mẹ đến trường,"
+    },
+    {
+      "start": 232.54,
+      "end": 234.54,
+      "en": "she may make many people uncomfortable.",
+      "vi": "Cô ấy có thể làm nhiều người khó chịu."
+    },
+    {
+      "start": 235.54,
+      "end": 247.5,
+      "en": "Teacher Pajak told me that you have a mother and your mother has only you.",
+      "vi": "Cô Pajak nói với tôi rằng cô có một người mẹ và mẹ cô chỉ có cô."
+    },
+    {
+      "start": 248.5,
+      "end": 257.5,
+      "en": "In the past, many schools wanted Teacher Pajak to teach,",
+      "vi": "Trong quá khứ, rất nhiều trường học muốn cô Pajak dạy,"
+    },
+    {
+      "start": 260.26,
+      "end": 263.73,
+      "en": "but he refused because he wanted to be close to his mother.",
+      "vi": "Nhưng anh từ chối vì muốn gần gũi với mẹ."
+    },
+    {
+      "start": 264.73,
+      "end": 268.62,
+      "en": "Teacher Pajak often said that",
+      "vi": "Phu tử Pajak thường nói rằng"
+    },
+    {
+      "start": 268.62,
+      "end": 272.93,
+      "en": "the mother is the one who gives life.",
+      "vi": "Người mẹ là người ban sự sống."
+    },
+    {
+      "start": 284.62,
+      "end": 288.62,
+      "en": "All right, we all have the right to protect the people we love.",
+      "vi": "Được rồi, tất cả chúng ta đều có quyền bảo vệ những người mình yêu quý."
+    },
+    {
+      "start": 289.62,
+      "end": 294.95,
+      "en": "If anyone in this room sees that Teacher Pajak",
+      "vi": "Nếu ai đó trong phòng này thấy rằng cô Pajak"
+    },
+    {
+      "start": 296.95,
+      "end": 304.92,
+      "en": "is not suitable for being a teacher here, please let him go to school.",
+      "vi": "không thích hợp để làm một giáo viên ở đây, xin vui lòng cho anh ta đi học."
+    },
+    {
+      "start": 334.02,
+      "end": 335.02,
+      "en": "Not going to school?",
+      "vi": "Không đi học à?"
+    }
+  ]
+}

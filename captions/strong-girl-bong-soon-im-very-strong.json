@@ -1,0 +1,1054 @@
+{
+  "movieId": "strong-girl-bong-soon-im-very-strong",
+  "duration": 598.913,
+  "status": "machine_transcript_bilingual_unreviewed",
+  "source": "Machine draft from source audio using Whisper medium and Marian EN-VI; requires full contextual and source-audio review.",
+  "translationReview": {
+    "stage": "draft",
+    "checkedCueCount": 0,
+    "audioVerified": false,
+    "unresolvedCueNumbers": [],
+    "reviewedBy": "",
+    "reviewedAt": ""
+  },
+  "cues": [
+    {
+      "start": 12.3,
+      "end": 15.0,
+      "en": "Okay, I got it. I didn't get the job.",
+      "vi": "Được rồi, tôi nhận được rồi, tôi không nhận được việc."
+    },
+    {
+      "start": 15.0,
+      "end": 34.89,
+      "en": "I'm so sick of writing cover letters.",
+      "vi": "Tôi chán viết thư rồi."
+    },
+    {
+      "start": 34.89,
+      "end": 37.69,
+      "en": "My name is Do Bong Soon.",
+      "vi": "Tên tôi là Do Bong Soon."
+    },
+    {
+      "start": 37.69,
+      "end": 40.49,
+      "en": "I live in Do Bong Dong, Do Bong Gu.",
+      "vi": "Tôi sống ở Do Bong Dong, Do Bong Gu."
+    },
+    {
+      "start": 40.49,
+      "end": 43.8,
+      "en": "Let me introduce myself.",
+      "vi": "Để tôi tự giới thiệu."
+    },
+    {
+      "start": 43.8,
+      "end": 49.0,
+      "en": "I'm a little... no, very... special.",
+      "vi": "Tôi hơi... không, rất... đặc biệt."
+    },
+    {
+      "start": 49.0,
+      "end": 50.1,
+      "en": "No?",
+      "vi": "Không à?"
+    },
+    {
+      "start": 50.1,
+      "end": 55.72,
+      "en": "I have a secret.",
+      "vi": "Tôi có một bí mật."
+    },
+    {
+      "start": 55.72,
+      "end": 58.32,
+      "en": "I'm not like others.",
+      "vi": "Tôi không giống những người khác."
+    },
+    {
+      "start": 58.32,
+      "end": 60.42,
+      "en": "I'm very strong.",
+      "vi": "Tôi rất mạnh mẽ."
+    },
+    {
+      "start": 60.42,
+      "end": 63.42,
+      "en": "Extremely strong!",
+      "vi": "Cực kỳ mạnh!"
+    },
+    {
+      "start": 65.22,
+      "end": 68.52,
+      "en": "The progenitor of this gene carried rocks during the siege of Hangzhou.",
+      "vi": "Tổ tiên của gen này đã mang theo đá trong suốt cuộc vây hãm Hàng Châu."
+    },
+    {
+      "start": 68.52,
+      "end": 72.72,
+      "en": "She killed more enemies throwing stones than the number of stones she carried.",
+      "vi": "Cô ta giết nhiều kẻ thù ném đá hơn số viên đá mà cô ta mang theo."
+    },
+    {
+      "start": 72.72,
+      "end": 77.11,
+      "en": "She's my ancestor, Park Ge Bu.",
+      "vi": "Cô ấy là tổ tiên của tôi, Park Ge Bu."
+    },
+    {
+      "start": 77.11,
+      "end": 80.01,
+      "en": "And this power passed down from the mother...",
+      "vi": "Và sức mạnh này được truyền từ người mẹ..."
+    },
+    {
+      "start": 80.01,
+      "end": 84.51,
+      "en": "has a very huge... secret.",
+      "vi": "có một bí mật rất lớn."
+    },
+    {
+      "start": 84.51,
+      "end": 87.21,
+      "en": "1862, during Jinju's peasant rebellion,",
+      "vi": "182, trong cuộc nổi loạn nông dân của Jinju,"
+    },
+    {
+      "start": 87.21,
+      "end": 91.61,
+      "en": "my ancestor Ga Okbang used her special powers to fight for the royal forces,",
+      "vi": "Tổ tiên tôi, Ga Okbang đã sử dụng sức mạnh đặc biệt của mình để chiến đấu cho quân đội hoàng gia,"
+    },
+    {
+      "start": 91.61,
+      "end": 93.31,
+      "en": "killing innocent people.",
+      "vi": "Giết những người vô tội."
+    },
+    {
+      "start": 93.31,
+      "end": 95.71,
+      "en": "Because she used her power to fulfill her greed,",
+      "vi": "Bởi vì cô ta sử dụng sức mạnh của mình để thỏa mãn lòng tham của mình,"
+    },
+    {
+      "start": 95.71,
+      "end": 97.61,
+      "en": "she lost her strength overnight,",
+      "vi": "Cô ấy mất sức qua đêm,"
+    },
+    {
+      "start": 97.61,
+      "end": 101.61,
+      "en": "and spent her latter days alone suffering from leprosy.",
+      "vi": "và dành những ngày sau cùng của mình bị bệnh phong."
+    },
+    {
+      "start": 101.61,
+      "end": 106.21,
+      "en": "Since then, my maternal ancestors learned that if they used this strength unjustly,",
+      "vi": "Kể từ đó, tổ tiên của tôi nhận ra rằng nếu họ sử dụng sức mạnh này một cách bất công,"
+    },
+    {
+      "start": 106.21,
+      "end": 108.21,
+      "en": "they'll have to pay a price.",
+      "vi": "Họ sẽ phải trả giá."
+    },
+    {
+      "start": 108.21,
+      "end": 111.51,
+      "en": "This became a jinx, almost like black magic.",
+      "vi": "Điều này trở thành một sự xui xẻo, gần giống như ma thuật đen tối."
+    },
+    {
+      "start": 111.51,
+      "end": 115.18,
+      "en": "But...",
+      "vi": "Nhưng..."
+    },
+    {
+      "start": 115.18,
+      "end": 118.58,
+      "en": "my mother, Huang Jin Yi, chose to ignore this jinx,",
+      "vi": "Mẹ tôi, Huang Jin Yi, đã chọn cách bỏ qua sự xui xẻo này,"
+    },
+    {
+      "start": 118.58,
+      "end": 131.9,
+      "en": "and her undue desire and madness eventually became a problem.",
+      "vi": "và sự ham muốn thái quá và sự điên rồ của cô cuối cùng đã trở thành một vấn đề."
+    },
+    {
+      "start": 131.9,
+      "end": 136.5,
+      "en": "Everything was fine at first when she used her strength to boost national prestige.",
+      "vi": "Lúc đầu, mọi việc đều tốt đẹp khi chị dùng sức mạnh của mình để nâng cao uy tín quốc gia."
+    },
+    {
+      "start": 137.5,
+      "end": 139.6,
+      "en": "It's always been so difficult.",
+      "vi": "Lúc nào cũng khó khăn."
+    },
+    {
+      "start": 139.6,
+      "end": 145.07,
+      "en": "Hiding my strength in public.",
+      "vi": "Che giấu sức mạnh của tôi ở nơi công cộng."
+    },
+    {
+      "start": 145.07,
+      "end": 148.87,
+      "en": "The me that has to overlook that kind of horrible situation.",
+      "vi": "Tôi phải bỏ qua tình huống khủng khiếp đó."
+    },
+    {
+      "start": 148.87,
+      "end": 152.87,
+      "en": "And the other me have been struggling for 27 years.",
+      "vi": "Và tôi còn lại đã phải vật lộn 27 năm nay."
+    },
+    {
+      "start": 152.87,
+      "end": 156.27,
+      "en": "It's cowardly, but I've restrained myself whenever I could.",
+      "vi": "Thật hèn nhát, nhưng tôi đã kiềm chế bản thân bất cứ khi nào có thể."
+    },
+    {
+      "start": 156.27,
+      "end": 160.17,
+      "en": "This stop is Dobong Station, Dobong Station.",
+      "vi": "Trạm dừng ở ga Dobong, ga Dobong."
+    },
+    {
+      "start": 160.17,
+      "end": 162.07,
+      "en": "The doors are on your left.",
+      "vi": "Cánh cửa ở bên trái anh."
+    },
+    {
+      "start": 162.07,
+      "end": 164.57,
+      "en": "The doors are opening.",
+      "vi": "Cửa đang mở."
+    },
+    {
+      "start": 164.57,
+      "end": 167.57,
+      "en": "All my life, I had to hide my superhuman strength,",
+      "vi": "Suốt cuộc đời, tôi phải che dấu sức mạnh siêu phàm của mình,"
+    },
+    {
+      "start": 167.67,
+      "end": 177.63,
+      "en": "so I don't make a spectacle of myself.",
+      "vi": "Để tôi không làm trò cười cho chính mình."
+    },
+    {
+      "start": 177.63,
+      "end": 182.52,
+      "en": "What do you think you're doing?",
+      "vi": "Anh nghĩ anh đang làm gì vậy?"
+    },
+    {
+      "start": 182.52,
+      "end": 183.42,
+      "en": "Oh no, my phone!",
+      "vi": "Ôi không, điện thoại của tôi!"
+    },
+    {
+      "start": 183.42,
+      "end": 189.29,
+      "en": "I was generous and gave you a chance, and you didn't take it, old man!",
+      "vi": "Tôi đã rất hào phóng và cho ông một cơ hội, và ông đã không lấy nó, ông già!"
+    },
+    {
+      "start": 189.29,
+      "end": 191.29,
+      "en": "What's all that groaning, eh?",
+      "vi": "Tiếng rên rỉ đó là gì vậy?"
+    },
+    {
+      "start": 191.29,
+      "end": 193.49,
+      "en": "Huh?",
+      "vi": "Hả?"
+    },
+    {
+      "start": 193.49,
+      "end": 198.21,
+      "en": "What are you gonna do, huh?",
+      "vi": "Mày định làm gì hả?"
+    },
+    {
+      "start": 198.21,
+      "end": 200.11,
+      "en": "Come here, come on!",
+      "vi": "Lại đây, lại đây!"
+    },
+    {
+      "start": 200.11,
+      "end": 214.62,
+      "en": "I haven't got all day, come on!",
+      "vi": "Tôi không có cả ngày đâu, thôi nào!"
+    },
+    {
+      "start": 214.62,
+      "end": 216.42,
+      "en": "Yes, hello?",
+      "vi": "Vâng, xin chào?"
+    },
+    {
+      "start": 216.42,
+      "end": 218.52,
+      "en": "Hi, uh, I'd like to make a report.",
+      "vi": "Xin chào, tôi muốn làm một bản báo cáo."
+    },
+    {
+      "start": 218.52,
+      "end": 221.92,
+      "en": "So this is Dobong Dong at...",
+      "vi": "Vậy đây là Dobong Dong ở..."
+    },
+    {
+      "start": 221.92,
+      "end": 223.22,
+      "en": "What are you doing?",
+      "vi": "Anh đang làm gì vậy?"
+    },
+    {
+      "start": 223.22,
+      "end": 225.72,
+      "en": "Give that back!",
+      "vi": "Trả lại đây!"
+    },
+    {
+      "start": 225.72,
+      "end": 229.32,
+      "en": "You women always post photos of food.",
+      "vi": "Phụ nữ các bạn luôn đăng ảnh thức ăn."
+    },
+    {
+      "start": 229.32,
+      "end": 231.73,
+      "en": "Oh?",
+      "vi": "Oh?"
+    },
+    {
+      "start": 231.73,
+      "end": 232.53,
+      "en": "Your boyfriend?",
+      "vi": "Bạn trai cô?"
+    },
+    {
+      "start": 232.53,
+      "end": 234.53,
+      "en": "Why are you looking through my photos?",
+      "vi": "Sao anh lại xem qua ảnh của tôi?"
+    },
+    {
+      "start": 234.53,
+      "end": 235.33,
+      "en": "Give it back!",
+      "vi": "Trả lại đây!"
+    },
+    {
+      "start": 235.33,
+      "end": 237.63,
+      "en": "You think you can tell me what to do?",
+      "vi": "Anh nghĩ anh có thể bảo tôi phải làm gì?"
+    },
+    {
+      "start": 237.63,
+      "end": 240.23,
+      "en": "You call the police, you're looking for trouble.",
+      "vi": "Anh gọi cảnh sát, anh đang tìm kiếm rắc rối."
+    },
+    {
+      "start": 240.23,
+      "end": 243.83,
+      "en": "So you think you're some kind of good, honest citizen, huh?",
+      "vi": "Vậy anh nghĩ anh là một công dân tốt, lương thiện hả?"
+    },
+    {
+      "start": 243.83,
+      "end": 246.43,
+      "en": "Well, then I'm a good, honest thug.",
+      "vi": "Vậy thì tôi là một tên côn đồ tốt, trung thực."
+    },
+    {
+      "start": 246.43,
+      "end": 251.13,
+      "en": "But you people were harassing and assaulting a weak old man there.",
+      "vi": "Nhưng các người đã quấy rối và tấn công một lão già yếu đuối ở đó."
+    },
+    {
+      "start": 251.13,
+      "end": 253.13,
+      "en": "Got a problem?",
+      "vi": "Có vấn đề gì à?"
+    },
+    {
+      "start": 253.13,
+      "end": 257.33,
+      "en": "It's not like we were beating you up, huh, eh?",
+      "vi": "Đâu phải bọn tao đã đánh mày, hả?"
+    },
+    {
+      "start": 257.33,
+      "end": 261.43,
+      "en": "Uh, this boyfriend of yours looks like trouble.",
+      "vi": "Bạn trai của cô có vẻ như gặp rắc rối."
+    },
+    {
+      "start": 261.43,
+      "end": 261.83,
+      "en": "Leave.",
+      "vi": "Đi đi."
+    },
+    {
+      "start": 261.83,
+      "end": 274.07,
+      "en": "No! Phone!",
+      "vi": "Không, điện thoại!"
+    },
+    {
+      "start": 274.07,
+      "end": 275.67,
+      "en": "Hey!",
+      "vi": "Này!"
+    },
+    {
+      "start": 275.67,
+      "end": 279.79,
+      "en": "Pay for this!",
+      "vi": "Trả tiền đi!"
+    },
+    {
+      "start": 279.79,
+      "end": 282.89,
+      "en": "You gotta be kidding me.",
+      "vi": "Đùa tôi chắc."
+    },
+    {
+      "start": 282.89,
+      "end": 285.79,
+      "en": "I'm on a three-year contract for this phone, you know.",
+      "vi": "Tôi đã ký hợp đồng 3 năm cho chiếc điện thoại này."
+    },
+    {
+      "start": 285.79,
+      "end": 287.89,
+      "en": "And I only used it for five months.",
+      "vi": "Và tôi chỉ dùng nó trong 5 tháng."
+    },
+    {
+      "start": 287.89,
+      "end": 292.23,
+      "en": "Please, I'll ask you one last time.",
+      "vi": "Làm ơn, tôi sẽ hỏi anh một lần cuối."
+    },
+    {
+      "start": 292.23,
+      "end": 293.83,
+      "en": "Pay for this.",
+      "vi": "Trả tiền đi."
+    },
+    {
+      "start": 293.83,
+      "end": 298.23,
+      "en": "Women these days have no fear about anything, huh?",
+      "vi": "Phụ nữ ngày nay không sợ gì hết, hả?"
+    },
+    {
+      "start": 298.23,
+      "end": 301.13,
+      "en": "I could rip you to pieces and hang you up like laundry.",
+      "vi": "Tôi có thể xé cậu ra thành từng mảnh và treo cậu lên như giặt ủi."
+    },
+    {
+      "start": 301.13,
+      "end": 311.45,
+      "en": "How's that, eh?",
+      "vi": "Thế nào hả?"
+    },
+    {
+      "start": 311.45,
+      "end": 312.45,
+      "en": "You tiny peanut.",
+      "vi": "Đồ bé nhỏ."
+    },
+    {
+      "start": 312.45,
+      "end": 313.75,
+      "en": "What the?",
+      "vi": "Cái quái gì vậy?"
+    },
+    {
+      "start": 313.75,
+      "end": 320.62,
+      "en": "I could knock you out with a single punch.",
+      "vi": "Tôi có thể hạ gục anh chỉ với một cú đấm."
+    },
+    {
+      "start": 320.62,
+      "end": 322.42,
+      "en": "Hello?",
+      "vi": "Xin chào?"
+    },
+    {
+      "start": 322.42,
+      "end": 325.82,
+      "en": "I'm at a redevelopment area in Dobong.",
+      "vi": "Tôi đang ở khu vực tái phát triển ở Dobong."
+    },
+    {
+      "start": 325.82,
+      "end": 328.12,
+      "en": "I think we'll need the patrol and the police squad.",
+      "vi": "Tôi nghĩ chúng ta sẽ cần đội tuần tra và đội cảnh sát."
+    },
+    {
+      "start": 328.12,
+      "end": 329.92,
+      "en": "A lot of people here.",
+      "vi": "Rất nhiều người ở đây."
+    },
+    {
+      "start": 329.92,
+      "end": 333.92,
+      "en": "There are two thugs here threatening a woman and an old man.",
+      "vi": "Có hai tên côn đồ ở đây đe dọa một phụ nữ và một ông già."
+    },
+    {
+      "start": 333.92,
+      "end": 336.72,
+      "en": "I might lose my strength forever.",
+      "vi": "Tôi có thể mất sức mạnh mãi mãi."
+    },
+    {
+      "start": 336.72,
+      "end": 339.32,
+      "en": "And even get smallpox all over my body.",
+      "vi": "Và thậm chí còn bị đậu mùa khắp người tôi."
+    },
+    {
+      "start": 339.32,
+      "end": 345.93,
+      "en": "But today, I will not tolerate this thug.",
+      "vi": "Nhưng hôm nay, tôi sẽ không tha thứ cho tên côn đồ này."
+    },
+    {
+      "start": 345.93,
+      "end": 349.33,
+      "en": "What do you policemen even do?",
+      "vi": "Cảnh sát các người làm gì?"
+    },
+    {
+      "start": 349.33,
+      "end": 381.8,
+      "en": "Boss, what the?",
+      "vi": "Ông chủ, cái gì vậy?"
+    },
+    {
+      "start": 381.8,
+      "end": 382.5,
+      "en": "Whoa.",
+      "vi": "Whoa."
+    },
+    {
+      "start": 382.5,
+      "end": 383.1,
+      "en": "What?",
+      "vi": "Cái gì?"
+    },
+    {
+      "start": 383.1,
+      "end": 384.4,
+      "en": "What happened?",
+      "vi": "Chuyện gì đã xảy ra?"
+    },
+    {
+      "start": 384.4,
+      "end": 385.6,
+      "en": "Boss, what?",
+      "vi": "Ông chủ, gì cơ?"
+    },
+    {
+      "start": 385.6,
+      "end": 388.5,
+      "en": "Sir, you have to pay for my phone.",
+      "vi": "Thưa ông, ông phải trả tiền điện thoại cho tôi."
+    },
+    {
+      "start": 388.5,
+      "end": 389.5,
+      "en": "Who are you?",
+      "vi": "Anh là ai?"
+    },
+    {
+      "start": 389.5,
+      "end": 390.6,
+      "en": "Oh, don't fight it.",
+      "vi": "Đừng chống cự."
+    },
+    {
+      "start": 390.6,
+      "end": 392.0,
+      "en": "You must have a phone too.",
+      "vi": "Anh cũng phải có điện thoại chứ."
+    },
+    {
+      "start": 392.0,
+      "end": 393.0,
+      "en": "You understand.",
+      "vi": "Anh hiểu mà."
+    },
+    {
+      "start": 393.0,
+      "end": 395.4,
+      "en": "All my contacts are saved on my phone.",
+      "vi": "Tất cả các liên lạc của tôi đều lưu trên điện thoại của tôi."
+    },
+    {
+      "start": 395.4,
+      "end": 396.1,
+      "en": "Come on.",
+      "vi": "Đi nào."
+    },
+    {
+      "start": 396.1,
+      "end": 398.4,
+      "en": "Can you see how inconvenient this is for me?",
+      "vi": "Anh có thấy chuyện này bất tiện thế nào đối với tôi không?"
+    },
+    {
+      "start": 398.4,
+      "end": 399.2,
+      "en": "She's crazy.",
+      "vi": "Cô ta điên rồi."
+    },
+    {
+      "start": 399.2,
+      "end": 401.3,
+      "en": "You crazy little.",
+      "vi": "Đồ điên."
+    },
+    {
+      "start": 401.3,
+      "end": 407.33,
+      "en": "Hey.",
+      "vi": "Này."
+    },
+    {
+      "start": 407.33,
+      "end": 410.14,
+      "en": "Serious?",
+      "vi": "Nghiêm túc chứ?"
+    },
+    {
+      "start": 410.14,
+      "end": 416.04,
+      "en": "I mean, I know it looks, um, a little, uh...",
+      "vi": "Ý tôi là, tôi biết nó trông có vẻ..."
+    },
+    {
+      "start": 416.04,
+      "end": 419.54,
+      "en": "By law, the testimony of kindergartners have no legal force.",
+      "vi": "Theo luật pháp, lời khai của những người tử tế không có quyền lực pháp lý."
+    },
+    {
+      "start": 419.54,
+      "end": 422.84,
+      "en": "And their statement is illogical both legally and from a common-sense viewpoint.",
+      "vi": "Và tuyên bố của họ là phi lý cả về mặt pháp lý lẫn quan điểm thông thường."
+    },
+    {
+      "start": 422.84,
+      "end": 427.62,
+      "en": "But the problem's the old man's testimony.",
+      "vi": "Nhưng vấn đề là lời khai của ông già."
+    },
+    {
+      "start": 427.62,
+      "end": 432.12,
+      "en": "If this is true, this is considered a deliberate and culpable assault by the civil code.",
+      "vi": "Nếu điều này là đúng, đây được coi là một cuộc tấn công có chủ tâm và đáng trách bởi luật dân sự."
+    },
+    {
+      "start": 432.12,
+      "end": 434.12,
+      "en": "You could be punished.",
+      "vi": "Anh có thể bị trừng phạt."
+    },
+    {
+      "start": 434.12,
+      "end": 434.92,
+      "en": "Yes.",
+      "vi": "Phải."
+    },
+    {
+      "start": 434.92,
+      "end": 436.92,
+      "en": "I'm the one who reported and witnessed it.",
+      "vi": "Tôi là người đã báo cáo và chứng kiến điều đó."
+    },
+    {
+      "start": 436.92,
+      "end": 439.02,
+      "en": "And obviously, my testimony's different.",
+      "vi": "Và rõ ràng, lời khai của tôi thì khác."
+    },
+    {
+      "start": 439.02,
+      "end": 441.72,
+      "en": "The bus driver was a part of the incident, and the victim.",
+      "vi": "Người lái xe buýt là một phần của vụ tai nạn, và nạn nhân."
+    },
+    {
+      "start": 441.72,
+      "end": 443.52,
+      "en": "He can't be objective about this.",
+      "vi": "Anh ta không thể khách quan trong chuyện này."
+    },
+    {
+      "start": 443.52,
+      "end": 447.02,
+      "en": "The... situation was...",
+      "vi": "Tình hình..."
+    },
+    {
+      "start": 447.02,
+      "end": 452.08,
+      "en": "It was a... I'd say it was total chaos.",
+      "vi": "Đó là... tôi sẽ nói đó là một sự hỗn loạn hoàn toàn."
+    },
+    {
+      "start": 452.08,
+      "end": 455.88,
+      "en": "Where the universe fell into complete confusion.",
+      "vi": "Nơi vũ trụ rơi vào sự nhầm lẫn hoàn toàn."
+    },
+    {
+      "start": 455.88,
+      "end": 458.18,
+      "en": "False testimony from a witness is not punishable.",
+      "vi": "Lời khai dối trá của một nhân chứng không thể bị trừng phạt."
+    },
+    {
+      "start": 458.18,
+      "end": 461.48,
+      "en": "But if the victim takes civil action, you must appear in court.",
+      "vi": "Nhưng nếu nạn nhân có hành động dân sự, anh phải ra tòa."
+    },
+    {
+      "start": 461.48,
+      "end": 464.18,
+      "en": "Then you'll eventually be charged with perjury.",
+      "vi": "Rồi cuối cùng anh sẽ bị buộc tội khai man."
+    },
+    {
+      "start": 464.18,
+      "end": 467.38,
+      "en": "So tell me how those men got injured like that.",
+      "vi": "Cho tôi biết sao những người này lại bị thương như vậy."
+    },
+    {
+      "start": 467.38,
+      "end": 470.18,
+      "en": "Go on, tell them the truth. Look me in the eyes and say it.",
+      "vi": "Nói thật với họ đi, nhìn thẳng vào mắt tôi và nói đi."
+    },
+    {
+      "start": 470.18,
+      "end": 473.4,
+      "en": "Those guys?",
+      "vi": "Mấy gã đó?"
+    },
+    {
+      "start": 473.4,
+      "end": 474.9,
+      "en": "They fought.",
+      "vi": "Họ đã chiến đấu."
+    },
+    {
+      "start": 474.9,
+      "end": 476.1,
+      "en": "Against each other.",
+      "vi": "Chống lại nhau."
+    },
+    {
+      "start": 476.1,
+      "end": 493.36,
+      "en": "Everyone sit. Sit down.",
+      "vi": "Mọi người ngồi xuống."
+    },
+    {
+      "start": 493.36,
+      "end": 499.17,
+      "en": "Come on in.",
+      "vi": "Vào đi."
+    },
+    {
+      "start": 499.17,
+      "end": 500.27,
+      "en": "The ceiling won't collapse.",
+      "vi": "Trần nhà sẽ không sập."
+    },
+    {
+      "start": 500.27,
+      "end": 500.77,
+      "en": "Have a seat.",
+      "vi": "Ngồi đi."
+    },
+    {
+      "start": 500.77,
+      "end": 503.42,
+      "en": "Thanks.",
+      "vi": "Cảm ơn."
+    },
+    {
+      "start": 503.42,
+      "end": 504.52,
+      "en": "Do you have your resume?",
+      "vi": "Anh có lý lịch không?"
+    },
+    {
+      "start": 504.52,
+      "end": 511.99,
+      "en": "Yes, here.",
+      "vi": "Vâng, đây."
+    },
+    {
+      "start": 511.99,
+      "end": 513.39,
+      "en": "You applied here before?",
+      "vi": "Anh nộp đơn ở đây chưa?"
+    },
+    {
+      "start": 513.39,
+      "end": 515.9,
+      "en": "Yeah.",
+      "vi": "Ừ."
+    },
+    {
+      "start": 515.9,
+      "end": 519.3,
+      "en": "You wanted to get a job here with these qualifications.",
+      "vi": "Anh muốn tìm việc làm ở đây với khả năng này."
+    },
+    {
+      "start": 519.3,
+      "end": 520.1,
+      "en": "Very brave.",
+      "vi": "Rất dũng cảm."
+    },
+    {
+      "start": 520.1,
+      "end": 523.4,
+      "en": "I applied because your company doesn't consider academics age or gender.",
+      "vi": "Tôi nộp đơn vì công ty của anh không cân nhắc tuổi học thuật hay giới tính."
+    },
+    {
+      "start": 523.4,
+      "end": 524.9,
+      "en": "So brave.",
+      "vi": "Thật dũng cảm."
+    },
+    {
+      "start": 524.9,
+      "end": 526.0,
+      "en": "You really are.",
+      "vi": "Thật đấy."
+    },
+    {
+      "start": 526.1,
+      "end": 527.6,
+      "en": "Dobong Soon from Dobongdong.",
+      "vi": "Dobong chẳng bao lâu từ Dobongdong."
+    },
+    {
+      "start": 527.6,
+      "end": 528.3,
+      "en": "Dobonggu.",
+      "vi": "Dobonggu."
+    },
+    {
+      "start": 528.3,
+      "end": 530.8,
+      "en": "Did you move to Dobongdong to match your name?",
+      "vi": "Anh có chuyển tới Dobongdong để trùng tên với anh không?"
+    },
+    {
+      "start": 530.8,
+      "end": 533.0,
+      "en": "Are you saying Bangwhas live in Bangwadong?",
+      "vi": "Ý anh là Bangwhas sống ở Bangwadong?"
+    },
+    {
+      "start": 533.0,
+      "end": 538.02,
+      "en": "And Yonhis live in Yonhidong?",
+      "vi": "Và Yon his sống ở Yonhidong?"
+    },
+    {
+      "start": 538.02,
+      "end": 540.02,
+      "en": "Sorry, I thought it would be funny.",
+      "vi": "Xin lỗi, tôi nghĩ nó sẽ buồn cười."
+    },
+    {
+      "start": 540.02,
+      "end": 540.72,
+      "en": "It's not funny.",
+      "vi": "Không vui đâu."
+    },
+    {
+      "start": 540.72,
+      "end": 542.02,
+      "en": "Okay.",
+      "vi": "Được rồi."
+    },
+    {
+      "start": 542.02,
+      "end": 543.72,
+      "en": "Why did you want to get a job here?",
+      "vi": "Sao anh lại muốn tìm việc ở đây?"
+    },
+    {
+      "start": 543.72,
+      "end": 547.69,
+      "en": "Because it's a good company.",
+      "vi": "Bởi vì đó là một công ty tốt."
+    },
+    {
+      "start": 547.69,
+      "end": 548.49,
+      "en": "You're hired.",
+      "vi": "Anh được thuê."
+    },
+    {
+      "start": 548.49,
+      "end": 550.19,
+      "en": "Great.",
+      "vi": "Tuyệt."
+    },
+    {
+      "start": 550.19,
+      "end": 552.29,
+      "en": "I'm sorry, it's not for planning and development.",
+      "vi": "Tôi xin lỗi, nó không phải để lên kế hoạch và phát triển."
+    },
+    {
+      "start": 552.29,
+      "end": 554.29,
+      "en": "Me too.",
+      "vi": "Tôi cũng vậy."
+    },
+    {
+      "start": 554.29,
+      "end": 557.69,
+      "en": "Actually, I wanted to ask you something.",
+      "vi": "Thật ra, tôi muốn hỏi cô một chuyện."
+    },
+    {
+      "start": 557.69,
+      "end": 560.59,
+      "en": "You don't seem physically disabled and you look healthy too.",
+      "vi": "Anh có vẻ không bị tàn tật về thể chất và anh cũng trông khỏe mạnh."
+    },
+    {
+      "start": 560.59,
+      "end": 562.79,
+      "en": "So why do you need a bodyguard?",
+      "vi": "Vậy tại sao anh cần một vệ sĩ?"
+    },
+    {
+      "start": 562.79,
+      "end": 565.39,
+      "en": "I have enemies everywhere.",
+      "vi": "Tôi có kẻ thù ở khắp nơi."
+    },
+    {
+      "start": 565.39,
+      "end": 567.89,
+      "en": "Don't get me wrong, I'm not a bad person.",
+      "vi": "Đừng hiểu lầm, tôi không phải người xấu."
+    },
+    {
+      "start": 567.89,
+      "end": 569.69,
+      "en": "Sure, of course not.",
+      "vi": "Tất nhiên là không."
+    },
+    {
+      "start": 569.69,
+      "end": 576.76,
+      "en": "Oh, I also wanted to ask about incentives and the national pension plan.",
+      "vi": "Tôi cũng muốn hỏi về động cơ và kế hoạch lương hưu quốc gia."
+    },
+    {
+      "start": 576.76,
+      "end": 578.56,
+      "en": "It depends on your competence.",
+      "vi": "Nó phụ thuộc vào năng lực của anh."
+    },
+    {
+      "start": 578.56,
+      "end": 580.56,
+      "en": "We need to first see your performance.",
+      "vi": "Chúng ta cần xem trước màn trình diễn của anh."
+    },
+    {
+      "start": 580.56,
+      "end": 582.26,
+      "en": "Do you have a cafeteria?",
+      "vi": "Cô có nhà ăn không?"
+    },
+    {
+      "start": 582.26,
+      "end": 582.96,
+      "en": "Yes.",
+      "vi": "Phải."
+    },
+    {
+      "start": 582.96,
+      "end": 586.54,
+      "en": "Menstrual leave?",
+      "vi": "Nghỉ phép kinh nguyệt?"
+    },
+    {
+      "start": 586.54,
+      "end": 588.84,
+      "en": "Don't have that.",
+      "vi": "Không có."
+    },
+    {
+      "start": 588.84,
+      "end": 589.94,
+      "en": "That's not good.",
+      "vi": "Không hay rồi."
+    },
+    {
+      "start": 589.94,
+      "end": 593.84,
+      "en": "Bodyguards have no holidays because of the nature of their job.",
+      "vi": "Vệ sĩ không có ngày nghỉ vì công việc của họ."
+    },
+    {
+      "start": 593.84,
+      "end": 594.64,
+      "en": "Alright then.",
+      "vi": "Được rồi."
+    },
+    {
+      "start": 594.64,
+      "end": 598.84,
+      "en": "So, may I first have a look at the contract?",
+      "vi": "Tôi có thể xem qua hợp đồng trước được không?"
+    }
+  ]
+}

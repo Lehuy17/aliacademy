@@ -1,5 +1,5 @@
 {
-  "version": 53,
+  "version": 54,
   "movies": [
     {
       "id": "spiderman-nwh-2021-doing-this-long-time",
@@ -1023,6 +1023,136 @@
         "videoTechnicalChecked": true
       },
       "captions": "./captions/the-bad-guys-2-2025-funeral-ending-scene.json"
+    },
+    {
+      "id": "tmnt-history-of-the-turtles",
+      "title": "The History of the Turtles | Teenage Mutant Ninja Turtles",
+      "category": "PHIM SONG NGỮ · TEENAGE MUTANT NINJA TURTLES",
+      "description": "Câu chuyện về nguồn gốc của các Ninja Rùa.",
+      "duration": "05:46",
+      "durationSeconds": 345.746,
+      "poster": "./media/tmnt-history-of-the-turtles/poster.jpg",
+      "source": {
+        "type": "url",
+        "url": "./media/tmnt-history-of-the-turtles/video.mp4"
+      },
+      "captions": "./captions/tmnt-history-of-the-turtles.json",
+      "subtitleStatus": "machine_transcript_bilingual_unreviewed",
+      "presentation": {
+        "hideSourceLink": true,
+        "background": "film-blur",
+        "layout": "video-left-captions-right"
+      },
+      "qa": {
+        "stage": "public_preview_pending_editorial_review",
+        "rightsConfirmed": false,
+        "englishReviewed": false,
+        "vietnameseReviewed": false,
+        "timingsReviewed": false,
+        "desktopMobileTested": false,
+        "approvedAt": "",
+        "videoTechnicalChecked": true,
+        "publicPreviewExplicitlyApproved": true,
+        "previewException": "ali-four-movies-20261214"
+      }
+    },
+    {
+      "id": "harry-potter-sorcerers-stone-sorting",
+      "title": "The Sorting | Harry Potter and the Sorcerer's Stone",
+      "category": "PHIM SONG NGỮ · HARRY POTTER",
+      "description": "Buổi phân loại học sinh vào các nhà tại Hogwarts.",
+      "duration": "10:12",
+      "durationSeconds": 612.404,
+      "poster": "./media/harry-potter-sorcerers-stone-sorting/poster.jpg",
+      "source": {
+        "type": "url",
+        "url": "./media/harry-potter-sorcerers-stone-sorting/video.mp4"
+      },
+      "captions": "./captions/harry-potter-sorcerers-stone-sorting.json",
+      "subtitleStatus": "machine_transcript_bilingual_unreviewed",
+      "presentation": {
+        "hideSourceLink": true,
+        "background": "film-blur",
+        "layout": "video-left-captions-right"
+      },
+      "qa": {
+        "stage": "public_preview_pending_editorial_review",
+        "rightsConfirmed": false,
+        "englishReviewed": false,
+        "vietnameseReviewed": false,
+        "timingsReviewed": false,
+        "desktopMobileTested": false,
+        "approvedAt": "",
+        "videoTechnicalChecked": true,
+        "publicPreviewExplicitlyApproved": true,
+        "previewException": "ali-four-movies-20261214"
+      }
+    },
+    {
+      "id": "believe-in-the-value-of-gratitude",
+      "title": "Believe in the Value of Gratitude",
+      "category": "PHIM SONG NGỮ · SHORT FILM",
+      "description": "Câu chuyện về giá trị của lòng biết ơn.",
+      "duration": "06:24",
+      "durationSeconds": 383.919,
+      "poster": "./media/believe-in-the-value-of-gratitude/poster.jpg",
+      "source": {
+        "type": "url",
+        "url": "./media/believe-in-the-value-of-gratitude/video.mp4"
+      },
+      "captions": "./captions/believe-in-the-value-of-gratitude.json",
+      "subtitleStatus": "machine_transcript_bilingual_unreviewed",
+      "presentation": {
+        "hideSourceLink": true,
+        "background": "film-blur",
+        "layout": "video-left-captions-right"
+      },
+      "qa": {
+        "stage": "public_preview_pending_editorial_review",
+        "rightsConfirmed": false,
+        "englishReviewed": false,
+        "vietnameseReviewed": false,
+        "timingsReviewed": false,
+        "desktopMobileTested": false,
+        "approvedAt": "",
+        "videoTechnicalChecked": true,
+        "publicPreviewExplicitlyApproved": true,
+        "previewException": "ali-four-movies-20261214"
+      },
+      "sourceLanguage": "th",
+      "englishMode": "translated_from_source_audio"
+    },
+    {
+      "id": "strong-girl-bong-soon-im-very-strong",
+      "title": "I'm Very Strong | Strong Girl Bong-soon",
+      "category": "PHIM SONG NGỮ · STRONG GIRL BONG-SOON",
+      "description": "Bong-soon bộc lộ sức mạnh khác thường.",
+      "duration": "09:59",
+      "durationSeconds": 598.913,
+      "poster": "./media/strong-girl-bong-soon-im-very-strong/poster.jpg",
+      "source": {
+        "type": "url",
+        "url": "./media/strong-girl-bong-soon-im-very-strong/video.mp4"
+      },
+      "captions": "./captions/strong-girl-bong-soon-im-very-strong.json",
+      "subtitleStatus": "machine_transcript_bilingual_unreviewed",
+      "presentation": {
+        "hideSourceLink": true,
+        "background": "film-blur",
+        "layout": "video-left-captions-right"
+      },
+      "qa": {
+        "stage": "public_preview_pending_editorial_review",
+        "rightsConfirmed": false,
+        "englishReviewed": false,
+        "vietnameseReviewed": false,
+        "timingsReviewed": false,
+        "desktopMobileTested": false,
+        "approvedAt": "",
+        "videoTechnicalChecked": true,
+        "publicPreviewExplicitlyApproved": true,
+        "previewException": "ali-four-movies-20261214"
+      }
     }
   ]
 }

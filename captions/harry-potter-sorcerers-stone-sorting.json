@@ -1,0 +1,652 @@
+{
+  "movieId": "harry-potter-sorcerers-stone-sorting",
+  "duration": 612.404,
+  "status": "machine_transcript_bilingual_unreviewed",
+  "source": "Machine draft from source audio using Whisper medium and Marian EN-VI; requires full contextual and source-audio review.",
+  "translationReview": {
+    "stage": "draft",
+    "checkedCueCount": 0,
+    "audioVerified": false,
+    "unresolvedCueNumbers": [],
+    "reviewedBy": "",
+    "reviewedAt": ""
+  },
+  "cues": [
+    {
+      "start": 1.46,
+      "end": 12.6,
+      "en": "Right then, first years, this way, please.",
+      "vi": "Ngay sau đó, năm đầu tiên, xin vui lòng."
+    },
+    {
+      "start": 12.6,
+      "end": 15.6,
+      "en": "Come on now, first years, don't be shy.",
+      "vi": "Thôi nào, những năm đầu tiên, đừng ngại."
+    },
+    {
+      "start": 15.6,
+      "end": 16.6,
+      "en": "Come on now, hurry up.",
+      "vi": "Mau lên, mau lên."
+    },
+    {
+      "start": 16.6,
+      "end": 25.6,
+      "en": "Hello, Harry.",
+      "vi": "Chào, Harry."
+    },
+    {
+      "start": 25.6,
+      "end": 27.6,
+      "en": "Hi, Hagrid.",
+      "vi": "bác Hagrid."
+    },
+    {
+      "start": 27.6,
+      "end": 28.6,
+      "en": "Whoa.",
+      "vi": "Whoa."
+    },
+    {
+      "start": 28.6,
+      "end": 30.6,
+      "en": "Right then, this way to the boats.",
+      "vi": "Ngay sau đó, hướng này đến thuyền."
+    },
+    {
+      "start": 30.6,
+      "end": 32.6,
+      "en": "Come on now, follow me.",
+      "vi": "Đi nào, theo tôi."
+    },
+    {
+      "start": 32.6,
+      "end": 111.66,
+      "en": "Hogwarts.",
+      "vi": "Hogwarts."
+    },
+    {
+      "start": 111.66,
+      "end": 113.66,
+      "en": "Now, in a few moments, you will pass through these doors",
+      "vi": "Bây giờ, chỉ trong chốc lát nữa thôi, anh sẽ đi qua cánh cửa này."
+    },
+    {
+      "start": 113.66,
+      "end": 115.66,
+      "en": "and join your classmates,",
+      "vi": "và tham gia cùng các bạn cùng lớp,"
+    },
+    {
+      "start": 115.66,
+      "end": 117.66,
+      "en": "but before you can take your seats,",
+      "vi": "Nhưng trước khi anh có thể ngồi xuống,"
+    },
+    {
+      "start": 117.66,
+      "end": 120.66,
+      "en": "you must be sorted into your houses.",
+      "vi": "Anh phải được sắp xếp vào nhà."
+    },
+    {
+      "start": 120.66,
+      "end": 128.66,
+      "en": "They are Gryffindor, Hufflepuff, Ravenclaw, and Slytherin.",
+      "vi": "Họ là nhà Gryffindor, Hufflepuff, Ravenclaw, và nhà Lannister."
+    },
+    {
+      "start": 128.66,
+      "end": 134.66,
+      "en": "Now, while you're here, your house will be like your family.",
+      "vi": "Bây giờ, khi anh ở đây, nhà anh sẽ giống như gia đình anh."
+    },
+    {
+      "start": 134.66,
+      "end": 137.66,
+      "en": "Your triumphs will earn you points,",
+      "vi": "Chiến thắng của ngươi sẽ giành được điểm của ngươi,"
+    },
+    {
+      "start": 137.66,
+      "end": 142.66,
+      "en": "any rule breaking, and you will lose points.",
+      "vi": "Bất cứ luật lệ nào vi phạm, và anh sẽ mất điểm."
+    },
+    {
+      "start": 142.66,
+      "end": 144.66,
+      "en": "At the end of the year,",
+      "vi": "Vào cuối năm,"
+    },
+    {
+      "start": 144.66,
+      "end": 148.66,
+      "en": "the house with the most points is awarded the House Cup.",
+      "vi": "Ngôi nhà có nhiều điểm nhất được trao cúp House."
+    },
+    {
+      "start": 148.66,
+      "end": 160.1,
+      "en": "Sorry.",
+      "vi": "Xin lỗi."
+    },
+    {
+      "start": 160.1,
+      "end": 163.1,
+      "en": "The sorting ceremony will begin momentarily.",
+      "vi": "Nghi lễ sắp xếp sẽ bắt đầu trong chốc lát."
+    },
+    {
+      "start": 163.1,
+      "end": 169.18,
+      "en": "It's true, then, what they're saying on the train.",
+      "vi": "Đó là sự thật, những gì họ nói trên tàu."
+    },
+    {
+      "start": 169.18,
+      "end": 174.35,
+      "en": "Harry Potter has come to Hogwarts.",
+      "vi": "Harry Potter đã đến Hogwarts."
+    },
+    {
+      "start": 174.35,
+      "end": 179.35,
+      "en": "This is Crabbe and Goyle, and I'm Malfoy.",
+      "vi": "Đây là Crabbe và Gleele, còn tôi là Malfoy."
+    },
+    {
+      "start": 179.35,
+      "end": 181.35,
+      "en": "Draco Malfoy.",
+      "vi": "Draco Draco."
+    },
+    {
+      "start": 181.35,
+      "end": 185.78,
+      "en": "You think my name's funny, do you?",
+      "vi": "Anh nghĩ tên tôi buồn cười lắm sao?"
+    },
+    {
+      "start": 185.78,
+      "end": 187.78,
+      "en": "I've no need to ask you yours.",
+      "vi": "Tôi không cần phải hỏi anh."
+    },
+    {
+      "start": 187.78,
+      "end": 190.78,
+      "en": "Red hair and a hand-me-down robe,",
+      "vi": "Tóc đỏ và áo choàng tay,"
+    },
+    {
+      "start": 190.78,
+      "end": 194.51,
+      "en": "you must be a Weasley.",
+      "vi": "Chắc con là con nhà Weasley."
+    },
+    {
+      "start": 194.51,
+      "end": 196.51,
+      "en": "You'll soon find out that some wizarding families",
+      "vi": "Anh sẽ sớm biết được vài gia đình phù thủy nào đó."
+    },
+    {
+      "start": 196.51,
+      "end": 198.51,
+      "en": "are better than others, Potter.",
+      "vi": "Potter."
+    },
+    {
+      "start": 198.51,
+      "end": 202.51,
+      "en": "You don't want to go making friends with the wrong sort.",
+      "vi": "Anh không muốn làm bạn với những người khác đâu."
+    },
+    {
+      "start": 202.51,
+      "end": 207.39,
+      "en": "I can help you there.",
+      "vi": "Tôi có thể giúp anh ở đó."
+    },
+    {
+      "start": 207.39,
+      "end": 216.89,
+      "en": "I think I can tell the wrong sort for myself, thanks.",
+      "vi": "Tôi nghĩ tôi có thể đoán sai về bản thân mình, cám ơn."
+    },
+    {
+      "start": 216.89,
+      "end": 218.89,
+      "en": "We're ready for you now. Follow me.",
+      "vi": "Chúng tôi đã sẵn sàng, theo tôi."
+    },
+    {
+      "start": 218.89,
+      "end": 241.79,
+      "en": "It's just bewitched to look like the night sky.",
+      "vi": "Nó chỉ là bùa mê để trông giống như bầu trời đêm."
+    },
+    {
+      "start": 241.79,
+      "end": 245.79,
+      "en": "I read about it in Hogwarts, a history.",
+      "vi": "Tôi đã đọc về nó ở Hogwarts, một lịch sử."
+    },
+    {
+      "start": 245.79,
+      "end": 262.86,
+      "en": "Will you wait along here, please?",
+      "vi": "Anh có thể đợi ở đây được không?"
+    },
+    {
+      "start": 262.86,
+      "end": 265.86,
+      "en": "Now, before we begin,",
+      "vi": "Bây giờ, trước khi chúng ta bắt đầu,"
+    },
+    {
+      "start": 265.86,
+      "end": 268.86,
+      "en": "Professor Dumbledore would like to say a few words.",
+      "vi": "Giáo sư Dumbledore muốn nói vài lời."
+    },
+    {
+      "start": 268.86,
+      "end": 273.86,
+      "en": "I have a few start-of-term notices I wish to announce.",
+      "vi": "Tôi có vài thông báo bắt đầu trong thời gian dài tôi muốn công bố."
+    },
+    {
+      "start": 273.86,
+      "end": 276.86,
+      "en": "The first years, please note",
+      "vi": "Những năm đầu tiên, xin hãy chú ý."
+    },
+    {
+      "start": 276.86,
+      "end": 282.86,
+      "en": "that the Dark Forest is strictly forbidden to all students.",
+      "vi": "rằng Rừng Ma hoàn toàn bị cấm đoán đối với tất cả học sinh."
+    },
+    {
+      "start": 282.86,
+      "end": 286.86,
+      "en": "Also, our caretaker, Mr Filch,",
+      "vi": "Ngoài ra, người trông nom của chúng tôi, ông Fitch,"
+    },
+    {
+      "start": 286.86,
+      "end": 288.86,
+      "en": "has asked me to remind you",
+      "vi": "Đã yêu cầu tôi nhắc nhở bạn"
+    },
+    {
+      "start": 288.86,
+      "end": 291.86,
+      "en": "that the third-floor corridor on the right-hand side",
+      "vi": "hành lang tầng ba bên tay phải"
+    },
+    {
+      "start": 291.86,
+      "end": 293.86,
+      "en": "is out of bounds",
+      "vi": "là ngoài giới hạn"
+    },
+    {
+      "start": 293.86,
+      "end": 299.5,
+      "en": "to everyone who does not wish to die a most painful death.",
+      "vi": "Cho tất cả những ai không muốn chết một cái chết đau đớn nhất."
+    },
+    {
+      "start": 299.5,
+      "end": 303.99,
+      "en": "Thank you.",
+      "vi": "Cảm ơn."
+    },
+    {
+      "start": 303.99,
+      "end": 305.99,
+      "en": "When I call your name,",
+      "vi": "Khi tôi gọi tên anh,"
+    },
+    {
+      "start": 305.99,
+      "end": 307.99,
+      "en": "you will come forth,",
+      "vi": "Ngươi sẽ xuất hiện,"
+    },
+    {
+      "start": 307.99,
+      "end": 310.99,
+      "en": "I shall place the sorting hat on your head,",
+      "vi": "Tôi sẽ đội cái nón xếp trên đầu anh,"
+    },
+    {
+      "start": 310.99,
+      "end": 313.99,
+      "en": "and you will be sorted into your houses.",
+      "vi": "Và anh sẽ được sắp xếp vào nhà."
+    },
+    {
+      "start": 313.99,
+      "end": 315.99,
+      "en": "Hermione Granger?",
+      "vi": "Hermione Granger?"
+    },
+    {
+      "start": 315.99,
+      "end": 323.24,
+      "en": "Oh, no. Mental, that one.",
+      "vi": "Ồ, không, cái đó thì tinh thần."
+    },
+    {
+      "start": 323.24,
+      "end": 337.43,
+      "en": "I'm telling you.",
+      "vi": "Tôi nói cho anh biết."
+    },
+    {
+      "start": 337.43,
+      "end": 348.71,
+      "en": "Gryffindor!",
+      "vi": "Gryffindor!"
+    },
+    {
+      "start": 348.71,
+      "end": 355.99,
+      "en": "Draco Malfoy!",
+      "vi": "Draco Draco!"
+    },
+    {
+      "start": 355.99,
+      "end": 360.07,
+      "en": "Slytherin!",
+      "vi": "{\\3cHFF1000}Thợ săn bóng tối!"
+    },
+    {
+      "start": 360.07,
+      "end": 362.07,
+      "en": "I'm glad it wasn't in Slytherin.",
+      "vi": "Tôi mừng vì nó không có trong nhà Slytherin."
+    },
+    {
+      "start": 362.07,
+      "end": 374.25,
+      "en": "Susan Barnes!",
+      "vi": "Susan Barnes!"
+    },
+    {
+      "start": 374.25,
+      "end": 376.25,
+      "en": "What is it?",
+      "vi": "Cái gì vậy?"
+    },
+    {
+      "start": 376.25,
+      "end": 378.25,
+      "en": "Nothing. Nothing, I'm fine.",
+      "vi": "Không có gì, tôi ổn."
+    },
+    {
+      "start": 378.25,
+      "end": 380.25,
+      "en": "Let's see.",
+      "vi": "Xem nào."
+    },
+    {
+      "start": 380.25,
+      "end": 402.45,
+      "en": "I know. Hufflepuff!",
+      "vi": "Tôi biết, Hufflepuff!"
+    },
+    {
+      "start": 402.45,
+      "end": 404.45,
+      "en": "Another Weasley.",
+      "vi": "Một con Weasley khác."
+    },
+    {
+      "start": 404.45,
+      "end": 407.45,
+      "en": "I know just what to do with you.",
+      "vi": "Tôi biết phải làm gì với anh."
+    },
+    {
+      "start": 407.45,
+      "end": 410.45,
+      "en": "Gryffindor!",
+      "vi": "Gryffindor!"
+    },
+    {
+      "start": 410.45,
+      "end": 436.96,
+      "en": "Harry Potter?",
+      "vi": "Harry Potter?"
+    },
+    {
+      "start": 436.96,
+      "end": 439.96,
+      "en": "Difficult, very difficult.",
+      "vi": "Khó khăn, rất khó khăn."
+    },
+    {
+      "start": 439.96,
+      "end": 441.96,
+      "en": "Plenty of courage, I see.",
+      "vi": "Tôi thấy rất can đảm."
+    },
+    {
+      "start": 441.96,
+      "end": 443.96,
+      "en": "You did not have a bad mind, either.",
+      "vi": "Anh cũng không có một tâm trí xấu."
+    },
+    {
+      "start": 443.96,
+      "end": 445.96,
+      "en": "There's talent, oh, yes,",
+      "vi": "Có tài năng, oh, yeah,"
+    },
+    {
+      "start": 445.96,
+      "end": 449.96,
+      "en": "and a thirst to prove yourself.",
+      "vi": "và khát khao chứng tỏ bản thân."
+    },
+    {
+      "start": 449.96,
+      "end": 452.96,
+      "en": "But where to put you?",
+      "vi": "Nhưng để anh ở đâu?"
+    },
+    {
+      "start": 452.96,
+      "end": 456.27,
+      "en": "Not Slytherin.",
+      "vi": "Không phải là nhà Lannister."
+    },
+    {
+      "start": 456.27,
+      "end": 458.27,
+      "en": "Not Slytherin, eh?",
+      "vi": "Không phải là nhà Lannister, hả?"
+    },
+    {
+      "start": 458.27,
+      "end": 460.27,
+      "en": "Are you sure?",
+      "vi": "Anh chắc chứ?"
+    },
+    {
+      "start": 460.27,
+      "end": 462.27,
+      "en": "You could be great, you know.",
+      "vi": "Cậu có thể tuyệt vời, cậu biết đấy."
+    },
+    {
+      "start": 462.27,
+      "end": 465.27,
+      "en": "It's all here in your head.",
+      "vi": "Tất cả đều nằm trong đầu anh."
+    },
+    {
+      "start": 465.27,
+      "end": 468.27,
+      "en": "And Slytherin will help you on the way to greatness,",
+      "vi": "Và nhà Lannister sẽ giúp con trên con đường trở thành người vĩ đại,"
+    },
+    {
+      "start": 468.27,
+      "end": 470.27,
+      "en": "there's no doubt about that.",
+      "vi": "Không còn nghi ngờ gì nữa."
+    },
+    {
+      "start": 470.27,
+      "end": 472.27,
+      "en": "No?",
+      "vi": "Không à?"
+    },
+    {
+      "start": 472.27,
+      "end": 475.27,
+      "en": "Well, if you're sure,",
+      "vi": "Nếu anh chắc chắn,"
+    },
+    {
+      "start": 475.27,
+      "end": 479.27,
+      "en": "better be Gryffindor!",
+      "vi": "Tốt hơn nên là nhà Gryffindor!"
+    },
+    {
+      "start": 479.27,
+      "end": 510.49,
+      "en": "Your attention, please.",
+      "vi": "Xin chú ý."
+    },
+    {
+      "start": 510.49,
+      "end": 512.49,
+      "en": "Let the feast begin.",
+      "vi": "Hãy bắt đầu bữa tiệc."
+    },
+    {
+      "start": 512.49,
+      "end": 537.09,
+      "en": "Bit of a nasty shock for him when he found out.",
+      "vi": "Một cú sốc kinh khủng với anh ta khi anh ta phát hiện ra."
+    },
+    {
+      "start": 537.09,
+      "end": 543.04,
+      "en": "Say, Percy, who's that teacher talking to Professor Quirrell?",
+      "vi": "Này Percy, giáo viên đó đang nói chuyện với giáo sư Quirrell là ai vậy?"
+    },
+    {
+      "start": 543.04,
+      "end": 546.04,
+      "en": "Oh, that's Professor Snape, head of Slytherin House.",
+      "vi": "Đó là giáo sư Snape, người đứng đầu nhà của nhà Slytherin."
+    },
+    {
+      "start": 546.04,
+      "end": 548.04,
+      "en": "What's he teach?",
+      "vi": "Anh ta dạy gì?"
+    },
+    {
+      "start": 548.04,
+      "end": 551.04,
+      "en": "Potions, but everyone knows it's the dark arts he fancies.",
+      "vi": "Thuốc độc, nhưng ai cũng biết đó là loại nghệ thuật hắc ám mà hắn thích."
+    },
+    {
+      "start": 551.04,
+      "end": 553.04,
+      "en": "He's been after Quirrell's job for years.",
+      "vi": "Hắn đã theo đuổi công việc của Quirrell nhiều năm rồi."
+    },
+    {
+      "start": 553.04,
+      "end": 560.35,
+      "en": "Hello!",
+      "vi": "Xin chào!"
+    },
+    {
+      "start": 560.35,
+      "end": 562.35,
+      "en": "How are you?",
+      "vi": "Anh khỏe không?"
+    },
+    {
+      "start": 562.35,
+      "end": 576.26,
+      "en": "Welcome to Gryffindor.",
+      "vi": "Chào mừng tới nhà Gryffindor."
+    },
+    {
+      "start": 576.26,
+      "end": 578.26,
+      "en": "Bloody barons!",
+      "vi": "Bọn Nam tước khốn kiếp!"
+    },
+    {
+      "start": 578.26,
+      "end": 584.62,
+      "en": "Hello, Sir Nicholas, have a nice summer.",
+      "vi": "Xin chào, ngài Nicholas, chúc một mùa hè vui vẻ."
+    },
+    {
+      "start": 584.62,
+      "end": 586.62,
+      "en": "Dismal, once again,",
+      "vi": "Thất bại, một lần nữa,"
+    },
+    {
+      "start": 586.62,
+      "end": 589.62,
+      "en": "my request to join the headless hunt has been denied.",
+      "vi": "Yêu cầu của tôi là tham gia cuộc săn không đầu đã bị từ chối."
+    },
+    {
+      "start": 589.62,
+      "end": 595.42,
+      "en": "I know you.",
+      "vi": "Tôi biết anh."
+    },
+    {
+      "start": 595.42,
+      "end": 597.42,
+      "en": "You're nearly headless, Nick.",
+      "vi": "Anh gần như mất đầu rồi, Nick."
+    },
+    {
+      "start": 597.42,
+      "end": 599.42,
+      "en": "I prefer Sir Nicholas, if you don't mind.",
+      "vi": "Tôi thích Ngài Nicholas hơn, nếu ngài không phiền."
+    },
+    {
+      "start": 599.42,
+      "end": 601.42,
+      "en": "Nearly headless?",
+      "vi": "Gần như mất đầu?"
+    },
+    {
+      "start": 601.42,
+      "end": 603.42,
+      "en": "How can you be nearly headless?",
+      "vi": "Làm thế nào bạn có thể gần như không có đầu?"
+    },
+    {
+      "start": 603.42,
+      "end": 605.42,
+      "en": "Like this.",
+      "vi": "Như thế này."
+    }
+  ]
+}

@@ -1,0 +1,418 @@
+{
+  "movieId": "tmnt-history-of-the-turtles",
+  "duration": 345.746,
+  "status": "machine_transcript_bilingual_unreviewed",
+  "source": "Machine draft from source audio using Whisper medium and Marian EN-VI; requires full contextual and source-audio review.",
+  "translationReview": {
+    "stage": "draft",
+    "checkedCueCount": 0,
+    "audioVerified": false,
+    "unresolvedCueNumbers": [],
+    "reviewedBy": "",
+    "reviewedAt": ""
+  },
+  "cues": [
+    {
+      "start": 0.62,
+      "end": 5.62,
+      "en": "I don't remember a time before living in that laboratory.",
+      "vi": "Tôi không nhớ thời gian trước khi sống trong phòng thí nghiệm đó."
+    },
+    {
+      "start": 5.62,
+      "end": 9.62,
+      "en": "That fateful night started like any other.",
+      "vi": "Đêm định mệnh đó bắt đầu như bao đêm khác."
+    },
+    {
+      "start": 9.62,
+      "end": 12.62,
+      "en": "Sax gave us our injections.",
+      "vi": "Sax tiêm cho chúng ta."
+    },
+    {
+      "start": 12.62,
+      "end": 16.62,
+      "en": "Your father made sure our vital signs were strong.",
+      "vi": "Cha cô đã đảm bảo dấu hiệu sống của chúng tôi rất mạnh."
+    },
+    {
+      "start": 16.62,
+      "end": 21.62,
+      "en": "And you, as always, provided us with a special treat.",
+      "vi": "Và anh, như mọi khi, đã cung cấp cho chúng tôi một điều đặc biệt."
+    },
+    {
+      "start": 21.62,
+      "end": 32.26,
+      "en": "After the brothers went to sleep, I heard loud voices.",
+      "vi": "Sau khi các anh đi ngủ, tôi nghe có tiếng lớn."
+    },
+    {
+      "start": 32.26,
+      "end": 36.26,
+      "en": "There was the smell of smoke, alarms sounded.",
+      "vi": "Có mùi khói, chuông báo động vang lên."
+    },
+    {
+      "start": 36.26,
+      "end": 41.26,
+      "en": "Your father had discovered the truth behind the man he was working for.",
+      "vi": "Cha cô đã khám phá ra sự thật đằng sau người mà ông ta đang làm việc cho."
+    },
+    {
+      "start": 41.26,
+      "end": 43.26,
+      "en": "He set fire to the lab.",
+      "vi": "Hắn đốt phòng thí nghiệm."
+    },
+    {
+      "start": 43.26,
+      "end": 48.26,
+      "en": "His last breath was taken, trying to destroy Shredder's plan.",
+      "vi": "Hơi thở cuối cùng của hắn đã được trút xuống, cố gắng phá hủy kế hoạch của Shredder."
+    },
+    {
+      "start": 48.26,
+      "end": 50.26,
+      "en": "I was terrified.",
+      "vi": "Tôi đã rất sợ hãi."
+    },
+    {
+      "start": 50.26,
+      "end": 58.62,
+      "en": "But then you appeared and ushered us to safety.",
+      "vi": "Nhưng rồi anh xuất hiện và đưa chúng tôi đến nơi an toàn."
+    },
+    {
+      "start": 58.62,
+      "end": 64.91,
+      "en": "I never had a voice then.",
+      "vi": "Lúc đó tôi chưa bao giờ có tiếng nói."
+    },
+    {
+      "start": 64.91,
+      "end": 66.91,
+      "en": "I thank you now, April.",
+      "vi": "Cảm ơn, April."
+    },
+    {
+      "start": 66.91,
+      "end": 75.29,
+      "en": "We wandered the sewers until I found this place.",
+      "vi": "Chúng tôi lang thang trong cống cho đến khi tôi tìm thấy nơi này."
+    },
+    {
+      "start": 75.29,
+      "end": 84.98,
+      "en": "It was then that the mutagen that was injected into our blood began to change us in miraculous ways.",
+      "vi": "Đó là lúc tác nhân đột biến được tiêm vào máu chúng tôi bắt đầu thay đổi chúng tôi bằng những cách kỳ diệu."
+    },
+    {
+      "start": 84.98,
+      "end": 88.98,
+      "en": "I saw how your father loved you.",
+      "vi": "Tôi đã thấy cha cô yêu cô như thế nào."
+    },
+    {
+      "start": 88.98,
+      "end": 93.98,
+      "en": "And I knew I had to show that same love to the Turtles.",
+      "vi": "Và tôi biết tôi phải thể hiện tình yêu đó với rùa."
+    },
+    {
+      "start": 93.98,
+      "end": 95.98,
+      "en": "I became their father.",
+      "vi": "Tôi trở thành cha của họ."
+    },
+    {
+      "start": 95.98,
+      "end": 97.98,
+      "en": "And they became my son.",
+      "vi": "Và chúng trở thành con trai tôi."
+    },
+    {
+      "start": 97.98,
+      "end": 100.98,
+      "en": "Hey, does anyone want to play Buck Buck?",
+      "vi": "Này, có ai muốn chơi Buck Buck không?"
+    },
+    {
+      "start": 100.98,
+      "end": 102.98,
+      "en": "Buck one.",
+      "vi": "Buck 1."
+    },
+    {
+      "start": 102.98,
+      "end": 103.98,
+      "en": "Two.",
+      "vi": "Hai."
+    },
+    {
+      "start": 103.98,
+      "end": 104.98,
+      "en": "Buck three.",
+      "vi": "Buck 3."
+    },
+    {
+      "start": 104.98,
+      "end": 106.98,
+      "en": "Where you going, ref?",
+      "vi": "Anh đi đâu vậy, trọng tài?"
+    },
+    {
+      "start": 106.98,
+      "end": 109.98,
+      "en": "Come on, I can't play by myself. I need all four.",
+      "vi": "Thôi nào, tôi không thể chơi một mình, tôi cần cả bốn người."
+    },
+    {
+      "start": 109.98,
+      "end": 128.78,
+      "en": "And then I found a way.",
+      "vi": "Và rồi tôi tìm ra cách."
+    },
+    {
+      "start": 128.78,
+      "end": 134.78,
+      "en": "First, I would teach myself the ancient art of ninjitsu.",
+      "vi": "Đầu tiên, tôi sẽ tự dạy mình nghệ thuật cổ xưa của ninjitsu."
+    },
+    {
+      "start": 134.78,
+      "end": 148.07,
+      "en": "The brothers followed my lead, accelerating at a wondrous rate.",
+      "vi": "Các anh làm theo sự hướng dẫn của tôi, gia tăng với tốc độ đáng kinh ngạc."
+    },
+    {
+      "start": 148.07,
+      "end": 159.18,
+      "en": "Over here, brah.",
+      "vi": "Ở đây nè, anh bạn."
+    },
+    {
+      "start": 159.18,
+      "end": 162.18,
+      "en": "Shadow! I must blame Shadowfire Dragon.",
+      "vi": "Bóng tối, ta phải đổ lỗi cho Hắc Long."
+    },
+    {
+      "start": 162.18,
+      "end": 167.23,
+      "en": "Their gift was also their passion.",
+      "vi": "Món quà của họ cũng là niềm đam mê của họ."
+    },
+    {
+      "start": 167.23,
+      "end": 176.08,
+      "en": "They lived, breathed, and dreamed all things martial arts.",
+      "vi": "Họ sống, hít thở, và mơ ước tất cả mọi thứ võ thuật."
+    },
+    {
+      "start": 176.08,
+      "end": 188.77,
+      "en": "They were ready.",
+      "vi": "Họ đã sẵn sàng."
+    },
+    {
+      "start": 188.77,
+      "end": 194.3,
+      "en": "A katana, most noble of all the blades.",
+      "vi": "Một katana, quý tộc nhất trong tất cả các lưỡi kiếm."
+    },
+    {
+      "start": 194.3,
+      "end": 203.57,
+      "en": "It is the weapon of a leader.",
+      "vi": "Đó là vũ khí của một lãnh đạo."
+    },
+    {
+      "start": 203.57,
+      "end": 208.57,
+      "en": "Everything they are and everything that they've become",
+      "vi": "Mọi thứ họ có và mọi thứ họ đã trở thành"
+    },
+    {
+      "start": 208.57,
+      "end": 215.57,
+      "en": "was made possible by the bravery that you displayed on that fateful night.",
+      "vi": "được tạo ra bởi sự dũng cảm mà anh thể hiện trong đêm định mệnh đó."
+    },
+    {
+      "start": 215.57,
+      "end": 217.94,
+      "en": "Dude.",
+      "vi": "Anh bạn."
+    },
+    {
+      "start": 217.94,
+      "end": 222.77,
+      "en": "I was just a little girl.",
+      "vi": "Tôi chỉ là một cô bé."
+    },
+    {
+      "start": 222.77,
+      "end": 227.77,
+      "en": "And you gave us freedom, where others would have kept us in cages.",
+      "vi": "Và anh đã cho chúng tôi tự do, nơi mà những người khác giữ chúng tôi trong lồng."
+    },
+    {
+      "start": 227.77,
+      "end": 229.77,
+      "en": "Wait a minute, Dad.",
+      "vi": "Chờ một chút, bố."
+    },
+    {
+      "start": 229.77,
+      "end": 233.77,
+      "en": "All these years you told us we were rescued from the fire by a great guardian spirit.",
+      "vi": "Bao nhiêu năm qua anh nói với chúng tôi rằng chúng tôi được cứu thoát khỏi ngọn lửa bởi một linh hồn bảo vệ vĩ đại."
+    },
+    {
+      "start": 233.77,
+      "end": 235.77,
+      "en": "The Hogosha.",
+      "vi": "Hogosha."
+    },
+    {
+      "start": 235.77,
+      "end": 240.77,
+      "en": "That's right. And this is the Hogosha.",
+      "vi": "Và đây là Hogosha."
+    },
+    {
+      "start": 240.77,
+      "end": 257.36,
+      "en": "Cuffin's totally the Hogosha.",
+      "vi": "Cuffin hoàn toàn là Hogosha."
+    },
+    {
+      "start": 257.36,
+      "end": 267.55,
+      "en": "Fortunately, our engineers have been making great progress in refining the robotics in your armor.",
+      "vi": "May mắn thay, các kỹ sư của chúng tôi đã tiến triển rất tốt trong việc tinh luyện robot trong bộ giáp của ông."
+    },
+    {
+      "start": 267.55,
+      "end": 269.55,
+      "en": "We're taking it to the next level.",
+      "vi": "Chúng ta sẽ đưa nó lên cấp độ tiếp theo."
+    },
+    {
+      "start": 269.55,
+      "end": 274.55,
+      "en": "Bridging the gap between ancient tradition and modern warfare.",
+      "vi": "Phá vỡ khoảng cách giữa truyền thống cổ xưa và chiến tranh hiện đại."
+    },
+    {
+      "start": 274.55,
+      "end": 282.51,
+      "en": "I'll miss you a tartle soup later.",
+      "vi": "Anh sẽ nhớ em một món súp bánh ngọt sau."
+    },
+    {
+      "start": 282.51,
+      "end": 287.23,
+      "en": "Why did you bring me here?",
+      "vi": "Sao anh lại đưa tôi tới đây?"
+    },
+    {
+      "start": 287.23,
+      "end": 290.23,
+      "en": "To find out who you told of our existence.",
+      "vi": "Để tìm hiểu xem anh đã kể cho ai về sự tồn tại của chúng tôi."
+    },
+    {
+      "start": 290.23,
+      "end": 295.23,
+      "en": "Nobody that believed me, except for Eric Sachs.",
+      "vi": "Không ai tin tôi, ngoại trừ Eric Sachs."
+    },
+    {
+      "start": 295.23,
+      "end": 301.88,
+      "en": "Just as I feared.",
+      "vi": "Đúng như tôi sợ."
+    },
+    {
+      "start": 301.88,
+      "end": 305.88,
+      "en": "Sachs is not a friend.",
+      "vi": "Sachs không phải bạn."
+    },
+    {
+      "start": 305.88,
+      "end": 310.88,
+      "en": "His soul has been poisoned by the influence of a dark master.",
+      "vi": "Linh hồn hắn đã bị đầu độc bởi ảnh hưởng của một ông chủ hắc ám."
+    },
+    {
+      "start": 310.88,
+      "end": 312.88,
+      "en": "The Shredder.",
+      "vi": "Thần Shredder."
+    },
+    {
+      "start": 312.88,
+      "end": 316.88,
+      "en": "Shredder practically raised Sachs in Japan.",
+      "vi": "Về cơ bản, Shredder đã nuôi Sachs ở Nhật Bản."
+    },
+    {
+      "start": 316.88,
+      "end": 318.88,
+      "en": "He's like a father to him.",
+      "vi": "Nó giống như một người cha của nó."
+    },
+    {
+      "start": 318.88,
+      "end": 321.88,
+      "en": "Sachs will do anything for his master.",
+      "vi": "Sachs sẽ làm bất cứ điều gì cho chủ nhân của hắn."
+    },
+    {
+      "start": 321.88,
+      "end": 322.88,
+      "en": "Wait, wait.",
+      "vi": "Khoan, khoan."
+    },
+    {
+      "start": 322.88,
+      "end": 324.88,
+      "en": "Sachs and Shredder?",
+      "vi": "Sachs và Shredder?"
+    },
+    {
+      "start": 324.88,
+      "end": 326.88,
+      "en": "So why are we out there hunting them down?",
+      "vi": "Vậy tại sao chúng ta lại ở ngoài đó săn lùng chúng?"
+    },
+    {
+      "start": 326.88,
+      "end": 332.88,
+      "en": "Because, Raphael, the Shredder is a skilled warrior whose cruelty is ever-reaching.",
+      "vi": "Bởi vì, Raphael, Shredder là một chiến binh tài năng, có sự tàn ác bao trùm khắp nơi."
+    },
+    {
+      "start": 332.88,
+      "end": 335.88,
+      "en": "And you are just teenagers.",
+      "vi": "Và các bạn chỉ là trẻ vị thành niên."
+    },
+    {
+      "start": 335.88,
+      "end": 342.8,
+      "en": "The mutagen in your blood is of great value to them.",
+      "vi": "Tác nhân đột biến trong máu của anh có giá trị rất lớn đối với họ."
+    },
+    {
+      "start": 342.8,
+      "end": 345.746,
+      "en": "Now that Sachs has confirmation...",
+      "vi": "Giờ Sachs đã có xác nhận..."
+    }
+  ]
+}
