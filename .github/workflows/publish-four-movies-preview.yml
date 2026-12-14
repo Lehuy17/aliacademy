@@ -1,0 +1,111 @@
+name: ALI - Publish four explicitly requested movie previews
+on:
+  push:
+    paths:
+      - '.github/workflows/publish-four-movies-preview.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: ali-four-movies-preview-publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 49207013969
+          github-token: ${{ github.token }}
+          name: ali-draft-tmnt-history-of-the-turtles
+          path: /tmp/ali-stage/tmnt-history-of-the-turtles
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 49207013969
+          github-token: ${{ github.token }}
+          name: ali-draft-harry-potter-sorcerers-stone-sorting
+          path: /tmp/ali-stage/harry-potter-sorcerers-stone-sorting
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 49207013969
+          github-token: ${{ github.token }}
+          name: ali-draft-strong-girl-bong-soon-im-very-strong
+          path: /tmp/ali-stage/strong-girl-bong-soon-im-very-strong
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 49208964431
+          github-token: ${{ github.token }}
+          name: ali-draft-gratitude-multilingual-recovery
+          path: /tmp/ali-stage/believe-in-the-value-of-gratitude
+      - name: Publish four previews after technical validation
+        run: |
+          set -euo pipefail
+          git config user.name 'ALI Academy Website Bot'
+          git config user.email 'ali-website-bot@users.noreply.github.com'
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            python3 - <<'PY'
+          import json,pathlib,shutil
+          root=pathlib.Path(".")
+          p=root/"ali-movies.json"
+          catalog=json.loads(p.read_text(encoding="utf-8"))
+          movies=catalog["movies"]
+          existing={m["id"] for m in movies}
+          titles={
+              "tmnt-history-of-the-turtles":("The History of the Turtles | Teenage Mutant Ninja Turtles","TEENAGE MUTANT NINJA TURTLES","Câu chuyện về nguồn gốc của các Ninja Rùa."),
+              "harry-potter-sorcerers-stone-sorting":("The Sorting | Harry Potter and the Sorcerer's Stone","HARRY POTTER","Buổi phân loại học sinh vào các nhà tại Hogwarts."),
+              "believe-in-the-value-of-gratitude":("Believe in the Value of Gratitude","SHORT FILM","Câu chuyện về giá trị của lòng biết ơn."),
+              "strong-girl-bong-soon-im-very-strong":("I'm Very Strong | Strong Girl Bong-soon","STRONG GIRL BONG-SOON","Bong-soon bộc lộ sức mạnh khác thường."),
+          }
+          added=0
+          for slug,(title,category,description) in titles.items():
+              if slug in existing:
+                  print("Already present; preserving existing movie:",slug)
+                  continue
+              src=pathlib.Path("/tmp/ali-stage")/slug
+              draft=json.loads((src/"captions.json").read_text(encoding="utf-8"))
+              assert draft["movieId"]==slug and draft["cues"]
+              assert draft["status"]=="machine_transcript_bilingual_unreviewed"
+              assert all(c["en"].strip() and c["vi"].strip() and 0<=c["start"]<c["end"]<=draft["duration"]+1 for c in draft["cues"])
+              assert 0<(src/"video.mp4").stat().st_size<90*1048576
+              assert (src/"poster.jpg").stat().st_size>0
+              media=root/"media"/slug
+              media.mkdir(parents=True,exist_ok=True)
+              for filename in ("video.mp4","poster.jpg"):
+                  shutil.copy2(src/filename,media/filename)
+              shutil.copy2(src/"captions.json",root/"captions"/(slug+".json"))
+              duration=float(draft["duration"])
+              secs=int(duration+0.5)
+              entry={"id":slug,"title":title,"category":"PHIM SONG NGỮ · "+category,
+                  "description":description,"duration":f"{secs//60:02d}:{secs%60:02d}","durationSeconds":duration,
+                  "poster":f"./media/{slug}/poster.jpg","source":{"type":"url","url":f"./media/{slug}/video.mp4"},
+                  "captions":f"./captions/{slug}.json","subtitleStatus":"machine_transcript_bilingual_unreviewed",
+                  "presentation":{"hideSourceLink":True,"background":"film-blur","layout":"video-left-captions-right"},
+                  "qa":{"stage":"public_preview_pending_editorial_review","rightsConfirmed":False,"englishReviewed":False,
+                  "vietnameseReviewed":False,"timingsReviewed":False,"desktopMobileTested":False,"approvedAt":"",
+                  "videoTechnicalChecked":True,"publicPreviewExplicitlyApproved":True,"previewException":"ali-four-movies-20261214"}}
+              if draft.get("sourceLanguage"):
+                  entry["sourceLanguage"]=draft["sourceLanguage"]
+                  entry["englishMode"]=draft.get("englishMode","translated_from_source_audio")
+              movies.append(entry)
+              added+=1
+              print(slug,len(draft["cues"]),"unreviewed bilingual preview cues")
+          if added:
+              catalog["version"]=int(catalog.get("version",1))+1
+              p.write_text(json.dumps(catalog,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+          PY
+            node scripts/validate-ali-movies.cjs
+            git add ali-movies.json media/tmnt-history-of-the-turtles media/harry-potter-sorcerers-stone-sorting media/believe-in-the-value-of-gratitude media/strong-girl-bong-soon-im-very-strong captions/tmnt-history-of-the-turtles.json captions/harry-potter-sorcerers-stone-sorting.json captions/believe-in-the-value-of-gratitude.json captions/strong-girl-bong-soon-im-very-strong.json
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m "Publish four ALI bilingual previews at administrator request; editorial review pending"
+            if git push origin HEAD:main; then exit 0; fi
+            sleep $((attempt*5))
+          done
+          exit 1
