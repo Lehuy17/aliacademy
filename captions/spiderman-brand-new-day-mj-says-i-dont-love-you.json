@@ -5,46 +5,46 @@
   "source": "Speech recognition from the user-supplied clip with Whisper small.en; offline automatic Vietnamese translation (Helsinki-NLP/opus-mt-en-vi). Requires human review.",
   "cues": [
     {
-      "start": 0.0,
+      "start": 0,
       "end": 3.5,
       "en": "It worked! She's in custody. You're safe now.",
-      "vi": "Cô ấy đang bị giam giữ, giờ cô an toàn rồi."
+      "vi": "Thành công rồi! Cô ta đã bị bắt. Giờ em an toàn rồi."
     },
     {
       "start": 6.66,
       "end": 15.16,
       "en": "You left this? Did you want me to find it?",
-      "vi": "Anh để quên cái này, anh có muốn tôi tìm nó không?"
+      "vi": "Anh để lại cái này à? Anh muốn em tìm thấy nó sao?"
     },
     {
       "start": 17.16,
       "end": 23.56,
       "en": "No. Look, I can explain.",
-      "vi": "Không, nghe này, tôi có thể giải thích."
+      "vi": "Không. Nghe anh này, anh có thể giải thích."
     },
     {
       "start": 23.56,
       "end": 25.06,
       "en": "Can you take that off, please?",
-      "vi": "Anh cởi nó ra được không?"
+      "vi": "Anh bỏ nó ra được không?"
     },
     {
       "start": 25.06,
       "end": 33.56,
       "en": "The mask. I think I deserve to have this conversation with Peter Parker.",
-      "vi": "Mặt nạ, tôi nghĩ tôi xứng đáng được nói chuyện này với Peter Parker."
+      "vi": "Cái mặt nạ ấy. Em nghĩ mình xứng đáng được nói chuyện này với Peter Parker."
     },
     {
       "start": 36.69,
       "end": 45.19,
       "en": "It came to the party at our apartment the other night.",
-      "vi": "Nó đến bữa tiệc ở căn hộ của chúng tôi đêm hôm trước."
+      "vi": "Anh đã đến bữa tiệc ở căn hộ của bọn em tối hôm trước."
     },
     {
       "start": 64.63,
       "end": 73.13,
       "en": "And the donut shop. The year I went off to school.",
-      "vi": "Và cửa hàng bánh rán, năm tôi đi học."
+      "vi": "Và cả tiệm bánh donut, hồi em chuẩn bị đi học."
     },
     {
       "start": 75.68,
@@ -56,19 +56,19 @@
       "start": 80.05,
       "end": 82.05,
       "en": "I was trying to protect you.",
-      "vi": "Tôi đã cố bảo vệ cô."
+      "vi": "Anh chỉ muốn bảo vệ em."
     },
     {
       "start": 82.05,
       "end": 87.05,
       "en": "Oh, I've almost been killed like five times the past 24 hours, so it's not really working that well.",
-      "vi": "Tôi suýt bị giết 5 lần trong 24 giờ qua, nên nó không hoạt động tốt lắm."
+      "vi": "Ồ, em suýt bị giết đến năm lần trong 24 giờ qua, nên có vẻ cách đó chẳng hiệu quả lắm."
     },
     {
       "start": 87.05,
       "end": 89.05,
       "en": "I know, I'm sorry.",
-      "vi": "Tôi biết, tôi xin lỗi."
+      "vi": "Anh biết. Anh xin lỗi."
     },
     {
       "start": 89.05,
@@ -80,13 +80,13 @@
       "start": 92.05,
       "end": 100.55,
       "en": "So you just were gonna make that decision for me.",
-      "vi": "Vậy là anh sẽ đưa ra quyết định đó cho tôi."
+      "vi": "Vậy là anh định tự quyết định thay em."
     },
     {
       "start": 104.17,
       "end": 105.17,
       "en": "I know, I'm sorry.",
-      "vi": "Tôi biết, tôi xin lỗi."
+      "vi": "Anh biết. Anh xin lỗi."
     },
     {
       "start": 105.17,
@@ -98,79 +98,92 @@
       "start": 107.17,
       "end": 109.17,
       "en": "I don't know what you want me to tell you.",
-      "vi": "Tôi không biết anh muốn tôi nói gì với anh."
+      "vi": "Anh không biết em muốn anh nói gì."
     },
     {
       "start": 109.17,
       "end": 111.17,
       "en": "I want you to tell me why you would do this to me.",
-      "vi": "Tôi muốn anh nói cho tôi biết tại sao anh lại làm thế với tôi."
+      "vi": "Em muốn anh nói tại sao anh lại làm thế với em."
     },
     {
       "start": 111.17,
       "end": 114.67,
       "en": "I lost someone.",
-      "vi": "Tôi đã mất một người."
+      "vi": "Anh đã mất một người."
     },
     {
       "start": 118.28,
       "end": 124.54,
       "en": "They'd still be here if it wasn't for me.",
-      "vi": "Nếu không có tôi thì họ vẫn còn ở đây."
+      "vi": "Nếu không vì anh, người ấy vẫn còn sống."
     },
     {
       "start": 124.54,
       "end": 133.99,
       "en": "I didn't read you that letter because I didn't want anything like that to happen to you.",
-      "vi": "Tôi không đọc lá thư đó cho cô vì tôi không muốn chuyện như thế xảy ra với cô."
+      "vi": "Anh không đọc lá thư đó cho em vì không muốn chuyện tương tự xảy đến với em."
     },
     {
       "start": 133.99,
       "end": 134.99,
       "en": "But that's not really your decision.",
-      "vi": "Nhưng đó không phải quyết định của anh."
+      "vi": "Nhưng đó đâu phải là quyết định của anh."
     },
     {
       "start": 134.99,
       "end": 143.49,
       "en": "really your decision. I know it's not but you mean everything to me and I've been",
-      "vi": "Tôi biết đó không phải là quyết định của anh, nhưng anh là tất cả đối với tôi và tôi đã được"
+      "vi": "— Anh biết không phải. Nhưng em là tất cả đối với anh, và anh đã"
     },
     {
       "start": 144.77,
       "end": 153.27,
       "en": "trying to live my life without you but I... Spell or whatever it is that you did",
-      "vi": "Cố sống một cuộc sống không có em nhưng anh... đánh vần hay bất cứ điều gì em đã làm"
+      "vi": "cố sống mà không có em, nhưng anh… — Cái phép thuật hay bất cứ thứ gì anh đã làm,"
     },
     {
       "start": 171.72,
       "end": 180.22,
       "en": "it worked all these memories that you're saying that we have together I I don't",
-      "vi": "Nó có tác dụng với tất cả những ký ức mà anh đang nói rằng chúng ta có với nhau tôi không"
+      "vi": "nó có tác dụng rồi. Những ký ức anh nói chúng ta từng có với nhau, em…"
     },
     {
       "start": 182.59,
       "end": 191.09,
       "en": "I don't have them and I do see why you know she would love you the girl you",
-      "vi": "Tôi không có và tôi hiểu tại sao bạn biết cô ấy sẽ yêu bạn cô gái bạn"
+      "vi": "em không có chúng. Em hiểu vì sao cô gái"
     },
     {
       "start": 192.83,
       "end": 201.33,
       "en": "wrote that letter to but I understand that you did what you had to do and for",
-      "vi": "viết lá thư đó cho tôi nhưng tôi hiểu rằng bạn đã làm những gì bạn phải làm và cho"
+      "vi": "mà anh viết lá thư ấy cho lại yêu anh. Em hiểu anh đã làm điều mình buộc phải làm, và vì thế"
     },
     {
       "start": 207.35,
       "end": 215.85,
       "en": "that I'm so grateful but I don't love you I don't even know you I should",
-      "vi": "Rằng tôi rất biết ơn nhưng tôi không yêu bạn Tôi thậm chí không biết bạn tôi nên"
+      "vi": "em rất biết ơn. Nhưng em không yêu anh. Em thậm chí còn không biết anh là ai. Em nên…"
     },
     {
       "start": 236.25,
       "end": 244.75,
       "en": "probably I'm sorry Peter I don't have a phone do you mind taking me home",
-      "vi": "Có lẽ tôi xin lỗi Peter Tôi không có điện thoại Anh có phiền đưa tôi về nhà không?"
+      "vi": "Em xin lỗi, Peter. Em không có điện thoại. Anh đưa em về nhà được không?"
     }
-  ]
+  ],
+  "translationReview": {
+    "stage": "context_edit_from_existing_english_transcript",
+    "audioVerified": false,
+    "unresolvedCueNumbers": [
+      6,
+      20,
+      22,
+      23,
+      27,
+      28
+    ],
+    "note": "Vietnamese revised using neighboring cues and scene context. English ASR and timing unchanged; flagged lines require source audio review."
+  }
 }
