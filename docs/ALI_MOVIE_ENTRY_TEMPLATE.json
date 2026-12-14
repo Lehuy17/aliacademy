@@ -22,6 +22,8 @@
     "vietnameseReviewed": false,
     "timingsReviewed": false,
     "desktopMobileTested": false,
-    "approvedAt": ""
-  }
+    "approvedAt": "",
+    "publicPreviewExplicitlyApproved": false
+  },
+  "subtitleStatus": "machine_transcript_bilingual_unreviewed"
 }
