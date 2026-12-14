@@ -1,5 +1,5 @@
 {
-  "version": 51,
+  "version": 52,
   "movies": [
     {
       "id": "spiderman-nwh-2021-doing-this-long-time",
@@ -968,22 +968,22 @@
       "id": "violet-evergarden-anns-letters",
       "title": "Ann's Letters | Violet Evergarden",
       "category": "PHIM SONG NGỮ · VIOLET EVERGARDEN",
-      "description": "Câu chuyện những lá thư Ann nhận được qua nhiều năm trong Violet Evergarden. Bản xem trước đang chờ hoàn thiện phụ đề Anh–Việt.",
+      "description": "Câu chuyện những lá thư Ann nhận được qua nhiều năm trong Violet Evergarden.",
       "duration": "02:44",
       "durationSeconds": 163.654,
-      "driveId": "1ItsUz_HfbxHQeu0yE3ycMP2CrGCoF9am",
-      "poster": "https://drive.google.com/thumbnail?id=1ItsUz_HfbxHQeu0yE3ycMP2CrGCoF9am&sz=w1280",
+      "poster": "./media/violet-evergarden-anns-letters/poster.jpg",
       "source": {
-        "type": "drive"
+        "type": "url",
+        "url": "./media/violet-evergarden-anns-letters/video.mp4"
       },
-      "subtitleStatus": "pending_bilingual_transcription",
+      "subtitleStatus": "machine_transcript_bilingual_unreviewed",
       "presentation": {
         "hideSourceLink": true,
         "background": "film-blur",
         "layout": "video-left-captions-right"
       },
       "qa": {
-        "stage": "video_preview_pending_subtitles_and_review",
+        "stage": "public_preview_pending_editorial_review",
         "rightsConfirmed": false,
         "englishReviewed": false,
         "vietnameseReviewed": false,
@@ -991,7 +991,8 @@
         "desktopMobileTested": false,
         "approvedAt": "",
         "videoTechnicalChecked": true
-      }
+      },
+      "captions": "./captions/violet-evergarden-anns-letters.json"
     },
     {
       "id": "the-bad-guys-2-2025-funeral-ending-scene",
