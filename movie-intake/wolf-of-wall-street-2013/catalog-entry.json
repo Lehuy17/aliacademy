@@ -1,0 +1,33 @@
+{
+  "id": "wolf-of-wall-street-2013",
+  "title": "The Wolf of Wall Street (2013)",
+  "category": "PHIM SONG NGỮ · THE WOLF OF WALL STREET",
+  "description": "",
+  "duration": "11:11",
+  "durationSeconds": 670.988,
+  "poster": "./media/wolf-of-wall-street-2013/poster.jpg",
+  "source": {
+    "type": "url",
+    "url": "./media/wolf-of-wall-street-2013/video.mp4"
+  },
+  "captions": "./captions/wolf-of-wall-street-2013.json",
+  "subtitleStatus": "machine_transcript_bilingual_unreviewed",
+  "sourceLanguage": "en",
+  "englishMode": "transcribed",
+  "presentation": {
+    "hideSourceLink": true,
+    "background": "film-blur",
+    "layout": "video-left-captions-right"
+  },
+  "qa": {
+    "stage": "pending_human_review",
+    "rightsConfirmed": false,
+    "englishReviewed": false,
+    "vietnameseReviewed": false,
+    "timingsReviewed": false,
+    "desktopMobileTested": false,
+    "approvedAt": "",
+    "videoTechnicalChecked": false,
+    "publicPreviewExplicitlyApproved": false
+  }
+}

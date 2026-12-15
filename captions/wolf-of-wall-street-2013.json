@@ -1,0 +1,300 @@
+{
+  "movieId": "wolf-of-wall-street-2013",
+  "duration": 670.988,
+  "status": "machine_transcript_bilingual_unreviewed",
+  "sourceLanguage": "en",
+  "englishMode": "transcribed",
+  "source": "Whisper medium source transcription with VAD recovery and, for non-English audio, English speech translation; Marian EN-VI draft. Source-language transcript retained separately. Full contextual and source-audio review required.",
+  "translationReview": {
+    "stage": "draft",
+    "checkedCueCount": 0,
+    "audioVerified": false,
+    "unresolvedCueNumbers": [],
+    "reviewedBy": "",
+    "reviewedAt": ""
+  },
+  "cues": [
+    {
+      "start": 2.16,
+      "end": 4.16,
+      "en": "In 35 minutes",
+      "vi": "Trong 35 phút nữa"
+    },
+    {
+      "start": 4.68,
+      "end": 9.53,
+      "en": "We built up a tolerance after all these years, huh?",
+      "vi": "Chúng ta đã xây dựng được lòng khoan dung sau ngần ấy năm, phải không?"
+    },
+    {
+      "start": 12.89,
+      "end": 27.23,
+      "en": "This is bullshit my metabolism I can't feel shit",
+      "vi": "Thật vớ vẩn khi trao đổi chất, tôi chẳng cảm thấy gì cả."
+    },
+    {
+      "start": 27.87,
+      "end": 30.83,
+      "en": "They're old think they lost their potency, huh?",
+      "vi": "Họ già rồi nghĩ rằng họ đã mất nhân lực, hả?"
+    },
+    {
+      "start": 31.43,
+      "end": 36.26,
+      "en": "Check the bomb",
+      "vi": "Kiểm tra quả bom đi."
+    },
+    {
+      "start": 36.26,
+      "end": 38.5,
+      "en": "January 81 the fuck does",
+      "vi": "81 tháng 1 thì có."
+    },
+    {
+      "start": 39.38,
+      "end": 40.94,
+      "en": "Let's take a",
+      "vi": "Chúng ta hãy lấy một"
+    },
+    {
+      "start": 40.94,
+      "end": 44.54,
+      "en": "Take two more each",
+      "vi": "Lấy thêm hai cái nữa đi."
+    },
+    {
+      "start": 44.74,
+      "end": 46.74,
+      "en": "Jordan",
+      "vi": "Giô - đanh"
+    },
+    {
+      "start": 47.02,
+      "end": 53.11,
+      "en": "You two retards doing we're working out",
+      "vi": "Hai thằng thiểu năng tụi mày đang tập thể dục."
+    },
+    {
+      "start": 54.15,
+      "end": 62.76,
+      "en": "We're both Dito's on the phone. Okay. Okay. Okay. Hey, what's going on Jordan? Listen to me clearly?",
+      "vi": "Nghe rõ chưa?"
+    },
+    {
+      "start": 62.76,
+      "end": 65.68,
+      "en": "I cannot talk to you on this phone. I have to talk to you",
+      "vi": "Tôi không thể nói chuyện với anh qua điện thoại này, tôi phải nói chuyện với anh."
+    },
+    {
+      "start": 69.28,
+      "end": 75.52,
+      "en": "House Jordan and they call me from a pay phone. This is not a fucking joke Jordan. Yeah. Yeah. Yeah",
+      "vi": "House Jordan và họ gọi cho tôi từ một điện thoại công cộng."
+    },
+    {
+      "start": 77.78,
+      "end": 81.18,
+      "en": "Listen I don't know what the fuck is going on. I gotta go. Is everything okay Jordan?",
+      "vi": "Nghe này, tôi không biết chuyện quái gì đang xảy ra, tôi phải đi."
+    },
+    {
+      "start": 81.46,
+      "end": 95.42,
+      "en": "The closest pay phone I could get to was at the Brookville Country Club",
+      "vi": "Điện thoại công cộng gần nhất mà tôi có thể nhận được là ở Câu lạc bộ Brookville Country"
+    },
+    {
+      "start": 96.46,
+      "end": 112.19,
+      "en": "It was a real Wasp stronghold just a mile down the road from my house. Hey, Bo, what's up? It's me",
+      "vi": "Đó là một pháo đài ong bắp cày cách nhà tôi một dặm."
+    },
+    {
+      "start": 112.19,
+      "end": 114.19,
+      "en": "What's going on? I'm at a pay phone. What's going on?",
+      "vi": "Có chuyện gì vậy?"
+    },
+    {
+      "start": 114.51,
+      "end": 118.19,
+      "en": "Please your little friend there Brad your little buddy. He's in jail",
+      "vi": "Làm ơn đi, anh bạn nhỏ của anh, Brad, anh ta đang ở trong tù."
+    },
+    {
+      "start": 119.19,
+      "end": 121.03,
+      "en": "What the fuck is he in jail for? What'd he do?",
+      "vi": "Anh ta vào tù làm gì?"
+    },
+    {
+      "start": 121.03,
+      "end": 124.51,
+      "en": "I don't know what he did my friends in Long Island told me he got picked up in some",
+      "vi": "Tôi không biết anh ta đã làm gì với bạn tôi ở Long Island nói với tôi rằng anh ta bị bắt trong một số"
+    },
+    {
+      "start": 125.23,
+      "end": 130.51,
+      "en": "Shopping mall. He got locked up. I wait wait. Did you see a shopping mall? Yeah, he was with Donnie",
+      "vi": "trung tâm mua sắm anh ta đã bị nhốt anh chờ đã anh có thấy trung tâm mua sắm anh ta đi với Donnie"
+    },
+    {
+      "start": 130.51,
+      "end": 132.51,
+      "en": "He was supposed to deliver some money than that",
+      "vi": "Đáng lẽ hắn phải giao ít tiền hơn thế chứ."
+    },
+    {
+      "start": 134.71,
+      "end": 140.43,
+      "en": "Listen to me don't go listen to me that guy denim that FBI agent guy. Somebody told me",
+      "vi": "Nghe tôi này, đừng nghe lời tôi gã đó, gã đặc vụ FBI, ai đó đã nói với tôi."
+    },
+    {
+      "start": 140.43,
+      "end": 143.17,
+      "en": "He's got your phones tapped your office in your home",
+      "vi": "Anh ta có điện thoại của bạn nghe lén điện thoại của bạn trong nhà của bạn"
+    },
+    {
+      "start": 143.17,
+      "end": 145.17,
+      "en": "I",
+      "vi": "I"
+    },
+    {
+      "start": 145.65,
+      "end": 147.65,
+      "en": "Got it",
+      "vi": "Hiểu rồi."
+    },
+    {
+      "start": 149.45,
+      "end": 155.41,
+      "en": "You didn't try to bribe this FBI agent did you know I didn't try to bribe an FBI agent",
+      "vi": "Anh không hề hối lộ đặc vụ FBI này. Anh biết tôi không hối lộ đặc vụ FBI."
+    },
+    {
+      "start": 155.41,
+      "end": 160.49,
+      "en": "You think I'm not stupid. No, what the fuck you say? I can't understand. Say that again. I said",
+      "vi": "Mày nghĩ tao không ngu tao nói gì tao đéo hiểu tao nói gì tao nói gì tao không hiểu tao nói gì tao nói tao không hiểu tao nói gì tao không biết tao nói gì tao ko phải là thằng ngu"
+    },
+    {
+      "start": 160.49,
+      "end": 162.49,
+      "en": "Oh, it's gonna be that's right",
+      "vi": "Oh, nó sẽ là rằng đó là đúng"
+    },
+    {
+      "start": 166.29,
+      "end": 168.29,
+      "en": "I said",
+      "vi": "Tôi nói"
+    },
+    {
+      "start": 168.29,
+      "end": 170.77,
+      "en": "I can't imagine a more FBI",
+      "vi": "Tôi không thể tưởng tượng ra FBI nào hơn nữa."
+    },
+    {
+      "start": 181.02,
+      "end": 186.1,
+      "en": "After 15 years in storage the lemons had developed a delayed fuse",
+      "vi": "Sau 15 năm lưu trữ chanh đã phát triển một cầu chì bị trì hoãn"
+    },
+    {
+      "start": 187.02,
+      "end": 190.48,
+      "en": "Took 90 minutes for these little fuckers to kick in but once they did",
+      "vi": "Phải mất 90 phút để mấy thằng khốn đó xông vào nhưng một khi chúng đã làm thế"
+    },
+    {
+      "start": 191.02,
+      "end": 196.06,
+      "en": "Pow I mean I had skipped the tingle phase and went straight to the drool phase",
+      "vi": "Pow tôi có nghĩa là tôi đã bỏ qua giai đoạn ngứa ngáy và đi thẳng đến giai đoạn chảy nước dãi"
+    },
+    {
+      "start": 196.34,
+      "end": 204.1,
+      "en": "These little bastards were so strong. I discovered a whole new phase the cerebral palsy phase",
+      "vi": "Tôi phát hiện ra một giai đoạn hoàn toàn mới của giai đoạn liệt não"
+    },
+    {
+      "start": 204.42,
+      "end": 208.53,
+      "en": "Come on, stand up",
+      "vi": "Nào, đứng dậy đi."
+    },
+    {
+      "start": 212.59,
+      "end": 214.59,
+      "en": "Okay, walking's out",
+      "vi": "Được rồi, đi thôi."
+    },
+    {
+      "start": 215.43,
+      "end": 257.11,
+      "en": "All right, think think what else is there? I can crawl I can crawl like Skylar the kid makes it look so goddamn easy",
+      "vi": "Được rồi, nghĩ xem còn gì nữa không?"
+    },
+    {
+      "start": 258.27,
+      "end": 273.1,
+      "en": "Roll I can roll",
+      "vi": "♪ Roll I can roll ♪ Tôi có thể lăn"
+    },
+    {
+      "start": 273.38,
+      "end": 404.77,
+      "en": "Huh less than a mile from home I drove as slow as I fucking could I'd seen Jell-O move fast",
+      "vi": "Tôi lái xe chậm nhất có thể. Tôi đã thấy thạch chạy nhanh."
+    },
+    {
+      "start": 410.93,
+      "end": 412.93,
+      "en": "You ate two million",
+      "vi": "Anh đã ăn hai triệu."
+    },
+    {
+      "start": 413.65,
+      "end": 414.85,
+      "en": "Later",
+      "vi": "Để sau đi."
+    },
+    {
+      "start": 414.85,
+      "end": 426.93,
+      "en": "Get off the phone get off the phone idiot pay two million. No, you don't hate two million Dunny",
+      "vi": "Bỏ điện thoại ra khỏi cái điện thoại ngu ngốc trả 2 triệu không, anh không ghét 2 triệu Dunny"
+    },
+    {
+      "start": 427.45,
+      "end": 433.87,
+      "en": "By some miracle I made it home alive not a scratch on me or the car",
+      "vi": "Bằng một phép màu nào đó, tôi đã sống sót trở về, không một vết trầy xước trên người tôi hay chiếc xe."
+    },
+    {
+      "start": 441.4,
+      "end": 443.4,
+      "en": "I",
+      "vi": "I"
+    },
+    {
+      "start": 443.4,
+      "end": 445.4,
+      "en": "I",
+      "vi": "I"
+    },
+    {
+      "start": 598.46,
+      "end": 634.32,
+      "en": "Something",
+      "vi": "Một cái gì đó"
+    }
+  ]
+}
