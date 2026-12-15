@@ -1,0 +1,33 @@
+{
+  "id": "simpsons-lisa-enters-mr-burns-arena",
+  "title": "Lisa Simpson Enters Mr. Burns' Arena | The Simpsons",
+  "category": "PHIM SONG NGỮ · THE SIMPSONS",
+  "description": "",
+  "duration": "03:52",
+  "durationSeconds": 232.014,
+  "poster": "./media/simpsons-lisa-enters-mr-burns-arena/poster.jpg",
+  "source": {
+    "type": "url",
+    "url": "./media/simpsons-lisa-enters-mr-burns-arena/video.mp4"
+  },
+  "captions": "./captions/simpsons-lisa-enters-mr-burns-arena.json",
+  "subtitleStatus": "machine_transcript_bilingual_unreviewed",
+  "sourceLanguage": "en",
+  "englishMode": "transcribed",
+  "presentation": {
+    "hideSourceLink": true,
+    "background": "film-blur",
+    "layout": "video-left-captions-right"
+  },
+  "qa": {
+    "stage": "pending_human_review",
+    "rightsConfirmed": false,
+    "englishReviewed": false,
+    "vietnameseReviewed": false,
+    "timingsReviewed": false,
+    "desktopMobileTested": false,
+    "approvedAt": "",
+    "videoTechnicalChecked": false,
+    "publicPreviewExplicitlyApproved": false
+  }
+}

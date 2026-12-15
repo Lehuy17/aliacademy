@@ -1,0 +1,246 @@
+{
+  "movieId": "simpsons-lisa-enters-mr-burns-arena",
+  "duration": 232.014,
+  "status": "machine_transcript_bilingual_unreviewed",
+  "sourceLanguage": "en",
+  "englishMode": "transcribed",
+  "source": "Whisper medium source transcription with VAD recovery and, for non-English audio, English speech translation; Marian EN-VI draft. Source-language transcript retained separately. Full contextual and source-audio review required.",
+  "translationReview": {
+    "stage": "draft",
+    "checkedCueCount": 0,
+    "audioVerified": false,
+    "unresolvedCueNumbers": [],
+    "reviewedBy": "",
+    "reviewedAt": ""
+  },
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 3.5,
+      "en": "We didn't have much in Springfield, but we always had water.",
+      "vi": "Chúng tôi không có nhiều đồ ăn ở hội chợ, nhưng chúng tôi luôn có nước."
+    },
+    {
+      "start": 3.5,
+      "end": 5.5,
+      "en": "Then one day, the rain stopped.",
+      "vi": "Rồi một ngày, mưa dừng lại."
+    },
+    {
+      "start": 5.5,
+      "end": 7.0,
+      "en": "Then the rivers dried up.",
+      "vi": "Sau đó, các con sông khô cạn."
+    },
+    {
+      "start": 7.0,
+      "end": 10.0,
+      "en": "And a drought of Chicago Cubs proportions began.",
+      "vi": "Và tỷ lệ hạn hán ở Chicago đã bắt đầu."
+    },
+    {
+      "start": 19.65,
+      "end": 21.65,
+      "en": "Attention, friends and neighbors.",
+      "vi": "Chú ý, bạn bè và hàng xóm."
+    },
+    {
+      "start": 21.65,
+      "end": 24.65,
+      "en": "As you know, I possess all the remaining water.",
+      "vi": "Như anh đã biết, tôi sở hữu tất cả các nguồn nước còn lại."
+    },
+    {
+      "start": 24.65,
+      "end": 34.5,
+      "en": "Why do we keep reelecting this guy?",
+      "vi": "Tại sao chúng ta vẫn tiếp tục bầu chọn anh chàng này?"
+    },
+    {
+      "start": 34.5,
+      "end": 36.5,
+      "en": "To take your mind off your troubles,",
+      "vi": "Để giúp cô quên đi những rắc rối của mình,"
+    },
+    {
+      "start": 36.5,
+      "end": 40.5,
+      "en": "I will sponsor a no-holds-barred battle to the death among our cutest children.",
+      "vi": "Tôi sẽ tài trợ cho một trận chiến không ai chống lại được tới chết giữa những đứa trẻ xinh đẹp nhất của chúng ta."
+    },
+    {
+      "start": 40.5,
+      "end": 41.5,
+      "en": "Makes sense.",
+      "vi": "Hợp lý đấy."
+    },
+    {
+      "start": 41.5,
+      "end": 43.5,
+      "en": "What sickos want to see ugly kids die?",
+      "vi": "Bọn bệnh hoạn nào lại muốn thấy những đứa trẻ xấu xí chết chứ?"
+    },
+    {
+      "start": 44.5,
+      "end": 48.5,
+      "en": "One child from each neighborhood will be selected to compete as their champion.",
+      "vi": "Một đứa trẻ trong mỗi khu phố sẽ được chọn để thi đấu với tư cách là nhà vô địch."
+    },
+    {
+      "start": 48.5,
+      "end": 57.64,
+      "en": "The last child standing on a pile of his fallen trumps will win a day of aquatic fun at my personal reservoir.",
+      "vi": "Đứa trẻ cuối cùng đứng trên một đống quân bài của hắn sẽ thắng một ngày vui vẻ ở hồ chứa nước cá nhân của tôi."
+    },
+    {
+      "start": 57.64,
+      "end": 59.64,
+      "en": "Good luck to you all.",
+      "vi": "Chúc mọi người may mắn."
+    },
+    {
+      "start": 59.64,
+      "end": 76.33,
+      "en": "Just died.",
+      "vi": "Vừa mới chết."
+    },
+    {
+      "start": 78.33,
+      "end": 79.33,
+      "en": "Who are you?",
+      "vi": "Anh là ai?"
+    },
+    {
+      "start": 79.33,
+      "end": 82.33,
+      "en": "They call me Homish. I'm your coach.",
+      "vi": "Họ gọi tôi là Homish, tôi là huấn luyện viên của anh."
+    },
+    {
+      "start": 82.33,
+      "end": 85.33,
+      "en": "Huh. It's hard to believe you could coach anyone.",
+      "vi": "Thật khó tin là anh có thể huấn luyện ai đó."
+    },
+    {
+      "start": 85.33,
+      "end": 90.33,
+      "en": "If you don't think I can, try watching just a few of the hundreds of movies with characters like me.",
+      "vi": "Nếu bạn không nghĩ rằng tôi có thể, hãy cố gắng chỉ một vài trong số hàng trăm bộ phim với những nhân vật như tôi."
+    },
+    {
+      "start": 92.33,
+      "end": 96.33,
+      "en": "Welcome, children. The games will begin in ten seconds.",
+      "vi": "Chào mừng các con, trận đấu sẽ bắt đầu trong 10 giây nữa."
+    },
+    {
+      "start": 96.33,
+      "end": 98.33,
+      "en": "Do not step off your pedestals before...",
+      "vi": "Đừng bước ra khỏi bệ trước khi..."
+    },
+    {
+      "start": 98.33,
+      "end": 108.56,
+      "en": "Before what? What? What did I miss?",
+      "vi": "Trước khi làm gì? Tôi đã bỏ lỡ điều gì?"
+    },
+    {
+      "start": 108.56,
+      "end": 109.56,
+      "en": "Oh.",
+      "vi": "Oh."
+    },
+    {
+      "start": 115.39,
+      "end": 118.39,
+      "en": "The only thing I want to kill is your sadness.",
+      "vi": "Thứ duy nhất tôi muốn giết là nỗi buồn của cô."
+    },
+    {
+      "start": 118.39,
+      "end": 121.39,
+      "en": "My name is Peter, like the healthy bread.",
+      "vi": "Tên tôi là Peter, giống như bánh mì lành mạnh."
+    },
+    {
+      "start": 121.39,
+      "end": 125.39,
+      "en": "My name is also Peter, like the animal rights organization.",
+      "vi": "Tên tôi cũng là Peter, giống như tổ chức quyền động vật."
+    },
+    {
+      "start": 125.39,
+      "end": 134.41,
+      "en": "Did someone order two dead kids?",
+      "vi": "Có ai gọi 2 đứa trẻ chết chưa?"
+    },
+    {
+      "start": 146.0,
+      "end": 148.0,
+      "en": "You can come out now, Homish.",
+      "vi": "Bây giờ anh có thể ra ngoài được rồi, Homish."
+    },
+    {
+      "start": 148.0,
+      "end": 149.0,
+      "en": "What about all the birds?",
+      "vi": "Mấy con chim thì sao?"
+    },
+    {
+      "start": 149.0,
+      "end": 150.0,
+      "en": "That was me.",
+      "vi": "Đó là tôi."
+    },
+    {
+      "start": 153.0,
+      "end": 163.87,
+      "en": "We could topple burns.",
+      "vi": "Chúng ta có thể dập lửa."
+    },
+    {
+      "start": 163.87,
+      "end": 166.87,
+      "en": "Or we could do it peacefully at the ballot box.",
+      "vi": "Hoặc chúng ta có thể làm điều đó một cách hòa bình tại hộp bỏ phiếu."
+    },
+    {
+      "start": 166.87,
+      "end": 170.87,
+      "en": "Ned, that noggin of yours is just what we need.",
+      "vi": "Ned, cái đầu của anh chính là thứ chúng tôi cần."
+    },
+    {
+      "start": 170.87,
+      "end": 207.54,
+      "en": "We really should have left it in the reservoir.",
+      "vi": "Lẽ ra chúng ta nên để nó trong hồ chứa nước."
+    },
+    {
+      "start": 207.54,
+      "end": 210.54,
+      "en": "It was all for nothing. We're doomed.",
+      "vi": "Tất cả chỉ là vô nghĩa, chúng ta tiêu rồi."
+    },
+    {
+      "start": 211.54,
+      "end": 221.38,
+      "en": "Could be worse.",
+      "vi": "Có thể còn tệ hơn."
+    },
+    {
+      "start": 221.38,
+      "end": 227.73,
+      "en": "Me and my big mouth.",
+      "vi": "Tôi và cái miệng bự của tôi."
+    },
+    {
+      "start": 227.73,
+      "end": 230.73,
+      "en": "I just donated the winter clothes.",
+      "vi": "Tôi vừa tặng quần áo mùa đông."
+    }
+  ]
+}
