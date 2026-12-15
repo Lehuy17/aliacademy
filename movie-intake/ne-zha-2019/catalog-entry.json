@@ -1,0 +1,33 @@
+{
+  "id": "ne-zha-2019",
+  "title": "Ne Zha (2019)",
+  "category": "PHIM SONG NGỮ · NE ZHA",
+  "description": "",
+  "duration": "02:30",
+  "durationSeconds": 150.373,
+  "poster": "./media/ne-zha-2019/poster.jpg",
+  "source": {
+    "type": "url",
+    "url": "./media/ne-zha-2019/video.mp4"
+  },
+  "captions": "./captions/ne-zha-2019.json",
+  "subtitleStatus": "machine_transcript_bilingual_unreviewed",
+  "sourceLanguage": "en",
+  "englishMode": "transcribed",
+  "presentation": {
+    "hideSourceLink": true,
+    "background": "film-blur",
+    "layout": "video-left-captions-right"
+  },
+  "qa": {
+    "stage": "pending_human_review",
+    "rightsConfirmed": false,
+    "englishReviewed": false,
+    "vietnameseReviewed": false,
+    "timingsReviewed": false,
+    "desktopMobileTested": false,
+    "approvedAt": "",
+    "videoTechnicalChecked": false,
+    "publicPreviewExplicitlyApproved": false
+  }
+}

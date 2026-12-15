@@ -1,0 +1,126 @@
+{
+  "movieId": "ne-zha-2019",
+  "duration": 150.373,
+  "status": "machine_transcript_bilingual_unreviewed",
+  "sourceLanguage": "en",
+  "englishMode": "transcribed",
+  "source": "Whisper medium source transcription with VAD recovery and, for non-English audio, English speech translation; Marian EN-VI draft. Source-language transcript retained separately. Full contextual and source-audio review required.",
+  "translationReview": {
+    "stage": "draft",
+    "checkedCueCount": 0,
+    "audioVerified": false,
+    "unresolvedCueNumbers": [],
+    "reviewedBy": "",
+    "reviewedAt": ""
+  },
+  "cues": [
+    {
+      "start": 1.9,
+      "end": 4.9,
+      "en": "Don't scare her too big, Meanie!",
+      "vi": "Đừng làm cô ấy sợ quá, quỷ sứ!"
+    },
+    {
+      "start": 4.9,
+      "end": 6.9,
+      "en": "Go on, there's a good pearl!",
+      "vi": "Đi đi, đó là một viên ngọc trai tốt!"
+    },
+    {
+      "start": 6.9,
+      "end": 8.9,
+      "en": "I'm here, here, boy!",
+      "vi": "Tao đây, nhóc!"
+    },
+    {
+      "start": 9.9,
+      "end": 10.9,
+      "en": "My girl!",
+      "vi": "Con gái tôi!"
+    },
+    {
+      "start": 24.18,
+      "end": 39.9,
+      "en": "Energy!",
+      "vi": "Năng lượng!"
+    },
+    {
+      "start": 39.9,
+      "end": 52.88,
+      "en": "You bruised my money maker!",
+      "vi": "Mày làm người làm ra tiền của tao bầm dập!"
+    },
+    {
+      "start": 52.88,
+      "end": 53.88,
+      "en": "Someone needs a time out!",
+      "vi": "Ai đó cần nghỉ ngơi một chút!"
+    },
+    {
+      "start": 55.88,
+      "end": 67.23,
+      "en": "Hit me now, I dare ya!",
+      "vi": "Đánh tao đi, tao thách mày đấy!"
+    },
+    {
+      "start": 76.98,
+      "end": 77.98,
+      "en": "That was just...",
+      "vi": "Chỉ là..."
+    },
+    {
+      "start": 77.98,
+      "end": 78.98,
+      "en": "...a man around?",
+      "vi": "...một người đàn ông xung quanh?"
+    },
+    {
+      "start": 84.62,
+      "end": 121.06,
+      "en": "I split the Chaos Pearl into two parts.",
+      "vi": "Tôi đã chia Ngọc Trai Hỗn Độn thành 2 phần."
+    },
+    {
+      "start": 121.06,
+      "end": 124.06,
+      "en": "The Spirit Pearl and the Demon Pill.",
+      "vi": "Ngọc Trai Hồn Ma và Quỷ Ma."
+    },
+    {
+      "start": 124.06,
+      "end": 128.06,
+      "en": "The Demon Pill is dangerous and nearly indestructible.",
+      "vi": "Ma quỷ rất nguy hiểm và gần như không thể phá hủy."
+    },
+    {
+      "start": 128.06,
+      "end": 131.06,
+      "en": "I'm casting a heaven-made curse.",
+      "vi": "Tôi sẽ đưa ra một lời nguyền thiên đường."
+    },
+    {
+      "start": 131.06,
+      "end": 136.06,
+      "en": "A lightning bolt that will seek out and destroy it in three years time.",
+      "vi": "Một tia chớp sẽ tìm kiếm và phá hủy nó trong 3 năm."
+    },
+    {
+      "start": 136.06,
+      "end": 140.06,
+      "en": "Until that day, you must stay vigilant and watch over it.",
+      "vi": "Cho đến ngày đó, con phải cảnh giác và canh chừng nó."
+    },
+    {
+      "start": 140.06,
+      "end": 144.06,
+      "en": "Li Jing has won my favor in battle.",
+      "vi": "Lý Tĩnh đã giành được sự ủng hộ của ta trên chiến trường."
+    },
+    {
+      "start": 144.06,
+      "end": 150.06,
+      "en": "And so, the Spirit Pearl will be reincarnated into his third-born son.",
+      "vi": "Và rồi, Ngọc Trai Thần sẽ được đầu thai vào đứa con trai thứ ba của ông ấy."
+    }
+  ]
+}
