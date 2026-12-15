@@ -1,0 +1,204 @@
+{
+  "movieId": "ben-10-first-time-with-omnitrix",
+  "duration": 370.614,
+  "status": "machine_transcript_bilingual_unreviewed",
+  "sourceLanguage": "en",
+  "englishMode": "transcribed",
+  "source": "Whisper medium source transcription with VAD recovery and, for non-English audio, English speech translation; Marian EN-VI draft. Source-language transcript retained separately. Full contextual and source-audio review required.",
+  "translationReview": {
+    "stage": "draft",
+    "checkedCueCount": 0,
+    "audioVerified": false,
+    "unresolvedCueNumbers": [],
+    "reviewedBy": "",
+    "reviewedAt": ""
+  },
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 5.28,
+      "en": "Oh man, this is going to be the worst vacation ever. I might as well have gone to summer school.",
+      "vi": "Ôi trời, đây sẽ là kỳ nghỉ tồi tệ nhất từ trước đến giờ."
+    },
+    {
+      "start": 8.78,
+      "end": 48.98,
+      "en": "Star! Not a light or something. What's a watch doing in outer space?",
+      "vi": "Star, không phải ánh sáng hay cái gì đó."
+    },
+    {
+      "start": 65.2,
+      "end": 70.24,
+      "en": "Ben's been gone a while. Well, I guess he can't get into too much trouble out here.",
+      "vi": "Ben đi vắng một thời gian rồi."
+    },
+    {
+      "start": 70.24,
+      "end": 74.4,
+      "en": "Unless he wound up barefoot. Yeah, I can dream, can't I?",
+      "vi": "Trừ khi anh ta đi chân đất."
+    },
+    {
+      "start": 74.4,
+      "end": 123.7,
+      "en": "Fire? And I'm okay. I'm totally hot.",
+      "vi": "Và tôi không sao, tôi hoàn toàn nóng bỏng."
+    },
+    {
+      "start": 126.74,
+      "end": 143.95,
+      "en": "What am I talking about? I can head. Wait!",
+      "vi": "Tôi đang nói về cái gì vậy?"
+    },
+    {
+      "start": 161.41,
+      "end": 165.89,
+      "en": "Looks like the start of a forest fire. We better let the ranger station know.",
+      "vi": "Chúng ta nên báo cho sở kiểm lâm biết."
+    },
+    {
+      "start": 165.89,
+      "end": 170.21,
+      "en": "Probably some darn fool camper out there messing around with something he shouldn't.",
+      "vi": "Có lẽ mấy thằng cắm trại ngu ngốc ngoài kia đang đùa giỡn với thứ gì đó mà hắn không nên làm."
+    },
+    {
+      "start": 171.17,
+      "end": 201.98,
+      "en": "Ben, better take this. If it weren't so not cool. I know I look weird,",
+      "vi": "Ben, lấy cái này đi."
+    },
+    {
+      "start": 201.98,
+      "end": 227.15,
+      "en": "but there's no reason to be scared. Don't even think about it, freak.",
+      "vi": "Nhưng không có lý do gì để sợ cả."
+    },
+    {
+      "start": 227.15,
+      "end": 237.2,
+      "en": "When I was walking, this meteor fell from the sky and almost munched me.",
+      "vi": "Khi tôi đi bộ, thiên thạch rơi từ trên trời xuống và gần như cắn xé tôi."
+    },
+    {
+      "start": 237.2,
+      "end": 241.6,
+      "en": "Except that it wasn't a meteor or a satellite, but this cool watch thing had jumped up onto my wrist.",
+      "vi": "Ngoại trừ việc đó không phải là thiên thạch hay vệ tinh, nhưng cái đồng hồ tuyệt vời này đã nhảy lên cổ tay tôi."
+    },
+    {
+      "start": 241.6,
+      "end": 244.0,
+      "en": "And when I tried to get it off, I suddenly was on fire.",
+      "vi": "Và khi tôi cố gỡ nó ra, đột nhiên tôi bốc cháy."
+    },
+    {
+      "start": 244.0,
+      "end": 247.52,
+      "en": "Only it didn't hurt when I was accidentally starting this mega forest fire.",
+      "vi": "Chỉ có điều nó không đau khi tôi vô tình đốt cháy khu rừng này."
+    },
+    {
+      "start": 247.6,
+      "end": 252.48,
+      "en": "Gwen, are you all right? What, in blazes? Hey, Grandpa, guess who?",
+      "vi": "Gwen, cô không sao chứ?"
+    },
+    {
+      "start": 253.12,
+      "end": 276.74,
+      "en": "It's me, Grandpa. The watch should be right down.",
+      "vi": "Là tôi đây, ông Nội, đồng hồ phải ở ngay dưới."
+    },
+    {
+      "start": 276.74,
+      "end": 288.32,
+      "en": "The Omnitrix! I found it.",
+      "vi": "Tôi tìm thấy nó rồi."
+    },
+    {
+      "start": 288.32,
+      "end": 292.32,
+      "en": "No, I found it first. Well, it's way too big for you, shrimp.",
+      "vi": "Không, tôi tìm thấy nó trước."
+    },
+    {
+      "start": 293.2,
+      "end": 296.48,
+      "en": "It's the most powerful thing in the universe. Now hand it over.",
+      "vi": "Đó là thứ quyền lực nhất trong vũ trụ."
+    },
+    {
+      "start": 297.76,
+      "end": 301.36,
+      "en": "Only if you say please. Please.",
+      "vi": "Chỉ khi nào anh nói xin vui lòng."
+    },
+    {
+      "start": 302.16,
+      "end": 305.52,
+      "en": "Actually, pretty please. Pretty please.",
+      "vi": "Thực ra, làm ơn, làm ơn."
+    },
+    {
+      "start": 308.42,
+      "end": 311.78,
+      "en": "This is so not fair. I wonder how it works.",
+      "vi": "Thật không công bằng, tôi tự hỏi nó hoạt động như thế nào."
+    },
+    {
+      "start": 312.42,
+      "end": 316.9,
+      "en": "Be really careful. Only a trained pro like me can control it.",
+      "vi": "Chỉ có một chuyên gia như tôi mới có thể kiểm soát được nó."
+    },
+    {
+      "start": 317.94,
+      "end": 321.46,
+      "en": "You? A trained pro? More like a trained seal.",
+      "vi": "Một chuyên gia chuyên nghiệp được huấn luyện, giống như một con dấu được huấn luyện."
+    },
+    {
+      "start": 323.38,
+      "end": 335.78,
+      "en": "Get back here! I'm on fire, but I don't feel like it.",
+      "vi": "Quay lại đây, tôi đang bốc cháy, nhưng tôi không cảm thấy như vậy."
+    },
+    {
+      "start": 335.78,
+      "end": 340.42,
+      "en": "Cause your heat blast. You control fire. Fireballs. Fire breath.",
+      "vi": "Vì sức nóng của cậu, cậu điều khiển được lửa."
+    },
+    {
+      "start": 341.06,
+      "end": 342.74,
+      "en": "That sounds fun.",
+      "vi": "Nghe vui đấy."
+    },
+    {
+      "start": 342.74,
+      "end": 345.06,
+      "en": "Careful. You could start a forest fire.",
+      "vi": "Cẩn thận, anh có thể đốt rừng."
+    },
+    {
+      "start": 345.94,
+      "end": 349.94,
+      "en": "Only an idiot would set the forest on fire. Now out of my way.",
+      "vi": "Chỉ có thằng ngu mới đốt cháy rừng."
+    },
+    {
+      "start": 349.94,
+      "end": 365.54,
+      "en": "Took me like a month to learn how to do that with heat blast.",
+      "vi": "Tôi mất cả tháng để học cách làm điều đó với những vụ nổ nhiệt."
+    },
+    {
+      "start": 366.26,
+      "end": 370.5,
+      "en": "Hey, when you've got it, you've got it. And it looks like I've got this down.",
+      "vi": "Này, khi anh có nó, anh sẽ có nó, và có vẻ như tôi có cái này."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "ben-10-first-time-with-omnitrix",
+  "title": "First Time with Omnitrix! | Ben 10",
+  "category": "PHIM SONG NGỮ · BEN 10",
+  "description": "",
+  "duration": "06:11",
+  "durationSeconds": 370.614,
+  "poster": "./media/ben-10-first-time-with-omnitrix/poster.jpg",
+  "source": {
+    "type": "url",
+    "url": "./media/ben-10-first-time-with-omnitrix/video.mp4"
+  },
+  "captions": "./captions/ben-10-first-time-with-omnitrix.json",
+  "subtitleStatus": "machine_transcript_bilingual_unreviewed",
+  "sourceLanguage": "en",
+  "englishMode": "transcribed",
+  "presentation": {
+    "hideSourceLink": true,
+    "background": "film-blur",
+    "layout": "video-left-captions-right"
+  },
+  "qa": {
+    "stage": "pending_human_review",
+    "rightsConfirmed": false,
+    "englishReviewed": false,
+    "vietnameseReviewed": false,
+    "timingsReviewed": false,
+    "desktopMobileTested": false,
+    "approvedAt": "",
+    "videoTechnicalChecked": false,
+    "publicPreviewExplicitlyApproved": false
+  }
+}
