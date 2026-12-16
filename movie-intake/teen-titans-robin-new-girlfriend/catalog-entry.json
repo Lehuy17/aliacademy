@@ -1,0 +1,33 @@
+{
+  "id": "teen-titans-robin-new-girlfriend",
+  "title": "Robin's New Girlfriend | Teen Titans",
+  "category": "PHIM SONG NGỮ · TEEN TITANS",
+  "description": "",
+  "duration": "08:01",
+  "durationSeconds": 480.584,
+  "poster": "./media/teen-titans-robin-new-girlfriend/poster.jpg",
+  "source": {
+    "type": "url",
+    "url": "./media/teen-titans-robin-new-girlfriend/video.mp4"
+  },
+  "captions": "./captions/teen-titans-robin-new-girlfriend.json",
+  "subtitleStatus": "machine_transcript_bilingual_unreviewed",
+  "sourceLanguage": "en",
+  "englishMode": "transcribed",
+  "presentation": {
+    "hideSourceLink": true,
+    "background": "film-blur",
+    "layout": "video-left-captions-right"
+  },
+  "qa": {
+    "stage": "pending_human_review",
+    "rightsConfirmed": false,
+    "englishReviewed": false,
+    "vietnameseReviewed": false,
+    "timingsReviewed": false,
+    "desktopMobileTested": false,
+    "approvedAt": "",
+    "videoTechnicalChecked": false,
+    "publicPreviewExplicitlyApproved": false
+  }
+}

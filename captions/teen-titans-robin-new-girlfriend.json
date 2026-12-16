@@ -1,0 +1,396 @@
+{
+  "movieId": "teen-titans-robin-new-girlfriend",
+  "duration": 480.584,
+  "status": "machine_transcript_bilingual_unreviewed",
+  "sourceLanguage": "en",
+  "englishMode": "transcribed",
+  "source": "Whisper medium source transcription with VAD recovery and, for non-English audio, English speech translation; Marian EN-VI draft. Source-language transcript retained separately. Full contextual and source-audio review required.",
+  "translationReview": {
+    "stage": "draft",
+    "checkedCueCount": 0,
+    "audioVerified": false,
+    "unresolvedCueNumbers": [],
+    "reviewedBy": "",
+    "reviewedAt": ""
+  },
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 12.0,
+      "en": "My demands are simple. The city will declare me ruler, the Teen Titans will surrender, and Robin will take this lovely young lady to her junior prom.",
+      "vi": "Yêu cầu của tôi rất đơn giản. và Robin sẽ đưa cô gái trẻ này đến buổi khiêu vũ của cô ấy."
+    },
+    {
+      "start": 12.0,
+      "end": 15.0,
+      "en": "Hi, Robbie Poo!",
+      "vi": "Chào, Robbie Poo!"
+    },
+    {
+      "start": 15.0,
+      "end": 18.0,
+      "en": "Um, what was that last part again?",
+      "vi": "Đoạn cuối là gì ấy nhỉ?"
+    },
+    {
+      "start": 18.0,
+      "end": 23.0,
+      "en": "Robin, who is this girl? And why does she call you Poo?",
+      "vi": "Robin, cô gái này là ai vậy?"
+    },
+    {
+      "start": 23.0,
+      "end": 29.0,
+      "en": "Her name is Kitten, and you will take her to prom!",
+      "vi": "Tên cô ấy là Kiten, và cậu sẽ đưa cô ấy đến buổi khiêu vũ!"
+    },
+    {
+      "start": 29.0,
+      "end": 36.0,
+      "en": "This prom is some manner of duel, yes? Robin eagerly accepts!",
+      "vi": "Buổi khiêu vũ này là một kiểu đấu tay đôi, phải không Robin?"
+    },
+    {
+      "start": 36.0,
+      "end": 40.0,
+      "en": "It's not a duel, Star. It's a date.",
+      "vi": "Đây không phải là cuộc đấu tay đôi, Star."
+    },
+    {
+      "start": 40.0,
+      "end": 56.11,
+      "en": "We're going to need a minute.",
+      "vi": "Chúng ta cần một phút."
+    },
+    {
+      "start": 56.11,
+      "end": 59.11,
+      "en": "Cyborg, report! How bad is it?",
+      "vi": "Cyborg, báo cáo đi!"
+    },
+    {
+      "start": 59.11,
+      "end": 64.11,
+      "en": "Bad! Can't hold them off much longer! If you're gonna do something, do it quick!",
+      "vi": "Không thể cầm chân chúng lâu hơn nữa, nếu muốn làm gì thì làm nhanh lên."
+    },
+    {
+      "start": 64.11,
+      "end": 68.38,
+      "en": "Such a distasteful-",
+      "vi": "Thật đáng ghét..."
+    },
+    {
+      "start": 68.38,
+      "end": 70.38,
+      "en": "I have to do it.",
+      "vi": "Tôi phải làm điều đó."
+    },
+    {
+      "start": 70.38,
+      "end": 71.38,
+      "en": "What?!",
+      "vi": "Cái gì?"
+    },
+    {
+      "start": 71.38,
+      "end": 77.38,
+      "en": "It's the only way to save the bridge. The only way to give us enough time to stop Killer Moth.",
+      "vi": "Đó là cách duy nhất để cứu cây cầu, cách duy nhất để chúng ta có đủ thời gian để ngăn chặn Killer Moth."
+    },
+    {
+      "start": 77.38,
+      "end": 81.26,
+      "en": "But, but-",
+      "vi": "Nhưng, nhưng..."
+    },
+    {
+      "start": 81.26,
+      "end": 86.26,
+      "en": "I have to, Starfire. No matter how much I don't want to.",
+      "vi": "Tôi phải làm thế, Starfire, cho dù tôi không muốn thế nào đi nữa."
+    },
+    {
+      "start": 86.26,
+      "end": 88.26,
+      "en": "And I really don't want to.",
+      "vi": "Và tôi thực sự không muốn."
+    },
+    {
+      "start": 88.26,
+      "end": 93.71,
+      "en": "We have a deal.",
+      "vi": "Chúng ta đã thỏa thuận."
+    },
+    {
+      "start": 93.71,
+      "end": 95.71,
+      "en": "I'll take the girl to prom.",
+      "vi": "Tôi sẽ đưa cô gái đến vũ hội."
+    },
+    {
+      "start": 95.71,
+      "end": 98.71,
+      "en": "Don't tell me. Ask her.",
+      "vi": "Đừng nói với tôi, hỏi cô ấy đi."
+    },
+    {
+      "start": 98.71,
+      "end": 99.71,
+      "en": "You've gotta be-",
+      "vi": "Anh phải..."
+    },
+    {
+      "start": 99.71,
+      "end": 101.71,
+      "en": "Do it!",
+      "vi": "Làm đi!"
+    },
+    {
+      "start": 101.71,
+      "end": 103.71,
+      "en": "Kitten, was it?",
+      "vi": "Kiten, phải không?"
+    },
+    {
+      "start": 103.71,
+      "end": 105.71,
+      "en": "Meow.",
+      "vi": "Meo."
+    },
+    {
+      "start": 105.71,
+      "end": 109.71,
+      "en": "Right. Will you go with me to the prom?",
+      "vi": "Em sẽ đi với anh đến buổi khiêu vũ chứ?"
+    },
+    {
+      "start": 109.71,
+      "end": 138.02,
+      "en": "Second thought, maybe I will need saving it.",
+      "vi": "Nghĩ lại, có lẽ tôi sẽ cần cứu nó."
+    },
+    {
+      "start": 138.02,
+      "end": 149.66,
+      "en": "You look handsome!",
+      "vi": "Trông anh đẹp trai quá!"
+    },
+    {
+      "start": 149.66,
+      "end": 151.66,
+      "en": "Come, let me on my dress.",
+      "vi": "Lại đây, mặc áo cho tôi."
+    },
+    {
+      "start": 151.66,
+      "end": 152.66,
+      "en": "No.",
+      "vi": "Không."
+    },
+    {
+      "start": 152.66,
+      "end": 154.66,
+      "en": "Do it! Or else.",
+      "vi": "Làm đi, không thì làm."
+    },
+    {
+      "start": 154.66,
+      "end": 156.66,
+      "en": "Nice dress.",
+      "vi": "Váy đẹp đấy."
+    },
+    {
+      "start": 156.66,
+      "end": 165.06,
+      "en": "Such a gentleman! Not at all like my worthless ex-boyfriend, Finn!",
+      "vi": "Không giống bạn trai cũ vô dụng của tôi, Finn!"
+    },
+    {
+      "start": 165.06,
+      "end": 170.06,
+      "en": "Now take my arm, lead me in, and would it kill you to smile?",
+      "vi": "Bây giờ nắm lấy tay tôi, dẫn tôi vào, và nó có giết anh để mỉm cười không?"
+    },
+    {
+      "start": 170.06,
+      "end": 173.85,
+      "en": "Maybe.",
+      "vi": "Có thể."
+    },
+    {
+      "start": 173.85,
+      "end": 199.42,
+      "en": "Dance.",
+      "vi": "Dance."
+    },
+    {
+      "start": 199.42,
+      "end": 201.42,
+      "en": "I don't dance.",
+      "vi": "Tôi không nhảy."
+    },
+    {
+      "start": 201.42,
+      "end": 206.42,
+      "en": "Come on, Robby Poo. You've never, ever danced before.",
+      "vi": "Anh chưa từng nhảy bao giờ."
+    },
+    {
+      "start": 206.42,
+      "end": 209.42,
+      "en": "Tried it once. Didn't like it.",
+      "vi": "Đã thử một lần, không thích."
+    },
+    {
+      "start": 209.42,
+      "end": 213.42,
+      "en": "Fine. Then I can have the whole city destroyed.",
+      "vi": "Rồi tôi có thể phá hủy cả thành phố."
+    },
+    {
+      "start": 213.42,
+      "end": 218.42,
+      "en": "Or we can just skip straight to the kissing.",
+      "vi": "Hoặc chúng ta có thể nhảy thẳng đến hôn nhau."
+    },
+    {
+      "start": 218.42,
+      "end": 220.42,
+      "en": "Wanna dance?",
+      "vi": "Muốn nhảy không?"
+    },
+    {
+      "start": 222.42,
+      "end": 223.42,
+      "en": "Ah!",
+      "vi": "Ah!"
+    },
+    {
+      "start": 223.42,
+      "end": 235.54,
+      "en": "Um, could we have some punch?",
+      "vi": "Um, chúng ta có thể uống chút rượu không?"
+    },
+    {
+      "start": 235.54,
+      "end": 243.88,
+      "en": "Okay, that's over.",
+      "vi": "Được rồi, kết thúc rồi."
+    },
+    {
+      "start": 243.88,
+      "end": 260.89,
+      "en": "Another slow dance!",
+      "vi": "Một điệu nhảy chậm nữa!"
+    },
+    {
+      "start": 260.89,
+      "end": 264.89,
+      "en": "From now on, Robby Poo, this'll always be our song!",
+      "vi": "Kể từ bây giờ, Robby Poo, đây sẽ luôn là bài hát của chúng ta!"
+    },
+    {
+      "start": 264.89,
+      "end": 267.89,
+      "en": "Please tell me you guys have found Killer Moth.",
+      "vi": "Làm ơn nói với tôi là các anh đã tìm thấy Killer Moth."
+    },
+    {
+      "start": 267.89,
+      "end": 271.89,
+      "en": "Not yet, but we tracked down your girlfriend's home address.",
+      "vi": "Chưa, nhưng chúng tôi đã lần ra địa chỉ nhà bạn gái anh."
+    },
+    {
+      "start": 271.89,
+      "end": 275.17,
+      "en": "Kiss me.",
+      "vi": "Hôn em đi."
+    },
+    {
+      "start": 275.17,
+      "end": 280.17,
+      "en": "Sorry, I don't like you that way. Matter of fact, I just don't like you.",
+      "vi": "Xin lỗi, tôi không thích anh theo cách đó."
+    },
+    {
+      "start": 280.17,
+      "end": 282.17,
+      "en": "Yes! What?!",
+      "vi": "Đúng rồi, cái gì?"
+    },
+    {
+      "start": 282.17,
+      "end": 285.17,
+      "en": "Killer Moth's being taken down as we speak. We're done here.",
+      "vi": "Tên sát nhân Moth đang bị hạ ngay khi chúng ta đang nói chuyện, chúng ta xong việc ở đây rồi."
+    },
+    {
+      "start": 285.17,
+      "end": 292.05,
+      "en": "Calling the shots tonight, Robby Poo? I am!",
+      "vi": "Tối nay có gọi cảnh sát không, Robby Poo?"
+    },
+    {
+      "start": 292.05,
+      "end": 293.05,
+      "en": "Daddy?",
+      "vi": "Bố ơi?"
+    },
+    {
+      "start": 293.05,
+      "end": 298.99,
+      "en": "And unless you want me to let those nasty bugs do better...",
+      "vi": "Và trừ khi cô muốn tôi để mấy con bọ bẩn thỉu đó làm tốt hơn..."
+    },
+    {
+      "start": 314.3,
+      "end": 319.57,
+      "en": "Not even if you paid me.",
+      "vi": "Ngay cả khi anh trả tiền cho tôi."
+    },
+    {
+      "start": 323.2,
+      "end": 327.76,
+      "en": "That's your boyfriend?",
+      "vi": "Bạn trai cô đấy à?"
+    },
+    {
+      "start": 327.76,
+      "end": 330.76,
+      "en": "Get your hands off my girl!",
+      "vi": "Bỏ tay ra khỏi cô gái của tôi!"
+    },
+    {
+      "start": 334.76,
+      "end": 339.23,
+      "en": "Keep your legs off my boy!",
+      "vi": "Bỏ chân ra khỏi cậu bé của tôi!"
+    },
+    {
+      "start": 339.23,
+      "end": 341.23,
+      "en": "Robin, are you injured?",
+      "vi": "Robin, em có bị thương không?"
+    },
+    {
+      "start": 342.23,
+      "end": 346.79,
+      "en": "Best I've felt all day.",
+      "vi": "Tốt nhất là tôi cảm thấy cả ngày nay."
+    },
+    {
+      "start": 347.79,
+      "end": 349.79,
+      "en": "Let's hit the dips!",
+      "vi": "Chúng ta đi thôi!"
+    },
+    {
+      "start": 349.79,
+      "end": 469.74,
+      "en": "You yourself don't.",
+      "vi": "Bản thân anh thì không."
+    }
+  ]
+}
