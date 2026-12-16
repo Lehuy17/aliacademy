@@ -1,0 +1,144 @@
+{
+  "movieId": "pokemon-journeys-ash-goh-battle-mewtwo",
+  "duration": 380.181,
+  "status": "machine_transcript_bilingual_unreviewed",
+  "sourceLanguage": "en",
+  "englishMode": "transcribed",
+  "source": "Whisper medium source transcription with VAD recovery and, for non-English audio, English speech translation; Marian EN-VI draft. Source-language transcript retained separately. Full contextual and source-audio review required.",
+  "translationReview": {
+    "stage": "draft",
+    "checkedCueCount": 0,
+    "audioVerified": false,
+    "unresolvedCueNumbers": [],
+    "reviewedBy": "",
+    "reviewedAt": ""
+  },
+  "cues": [
+    {
+      "start": 0.18,
+      "end": 6.18,
+      "en": "Hey Mewtwo, I really want to battle you too. If I can defeat the world's strongest Pokemon",
+      "vi": "Này Mew two, tôi cũng muốn đấu với anh, nếu tôi có thể đánh bại được Pokemon mạnh nhất thế giới."
+    },
+    {
+      "start": 6.18,
+      "end": 8.74,
+      "en": "I'll be one step closer to Pokemon master",
+      "vi": "Tôi sẽ tiến thêm một bước nữa đến chỗ thầy Pokemon."
+    },
+    {
+      "start": 10.28,
+      "end": 13.54,
+      "en": "Will you battle us? Yeah Mewtwo, will you?",
+      "vi": "Anh sẽ chiến đấu với chúng tôi chứ?"
+    },
+    {
+      "start": 22.29,
+      "end": 23.89,
+      "en": "Fine",
+      "vi": "Được."
+    },
+    {
+      "start": 23.89,
+      "end": 25.49,
+      "en": "Alright",
+      "vi": "Được rồi."
+    },
+    {
+      "start": 25.49,
+      "end": 27.77,
+      "en": "Come at me with those dreams of yours",
+      "vi": "Hãy đến với tôi với những giấc mơ của bạn"
+    },
+    {
+      "start": 51.72,
+      "end": 53.72,
+      "en": "Pikachu, are you alright?",
+      "vi": "Pukachu, em không sao chứ?"
+    },
+    {
+      "start": 53.72,
+      "end": 67.4,
+      "en": "Yes, Cinderace!",
+      "vi": "Vâng, Cinderace!"
+    },
+    {
+      "start": 67.4,
+      "end": 82.74,
+      "en": "Pikachu, you blaze cat!",
+      "vi": "Pukachu, đồ mèo hoang!"
+    },
+    {
+      "start": 83.3,
+      "end": 280.71,
+      "en": "Okay, Cinderace!",
+      "vi": "Được rồi, Cinderace!"
+    },
+    {
+      "start": 280.71,
+      "end": 289.81,
+      "en": "Moments ago, Mewtwo spoke of dreams. The world is large. There are more Pokemon than you can imagine",
+      "vi": "Những khoảnh khắc trước đây, Mew2 nói về những giấc mơ thế giới rất rộng lớn có nhiều Pokemon hơn những gì bạn có thể tưởng tượng"
+    },
+    {
+      "start": 291.09,
+      "end": 294.77,
+      "en": "Knowing that, do you still want to chase those dreams of yours?",
+      "vi": "Biết được điều đó, anh vẫn muốn theo đuổi giấc mơ của anh sao?"
+    },
+    {
+      "start": 295.77,
+      "end": 298.77,
+      "en": "Of course we do! Till the end of time!",
+      "vi": "Tất nhiên là có, cho đến tận cùng thời gian."
+    },
+    {
+      "start": 298.77,
+      "end": 326.14,
+      "en": "Your bonds of friendship are authentic. Are those with no such bond?",
+      "vi": "Mối quan hệ bạn bè của anh là chân thực, không có mối quan hệ nào như vậy sao?"
+    },
+    {
+      "start": 326.14,
+      "end": 330.74,
+      "en": "When these Pokemon were scared of us, it was because humans had treated them badly?",
+      "vi": "Khi những người Pokemon này sợ chúng ta, đó là bởi vì con người đã đối xử tệ với họ?"
+    },
+    {
+      "start": 330.74,
+      "end": 336.85,
+      "en": "Mewtwo rescues Pokemon who've been mistreated",
+      "vi": "Đội cứu hộ Pokemon đã bị ngược đãi."
+    },
+    {
+      "start": 337.85,
+      "end": 339.85,
+      "en": "This is not a place for humans",
+      "vi": "Đây không phải là nơi dành cho con người."
+    },
+    {
+      "start": 339.85,
+      "end": 358.62,
+      "en": "However, you brought me enjoyment I haven't felt in a very long time",
+      "vi": "Tuy nhiên, bạn mang lại cho tôi niềm vui tôi đã không cảm thấy trong một thời gian rất dài"
+    },
+    {
+      "start": 358.62,
+      "end": 364.92,
+      "en": "You are weak, short-lived, incomplete creatures",
+      "vi": "Các ngươi là những sinh vật yếu đuối, sống ngắn ngủi, thiếu sót."
+    },
+    {
+      "start": 364.92,
+      "end": 375.49,
+      "en": "Yet it is for that reason you have infinite possibilities hidden within you",
+      "vi": "Tuy nhiên, nó là lý do tại sao bạn có vô hạn khả năng ẩn giấu bên trong bạn"
+    },
+    {
+      "start": 375.49,
+      "end": 379.49,
+      "en": "Your journeys have only just begun",
+      "vi": "Hành trình của anh chỉ mới bắt đầu."
+    }
+  ]
+}

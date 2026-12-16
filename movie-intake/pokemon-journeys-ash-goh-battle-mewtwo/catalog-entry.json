@@ -1,0 +1,33 @@
+{
+  "id": "pokemon-journeys-ash-goh-battle-mewtwo",
+  "title": "Ash & Goh Battle Mewtwo | Pokémon Journeys",
+  "category": "PHIM SONG NGỮ · POKÉMON JOURNEYS",
+  "description": "",
+  "duration": "06:20",
+  "durationSeconds": 380.181,
+  "poster": "./media/pokemon-journeys-ash-goh-battle-mewtwo/poster.jpg",
+  "source": {
+    "type": "url",
+    "url": "./media/pokemon-journeys-ash-goh-battle-mewtwo/video.mp4"
+  },
+  "captions": "./captions/pokemon-journeys-ash-goh-battle-mewtwo.json",
+  "subtitleStatus": "machine_transcript_bilingual_unreviewed",
+  "sourceLanguage": "en",
+  "englishMode": "transcribed",
+  "presentation": {
+    "hideSourceLink": true,
+    "background": "film-blur",
+    "layout": "video-left-captions-right"
+  },
+  "qa": {
+    "stage": "pending_human_review",
+    "rightsConfirmed": false,
+    "englishReviewed": false,
+    "vietnameseReviewed": false,
+    "timingsReviewed": false,
+    "desktopMobileTested": false,
+    "approvedAt": "",
+    "videoTechnicalChecked": false,
+    "publicPreviewExplicitlyApproved": false
+  }
+}
