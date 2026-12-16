@@ -1,0 +1,852 @@
+{
+  "movieId": "teen-titans-go-vs-teen-titans-two-teams",
+  "duration": 470.716,
+  "status": "machine_transcript_bilingual_unreviewed",
+  "sourceLanguage": "en",
+  "englishMode": "transcribed",
+  "source": "Whisper medium source transcription with VAD recovery and, for non-English audio, English speech translation; Marian EN-VI draft. Source-language transcript retained separately. Full contextual and source-audio review required.",
+  "translationReview": {
+    "stage": "draft",
+    "checkedCueCount": 0,
+    "audioVerified": false,
+    "unresolvedCueNumbers": [],
+    "reviewedBy": "",
+    "reviewedAt": ""
+  },
+  "cues": [
+    {
+      "start": 2.29,
+      "end": 3.45,
+      "en": "Everyone okay?",
+      "vi": "Mọi người ổn chứ?"
+    },
+    {
+      "start": 5.25,
+      "end": 7.09,
+      "en": "Everyone who counts, I mean.",
+      "vi": "Ý tôi là tất cả những ai quan tâm."
+    },
+    {
+      "start": 7.17,
+      "end": 9.25,
+      "en": "What's that supposed to mean?",
+      "vi": "Điều đó có nghĩa là gì?"
+    },
+    {
+      "start": 9.33,
+      "end": 11.87,
+      "en": "I mean, this is your team's fault!",
+      "vi": "Ý tôi là, đây là lỗi của đội của anh!"
+    },
+    {
+      "start": 11.95,
+      "end": 13.59,
+      "en": "Why didn't you try to work with us?",
+      "vi": "Tại sao anh không cố gắng làm việc với chúng tôi?"
+    },
+    {
+      "start": 13.67,
+      "end": 15.59,
+      "en": "It's like all you cared about was winning!",
+      "vi": "Giống như tất cả những gì anh quan tâm là chiến thắng!"
+    },
+    {
+      "start": 15.67,
+      "end": 17.29,
+      "en": "Of course that's what we cared about!",
+      "vi": "Tất nhiên đó là điều chúng tôi quan tâm!"
+    },
+    {
+      "start": 17.37,
+      "end": 18.97,
+      "en": "That's why we joined the tournament!",
+      "vi": "Đó là lý do chúng ta tham gia giải đấu!"
+    },
+    {
+      "start": 19.05,
+      "end": 21.39,
+      "en": "Really? We joined because he told us if we didn't,",
+      "vi": "Chúng tôi gia nhập vì ông ấy nói nếu chúng tôi không làm thế,"
+    },
+    {
+      "start": 21.47,
+      "end": 22.63,
+      "en": "he'd destroy our whole planet.",
+      "vi": "Hắn sẽ hủy diệt cả hành tinh chúng ta."
+    },
+    {
+      "start": 22.71,
+      "end": 25.97,
+      "en": "We were just buying time till we could make a plan, obviously.",
+      "vi": "Chúng tôi chỉ dành thời gian cho đến khi chúng tôi có thể thực hiện một kế hoạch, rõ ràng."
+    },
+    {
+      "start": 26.05,
+      "end": 28.69,
+      "en": "Ooh, that's a better reason than ours.",
+      "vi": "Đó là lý do tốt hơn lý do của chúng ta."
+    },
+    {
+      "start": 28.77,
+      "end": 31.77,
+      "en": "It does not matter whose reason was more gribbler-nacky.",
+      "vi": "Lý do của ai đáng ghê tởm hơn thì không quan trọng."
+    },
+    {
+      "start": 31.93,
+      "end": 35.05,
+      "en": "Yes, our friends Raven are in the danger.",
+      "vi": "Vâng, Raven, bạn của chúng ta đang gặp nguy hiểm."
+    },
+    {
+      "start": 35.13,
+      "end": 38.09,
+      "en": "It is time for the cooperation!",
+      "vi": "Đã đến lúc hợp tác!"
+    },
+    {
+      "start": 42.71,
+      "end": 44.81,
+      "en": "We don't need their help, right guys?",
+      "vi": "Chúng ta không cần họ giúp, phải không?"
+    },
+    {
+      "start": 44.89,
+      "end": 46.09,
+      "en": "Don't see how they could.",
+      "vi": "Không hiểu sao họ có thể."
+    },
+    {
+      "start": 46.17,
+      "end": 46.97,
+      "en": "Can't trust them.",
+      "vi": "Không thể tin họ."
+    },
+    {
+      "start": 47.05,
+      "end": 50.59,
+      "en": "Oh, you're so great because you're tall and serious",
+      "vi": "Oh, bạn đang tuyệt vời bởi vì bạn đang cao và nghiêm túc"
+    },
+    {
+      "start": 50.67,
+      "end": 52.31,
+      "en": "and a good leader and people listen to you",
+      "vi": "và một lãnh đạo tốt và mọi người lắng nghe bạn"
+    },
+    {
+      "start": 52.39,
+      "end": 53.89,
+      "en": "and you have normal-sized hands!",
+      "vi": "và tay anh có kích cỡ bình thường!"
+    },
+    {
+      "start": 53.97,
+      "end": 56.51,
+      "en": "You are literally just listing reasons I am so great.",
+      "vi": "Bạn đang thực sự chỉ liệt kê lý do tại sao tôi rất tuyệt vời."
+    },
+    {
+      "start": 56.59,
+      "end": 61.82,
+      "en": "We don't want your help, right, my guys?",
+      "vi": "Chúng tôi không cần anh giúp, phải không?"
+    },
+    {
+      "start": 61.9,
+      "end": 63.4,
+      "en": "I don't know, we probably do.",
+      "vi": "Tôi không biết, chúng ta có thể biết."
+    },
+    {
+      "start": 63.48,
+      "end": 64.48,
+      "en": "Yeah, why not?",
+      "vi": "Ừ, tại sao không?"
+    },
+    {
+      "start": 65.18,
+      "end": 68.72,
+      "en": "Ugh, can't you back up your leader this one time?",
+      "vi": "Anh không thể ủng hộ thủ lĩnh của mình lần này sao?"
+    },
+    {
+      "start": 68.8,
+      "end": 70.6,
+      "en": "Leader? That doesn't sound right.",
+      "vi": "Lãnh đạo, nghe có vẻ không đúng."
+    },
+    {
+      "start": 70.68,
+      "end": 73.36,
+      "en": "Yeah, I like to think of you as a cool uncle.",
+      "vi": "Phải, tôi thích nghĩ về anh như một người chú tuyệt vời."
+    },
+    {
+      "start": 73.44,
+      "end": 74.82,
+      "en": "Who's not that cool?",
+      "vi": "Ai mà không ngầu thế chứ?"
+    },
+    {
+      "start": 74.9,
+      "end": 75.86,
+      "en": "I've got a nickel.",
+      "vi": "Tôi có một đồng xu."
+    },
+    {
+      "start": 75.94,
+      "end": 77.4,
+      "en": "We're practically the same age!",
+      "vi": "Chúng ta gần như cùng tuổi!"
+    },
+    {
+      "start": 77.48,
+      "end": 78.48,
+      "en": "We are?",
+      "vi": "Vậy sao?"
+    },
+    {
+      "start": 83.8,
+      "end": 85.76,
+      "en": "Time's been real rough on you, my man.",
+      "vi": "Thời gian của anh thật khó khăn, anh bạn."
+    },
+    {
+      "start": 85.84,
+      "end": 87.92,
+      "en": "You've got some city miles on that face.",
+      "vi": "Anh có vài dặm trên khuôn mặt đó."
+    },
+    {
+      "start": 88.0,
+      "end": 89.6,
+      "en": "Huh, some team.",
+      "vi": "Một đội nào đó."
+    },
+    {
+      "start": 89.68,
+      "end": 94.06,
+      "en": "Enough! Despite the differences, our teams must work together.",
+      "vi": "Đủ rồi, bất chấp sự khác biệt, đội của chúng ta phải hợp tác với nhau."
+    },
+    {
+      "start": 94.14,
+      "end": 95.98,
+      "en": "Perhaps our point will make more sense",
+      "vi": "Có lẽ quan điểm của chúng ta sẽ hợp lý hơn."
+    },
+    {
+      "start": 96.06,
+      "end": 97.98,
+      "en": "through the singing of the songs.",
+      "vi": "thông qua những bài hát."
+    },
+    {
+      "start": 107.52,
+      "end": 109.64,
+      "en": "We are different from each other, no doubt about that.",
+      "vi": "Chúng ta khác nhau, không nghi ngờ gì nữa."
+    },
+    {
+      "start": 109.72,
+      "end": 111.6,
+      "en": "Go work it, go vote it, design's a fact.",
+      "vi": "Làm việc đi, bỏ phiếu đi, thiết kế là sự thật."
+    },
+    {
+      "start": 111.68,
+      "end": 113.76,
+      "en": "But let's keep it one hundred, you've got time and appeal.",
+      "vi": "Nhưng hãy giữ nó một trăm, bạn đã có thời gian và kháng cáo."
+    },
+    {
+      "start": 113.84,
+      "end": 115.76,
+      "en": "So watch, go silly, I don't see the big deal.",
+      "vi": "Vì vậy, xem, đi ngớ ngẩn, tôi không thấy có vấn đề lớn."
+    },
+    {
+      "start": 115.84,
+      "end": 204.15,
+      "en": "Great and all, but we've got to save Raven!",
+      "vi": "Tuyệt lắm, nhưng chúng ta phải cứu Raven!"
+    },
+    {
+      "start": 204.23,
+      "end": 222.01,
+      "en": "Are you guys coming or...",
+      "vi": "Các anh có đi hay..."
+    },
+    {
+      "start": 222.81,
+      "end": 224.35,
+      "en": "Where? What's the plan?",
+      "vi": "Kế hoạch là gì?"
+    },
+    {
+      "start": 224.43,
+      "end": 225.43,
+      "en": "Plan?",
+      "vi": "Kế hoạch?"
+    },
+    {
+      "start": 225.51,
+      "end": 226.51,
+      "en": "We're going...",
+      "vi": "Chúng ta sẽ đi..."
+    },
+    {
+      "start": 228.61,
+      "end": 230.03,
+      "en": "But going where?",
+      "vi": "Nhưng đi đâu?"
+    },
+    {
+      "start": 230.11,
+      "end": 232.15,
+      "en": "You just pointed in the random direction",
+      "vi": "Bạn chỉ cần chỉ vào hướng ngẫu nhiên"
+    },
+    {
+      "start": 232.23,
+      "end": 233.91,
+      "en": "and then ran out of the room.",
+      "vi": "Rồi chạy ra khỏi phòng."
+    },
+    {
+      "start": 233.99,
+      "end": 235.27,
+      "en": "That's how we do.",
+      "vi": "Đó là cách chúng ta làm."
+    },
+    {
+      "start": 235.35,
+      "end": 237.41,
+      "en": "Which is probably how you get into these messes.",
+      "vi": "Đó có thể là cách bạn dính vào mớ lộn xộn này."
+    },
+    {
+      "start": 237.57,
+      "end": 241.81,
+      "en": "Look, the Trigons took our friends using a multidimensional warligog.",
+      "vi": "Nghe này, nhà Trigons đã bắt bạn bè của chúng ta bằng cách sử dụng một chiến binh đa chiều."
+    },
+    {
+      "start": 241.89,
+      "end": 245.03,
+      "en": "But we don't know where they went and have no way of following them.",
+      "vi": "Nhưng chúng ta không biết họ đi đâu và không có cách nào theo dõi họ."
+    },
+    {
+      "start": 245.11,
+      "end": 246.53,
+      "en": "We need a plan.",
+      "vi": "Chúng ta cần một kế hoạch."
+    },
+    {
+      "start": 246.61,
+      "end": 249.37,
+      "en": "We'll come up with a plan mid-goal, like always, right?",
+      "vi": "Chúng ta sẽ đưa ra một kế hoạch giữa đường, như mọi khi, phải không?"
+    },
+    {
+      "start": 250.45,
+      "end": 252.67,
+      "en": "Uh, sure, okay.",
+      "vi": "Uh, chắc rồi, được rồi."
+    },
+    {
+      "start": 252.75,
+      "end": 256.33,
+      "en": "You know, maybe we could, I don't know, go in a different direction.",
+      "vi": "Anh biết đấy, có lẽ chúng ta có thể, tôi không biết, đi theo một hướng khác."
+    },
+    {
+      "start": 257.09,
+      "end": 259.93,
+      "en": "Tall Robin is, um, talking sense to me.",
+      "vi": "Cao Robin là, um, đang nói chuyện với tôi."
+    },
+    {
+      "start": 260.43,
+      "end": 263.35,
+      "en": "We can't mess this up. It's the Raven mamas.",
+      "vi": "Chúng ta không thể làm hỏng chuyện."
+    },
+    {
+      "start": 263.43,
+      "end": 267.27,
+      "en": "Let us give the other Robin a chance to come up with a plan",
+      "vi": "Hãy để Robin kia có cơ hội nghĩ ra kế hoạch."
+    },
+    {
+      "start": 267.31,
+      "end": 270.55,
+      "en": "as smart and tall as he is.",
+      "vi": "Thông minh và cao như anh ta."
+    },
+    {
+      "start": 270.63,
+      "end": 271.63,
+      "en": "Ha-ha-ha.",
+      "vi": "Ha-ha-ha."
+    },
+    {
+      "start": 272.89,
+      "end": 273.89,
+      "en": "Don't worry.",
+      "vi": "Đừng lo."
+    },
+    {
+      "start": 274.47,
+      "end": 277.85,
+      "en": "I'll figure out a way to find the Ravens and get them back.",
+      "vi": "Tôi sẽ tìm cách tìm ra Ravens và đưa họ về."
+    },
+    {
+      "start": 277.93,
+      "end": 278.93,
+      "en": "Yeah, all right.",
+      "vi": "Ừ, được rồi."
+    },
+    {
+      "start": 279.01,
+      "end": 279.85,
+      "en": "So handsome.",
+      "vi": "Đẹp trai quá."
+    },
+    {
+      "start": 279.93,
+      "end": 302.81,
+      "en": "Aw, man, so this is still happening, huh?",
+      "vi": "Aw, man, vậy chuyện này vẫn đang diễn ra hả?"
+    },
+    {
+      "start": 302.89,
+      "end": 305.89,
+      "en": "Looks like it. I really thought I'd defeated my Trigon.",
+      "vi": "Có vẻ như vậy, tôi thực sự nghĩ mình đã đánh bại Trigon."
+    },
+    {
+      "start": 305.97,
+      "end": 307.93,
+      "en": "You did.",
+      "vi": "Đúng vậy."
+    },
+    {
+      "start": 308.01,
+      "end": 310.65,
+      "en": "And because I was destroyed by the power of a Raven,",
+      "vi": "Và bởi vì tôi đã bị hủy hoại bởi sức mạnh của Raven,"
+    },
+    {
+      "start": 310.73,
+      "end": 312.99,
+      "en": "only a Raven's power can bring me back.",
+      "vi": "Chỉ có sức mạnh của Raven mới có thể đưa tôi trở lại."
+    },
+    {
+      "start": 313.07,
+      "end": 315.99,
+      "en": "And once your gem cracked, it became the perfect opportunity.",
+      "vi": "Và một khi viên ngọc của anh bị nứt, nó đã trở thành cơ hội hoàn hảo."
+    },
+    {
+      "start": 316.07,
+      "end": 317.41,
+      "en": "How could you do this to me?",
+      "vi": "Sao anh có thể làm thế với tôi?"
+    },
+    {
+      "start": 317.51,
+      "end": 319.93,
+      "en": "I've been trying to take over the universe with you for ages,",
+      "vi": "Tôi đã cố gắng để tiếp quản vũ trụ với bạn trong nhiều năm,"
+    },
+    {
+      "start": 320.01,
+      "end": 322.93,
+      "en": "but you had to be a hero and hang out with your friends.",
+      "vi": "Nhưng anh phải là một anh hùng và đi chơi với bạn bè."
+    },
+    {
+      "start": 323.01,
+      "end": 327.09,
+      "en": "So now I am taking over the multiverse without you.",
+      "vi": "Vì vậy, bây giờ tôi sẽ tiếp quản đa vũ trụ mà không có bạn."
+    },
+    {
+      "start": 327.17,
+      "end": 328.51,
+      "en": "Why drag her in?",
+      "vi": "Sao lại lôi cô ta vào?"
+    },
+    {
+      "start": 328.59,
+      "end": 330.51,
+      "en": "I need her.",
+      "vi": "Tôi cần cô ấy."
+    },
+    {
+      "start": 330.59,
+      "end": 331.63,
+      "en": "For what?",
+      "vi": "Để làm gì?"
+    },
+    {
+      "start": 331.73,
+      "end": 334.73,
+      "en": "I will finally destroy you.",
+      "vi": "Cuối cùng ta sẽ tiêu diệt ngươi."
+    },
+    {
+      "start": 334.81,
+      "end": 336.81,
+      "en": "Ha-ha-ha-ha-ha-ha.",
+      "vi": "Ha-ha-ha-ha-ha-ha."
+    },
+    {
+      "start": 336.89,
+      "end": 339.27,
+      "en": "And together, we'll show the multiverse",
+      "vi": "Và cùng nhau, chúng tôi sẽ hiển thị đa vũ trụ"
+    },
+    {
+      "start": 339.35,
+      "end": 342.73,
+      "en": "that Trigon is not to be trifled with.",
+      "vi": "Không nên đùa giỡn với Trigon."
+    },
+    {
+      "start": 343.61,
+      "end": 346.27,
+      "en": "I alone am already feared.",
+      "vi": "Tôi đã sợ hãi một mình rồi."
+    },
+    {
+      "start": 346.43,
+      "end": 348.77,
+      "en": "Speak for yourself, little me.",
+      "vi": "Nói cho chính mình đi, bé con."
+    },
+    {
+      "start": 348.85,
+      "end": 351.51,
+      "en": "No, I just meant between the two of us, we would be even more...",
+      "vi": "Không, ý tôi là giữa hai chúng ta, chúng ta sẽ còn..."
+    },
+    {
+      "start": 351.59,
+      "end": 352.89,
+      "en": "Silence!",
+      "vi": "Im lặng!"
+    },
+    {
+      "start": 352.97,
+      "end": 356.89,
+      "en": "I am still weak and your prattle irritates me.",
+      "vi": "Tôi vẫn còn yếu đuối và cái đồ ngớ ngẩn của anh làm tôi khó chịu."
+    },
+    {
+      "start": 356.97,
+      "end": 359.19,
+      "en": "Now release to me your power, small demon child.",
+      "vi": "Giờ hãy giải thoát cho ta sức mạnh của ngươi, con quỷ nhỏ."
+    },
+    {
+      "start": 359.27,
+      "end": 360.03,
+      "en": "No thanks.",
+      "vi": "Không, cám ơn."
+    },
+    {
+      "start": 360.11,
+      "end": 361.35,
+      "en": "Oh, come on, sweetie.",
+      "vi": "Thôi nào, con yêu."
+    },
+    {
+      "start": 361.43,
+      "end": 363.31,
+      "en": "So we can be fully returned to existence.",
+      "vi": "Để chúng ta có thể hoàn toàn trở lại hiện hữu."
+    },
+    {
+      "start": 363.39,
+      "end": 364.73,
+      "en": "You don't mind, do you?",
+      "vi": "Anh không phiền chứ?"
+    },
+    {
+      "start": 364.81,
+      "end": 365.43,
+      "en": "Still no.",
+      "vi": "Vẫn không."
+    },
+    {
+      "start": 365.51,
+      "end": 368.07,
+      "en": "Enough of this! Give me your demon!",
+      "vi": "Đủ rồi, đưa con yêu quái của ngươi đây!"
+    },
+    {
+      "start": 368.15,
+      "end": 371.64,
+      "en": "You gave that power and you gave it to me.",
+      "vi": "Anh đã cho tôi sức mạnh đó và anh đã đưa nó cho tôi."
+    },
+    {
+      "start": 371.72,
+      "end": 372.72,
+      "en": "Don't give it to him, Raven.",
+      "vi": "Đừng đưa nó cho hắn, Raven."
+    },
+    {
+      "start": 372.8,
+      "end": 375.26,
+      "en": "Stay strong. I've dealt with worse.",
+      "vi": "Mạnh mẽ lên, tôi đã đối phó với những điều tồi tệ hơn."
+    },
+    {
+      "start": 376.26,
+      "end": 378.34,
+      "en": "Yo, Cy, check it out.",
+      "vi": "Này, Cy, xem này."
+    },
+    {
+      "start": 378.42,
+      "end": 380.8,
+      "en": "What are they doing?",
+      "vi": "Họ đang làm gì vậy?"
+    },
+    {
+      "start": 380.88,
+      "end": 381.68,
+      "en": "Ask them.",
+      "vi": "Hỏi họ đi."
+    },
+    {
+      "start": 381.76,
+      "end": 382.76,
+      "en": "What are you guys doing?",
+      "vi": "Các cậu đang làm gì thế?"
+    },
+    {
+      "start": 382.84,
+      "end": 383.84,
+      "en": "Staying sharp.",
+      "vi": "Giữ nguyên vị trí."
+    },
+    {
+      "start": 383.92,
+      "end": 385.26,
+      "en": "Waiting for Robin's plan.",
+      "vi": "Chờ kế hoạch của Robin."
+    },
+    {
+      "start": 385.34,
+      "end": 387.76,
+      "en": "Don't you guys ever just, you know, kick it?",
+      "vi": "Các cậu không bao giờ đá nó à?"
+    },
+    {
+      "start": 387.84,
+      "end": 390.26,
+      "en": "Ooh, I am the best at kicking.",
+      "vi": "Ooh, tôi là người giỏi nhất trong việc đá."
+    },
+    {
+      "start": 390.34,
+      "end": 395.07,
+      "en": "Yeah, I meant like relax.",
+      "vi": "Yeah, ý tôi là thư giãn."
+    },
+    {
+      "start": 395.15,
+      "end": 396.07,
+      "en": "Chill.",
+      "vi": "Bình tĩnh."
+    },
+    {
+      "start": 396.15,
+      "end": 397.15,
+      "en": "Have fun.",
+      "vi": "Chúc vui vẻ."
+    },
+    {
+      "start": 397.23,
+      "end": 398.65,
+      "en": "You can't just go around having fun",
+      "vi": "Bạn không thể đi xung quanh có vui vẻ"
+    },
+    {
+      "start": 398.73,
+      "end": 399.73,
+      "en": "while the Ravens are kidnapped",
+      "vi": "Trong khi Ravens bị bắt cóc"
+    },
+    {
+      "start": 399.81,
+      "end": 402.03,
+      "en": "and the Trigon's are on the loose with the Warlegog.",
+      "vi": "Và nhà Trigon đang mất liên lạc với Warlegog."
+    },
+    {
+      "start": 402.11,
+      "end": 404.91,
+      "en": "See, right there, even that word, Warlegog.",
+      "vi": "Thấy chưa, ngay đó, kể cả từ đó, Warlegog."
+    },
+    {
+      "start": 405.45,
+      "end": 407.11,
+      "en": "It is the fun to say.",
+      "vi": "Thật vui khi nói vậy."
+    },
+    {
+      "start": 407.19,
+      "end": 409.57,
+      "en": "It makes your mouth feel the seasick.",
+      "vi": "Nó làm miệng anh cảm thấy say sóng."
+    },
+    {
+      "start": 409.65,
+      "end": 411.65,
+      "en": "Warlegog.",
+      "vi": "Chiến binh."
+    },
+    {
+      "start": 411.73,
+      "end": 414.99,
+      "en": "Warlegog.",
+      "vi": "Chiến binh."
+    },
+    {
+      "start": 415.07,
+      "end": 417.41,
+      "en": "Warlegog!",
+      "vi": "Chiến binh!"
+    },
+    {
+      "start": 417.49,
+      "end": 418.91,
+      "en": "Try it!",
+      "vi": "Thử đi!"
+    },
+    {
+      "start": 418.99,
+      "end": 420.41,
+      "en": "Warlegog?",
+      "vi": "Chiến binh?"
+    },
+    {
+      "start": 420.49,
+      "end": 421.75,
+      "en": "Man, don't just try it.",
+      "vi": "Đừng cố làm thế."
+    },
+    {
+      "start": 421.83,
+      "end": 425.25,
+      "en": "Like, try it.",
+      "vi": "Thử đi."
+    },
+    {
+      "start": 425.33,
+      "end": 426.25,
+      "en": "Warlegog.",
+      "vi": "Chiến binh."
+    },
+    {
+      "start": 426.33,
+      "end": 427.45,
+      "en": "Try it, try it.",
+      "vi": "Thử đi, thử đi."
+    },
+    {
+      "start": 427.53,
+      "end": 428.37,
+      "en": "Warlegog.",
+      "vi": "Chiến binh."
+    },
+    {
+      "start": 428.45,
+      "end": 429.79,
+      "en": "Don't fight it, fight it.",
+      "vi": "Đừng chống lại nó, hãy chống lại nó."
+    },
+    {
+      "start": 429.87,
+      "end": 430.91,
+      "en": "Warlegog?",
+      "vi": "Chiến binh?"
+    },
+    {
+      "start": 430.99,
+      "end": 431.83,
+      "en": "Warlegog!",
+      "vi": "Chiến binh!"
+    },
+    {
+      "start": 431.91,
+      "end": 433.21,
+      "en": "Warlegog.",
+      "vi": "Chiến binh."
+    },
+    {
+      "start": 433.21,
+      "end": 434.21,
+      "en": "Warlegog.",
+      "vi": "Chiến binh."
+    },
+    {
+      "start": 434.29,
+      "end": 435.47,
+      "en": "Warlegog.",
+      "vi": "Chiến binh."
+    },
+    {
+      "start": 435.55,
+      "end": 436.55,
+      "en": "Warlegog.",
+      "vi": "Chiến binh."
+    },
+    {
+      "start": 436.63,
+      "end": 437.75,
+      "en": "Warlegog.",
+      "vi": "Chiến binh."
+    },
+    {
+      "start": 437.83,
+      "end": 438.83,
+      "en": "Warlegog.",
+      "vi": "Chiến binh."
+    },
+    {
+      "start": 438.93,
+      "end": 444.03,
+      "en": "Warlegog.",
+      "vi": "Chiến binh."
+    },
+    {
+      "start": 444.11,
+      "end": 466.64,
+      "en": "Warlegoo?",
+      "vi": "Warlegoo?"
+    },
+    {
+      "start": 466.72,
+      "end": 468.34,
+      "en": "Why did we just do that?",
+      "vi": "Sao chúng ta lại làm thế?"
+    },
+    {
+      "start": 468.42,
+      "end": 470.22,
+      "en": "To pad out, what?",
+      "vi": "Để chia ra, cái gì?"
+    }
+  ]
+}

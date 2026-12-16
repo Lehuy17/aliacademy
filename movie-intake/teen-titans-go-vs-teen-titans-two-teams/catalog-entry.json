@@ -1,0 +1,33 @@
+{
+  "id": "teen-titans-go-vs-teen-titans-two-teams",
+  "title": "Two Teams, One Mission | Teen Titans Go! vs. Teen Titans",
+  "category": "PHIM SONG NGỮ · TEEN TITANS GO! VS. TEEN TITANS",
+  "description": "",
+  "duration": "07:51",
+  "durationSeconds": 470.716,
+  "poster": "./media/teen-titans-go-vs-teen-titans-two-teams/poster.jpg",
+  "source": {
+    "type": "url",
+    "url": "./media/teen-titans-go-vs-teen-titans-two-teams/video.mp4"
+  },
+  "captions": "./captions/teen-titans-go-vs-teen-titans-two-teams.json",
+  "subtitleStatus": "machine_transcript_bilingual_unreviewed",
+  "sourceLanguage": "en",
+  "englishMode": "transcribed",
+  "presentation": {
+    "hideSourceLink": true,
+    "background": "film-blur",
+    "layout": "video-left-captions-right"
+  },
+  "qa": {
+    "stage": "pending_human_review",
+    "rightsConfirmed": false,
+    "englishReviewed": false,
+    "vietnameseReviewed": false,
+    "timingsReviewed": false,
+    "desktopMobileTested": false,
+    "approvedAt": "",
+    "videoTechnicalChecked": false,
+    "publicPreviewExplicitlyApproved": false
+  }
+}
