@@ -1,0 +1,282 @@
+{
+  "movieId": "home-alone-special-look",
+  "duration": 453.022,
+  "status": "machine_transcript_bilingual_unreviewed",
+  "sourceLanguage": "en",
+  "englishMode": "transcribed",
+  "source": "Whisper medium source transcription with VAD recovery and, for non-English audio, English speech translation; Marian EN-VI draft. Source-language transcript retained separately. Full contextual and source-audio review required.",
+  "translationReview": {
+    "stage": "draft",
+    "checkedCueCount": 0,
+    "audioVerified": false,
+    "unresolvedCueNumbers": [],
+    "reviewedBy": "",
+    "reviewedAt": ""
+  },
+  "cues": [
+    {
+      "start": 17.07,
+      "end": 20.79,
+      "en": "Kevin get upstairs right now. Why Kevin you're such a disease",
+      "vi": "Kevin lên lầu ngay bây giờ, sao Kevin lại mắc bệnh như vậy?"
+    },
+    {
+      "start": 21.75,
+      "end": 25.83,
+      "en": "Shut up Kevin upstairs say good night Kevin good night, Kevin",
+      "vi": "Đừng nói Kevin trên lầu nói chúc ngủ ngon Kevin."
+    },
+    {
+      "start": 30.87,
+      "end": 31.75,
+      "en": "Oh",
+      "vi": "Oh"
+    },
+    {
+      "start": 31.75,
+      "end": 37.83,
+      "en": "I'm sorry. I'm sorry. This house is just crazy. We're gonna use it for kids running around my brother-in-law drove in from Ohio today",
+      "vi": "Tôi xin lỗi, nhà này thật điên rồ, chúng tôi sẽ dùng nó cho bọn trẻ chạy quanh em rể tôi từ Ohio hôm nay."
+    },
+    {
+      "start": 38.91,
+      "end": 41.99,
+      "en": "It's just nuts. How come you bring more cheese pizzas?",
+      "vi": "Sao anh lại mang thêm pizza?"
+    },
+    {
+      "start": 42.07,
+      "end": 43.99,
+      "en": "Nice tip. Thanks a lot. Thanks",
+      "vi": "Lời khuyên hay lắm, cảm ơn rất nhiều."
+    },
+    {
+      "start": 44.99,
+      "end": 49.99,
+      "en": "Having a reunion or something? Oh, no, my husband's brother transferred to Paris last summer and both of his kids are still going to school here",
+      "vi": "Ồ, không, em trai chồng tôi chuyển tới Paris hè năm ngoái và cả hai đứa con của anh ấy vẫn còn đi học ở đây."
+    },
+    {
+      "start": 49.99,
+      "end": 53.99,
+      "en": "And I guess he missed the whole family. He's giving us all this trip to Paris for the holiday so we can be together",
+      "vi": "Và tôi đoán anh ấy đã bỏ lỡ cả gia đình. để chúng ta có thể ở bên nhau."
+    },
+    {
+      "start": 54.99,
+      "end": 57.99,
+      "en": "You're taking a trip to Paris. Yes. We hope to leave tomorrow morning",
+      "vi": "Chúng tôi hy vọng sáng mai chúng tôi sẽ đi."
+    },
+    {
+      "start": 58.99,
+      "end": 60.99,
+      "en": "Excellent",
+      "vi": "Xuất sắc."
+    },
+    {
+      "start": 60.99,
+      "end": 64.99,
+      "en": "If you'll excuse me, this one's a little out of sorts. I'll be right back. Don't worry about me",
+      "vi": "Thứ lỗi cho tôi nhé, cái này hơi quá rồi, tôi sẽ quay lại ngay."
+    },
+    {
+      "start": 65.99,
+      "end": 70.99,
+      "en": "I spoke to your husband already and don't worry about your home. It's in good hands",
+      "vi": "Tôi đã nói chuyện với chồng cô và đừng lo lắng về nhà cô."
+    },
+    {
+      "start": 71.99,
+      "end": 82.57,
+      "en": "Well in this house, you're the only one who has to make trouble. I'm the only one getting dumped on. You're the only one acting up",
+      "vi": "Trong ngôi nhà này, anh là người duy nhất gây rắc rối, tôi là người duy nhất bị đá."
+    },
+    {
+      "start": 82.57,
+      "end": 85.57,
+      "en": "Now get upstairs. I am upstairs dummy",
+      "vi": "Bây giờ lên lầu đi, tôi đang ở trên kia, đồ ngốc."
+    },
+    {
+      "start": 87.29,
+      "end": 88.97,
+      "en": "Third floor",
+      "vi": "Tầng ba"
+    },
+    {
+      "start": 88.97,
+      "end": 94.73,
+      "en": "Go. It's scary up there. Don't be silly Fuller will be up in a little while. I don't want to sleep with Fuller",
+      "vi": "Đừng có ngốc thế Fuller sẽ thức dậy trong một thời gian nữa tôi không muốn ngủ với Fuller đâu."
+    },
+    {
+      "start": 94.73,
+      "end": 98.69,
+      "en": "You know about him. He wets the bed. He'll pee all over me. I know it",
+      "vi": "Anh ta tè lên giường, tè lên người tôi, tôi biết mà."
+    },
+    {
+      "start": 99.21,
+      "end": 101.21,
+      "en": "Fine, we'll put him somewhere else",
+      "vi": "Được rồi, chúng ta sẽ đưa anh ta đến chỗ khác."
+    },
+    {
+      "start": 102.09,
+      "end": 105.93,
+      "en": "I'm sorry. It's too late. Get upstairs",
+      "vi": "Tôi xin lỗi, đã quá trễ rồi, lên lầu đi."
+    },
+    {
+      "start": 109.7,
+      "end": 115.14,
+      "en": "Everyone in this family hates me. Then maybe you should ask Santa for a new family. I don't want a new family",
+      "vi": "Tất cả mọi người trong gia đình này đều ghét tôi vậy thì có lẽ cô nên hỏi ông già Noel về gia đình mới tôi không muốn có gia đình mới"
+    },
+    {
+      "start": 115.14,
+      "end": 120.62,
+      "en": "I don't want any family. Families suck. Just stay up there. I don't want to see you again for the rest of the night",
+      "vi": "Tôi không muốn gia đình nào cả."
+    },
+    {
+      "start": 120.62,
+      "end": 125.62,
+      "en": "I don't want to see you again for the rest of my whole life and I don't want to see anybody else either",
+      "vi": "Anh không muốn gặp lại em trong suốt quãng đời còn lại của anh và anh cũng không muốn gặp ai khác nữa."
+    },
+    {
+      "start": 125.62,
+      "end": 127.62,
+      "en": "I hope you don't mean that",
+      "vi": "Tôi hy vọng bạn không có nghĩa là"
+    },
+    {
+      "start": 128.38,
+      "end": 132.14,
+      "en": "You'd feel pretty sad if you woke up tomorrow morning and you didn't have a family",
+      "vi": "Bạn sẽ cảm thấy rất buồn nếu bạn thức dậy sáng mai và không có một gia đình"
+    },
+    {
+      "start": 133.1,
+      "end": 134.7,
+      "en": "No, I wouldn't",
+      "vi": "Không, tôi sẽ không"
+    },
+    {
+      "start": 134.7,
+      "end": 136.3,
+      "en": "Then say it again",
+      "vi": "Vậy thì nói lại lần nữa đi."
+    },
+    {
+      "start": 136.3,
+      "end": 163.45,
+      "en": "Maybe it'll happen. I hope I never see any new jerks again. I wish they would all just disappear",
+      "vi": "Có lẽ nó sẽ xảy ra, hy vọng tôi không bao giờ gặp lại tên khốn nào nữa."
+    },
+    {
+      "start": 164.37,
+      "end": 224.78,
+      "en": "She said a jerk",
+      "vi": "Cô ấy nói một tên khốn."
+    },
+    {
+      "start": 224.78,
+      "end": 274.19,
+      "en": "Also, they're going to France. You know if it's cold there. These vans get good gas mileage. Gee kid. I don't know hit the road",
+      "vi": "Còn nữa, họ sẽ đến Pháp."
+    },
+    {
+      "start": 276.45,
+      "end": 280.46,
+      "en": "Heather do a headcount make sure everyone's in the van",
+      "vi": "Heather kiểm tra đầu não để chắc chắn rằng tất cả mọi người đều ở trong xe tải."
+    },
+    {
+      "start": 282.5,
+      "end": 288.5,
+      "en": "Put them in the microwave to dry them off. How fast does this thing go? Does it have automatic transmission?",
+      "vi": "Bỏ chúng vào lò vi sóng để làm khô nó đi nhanh cỡ nào nó có truyền tín hiệu tự động không?"
+    },
+    {
+      "start": 288.5,
+      "end": 293.82,
+      "en": "Does it have four-wheel drive? Look, I told you before kid. Don't bother me now beat it",
+      "vi": "Nó có 4 bánh lái không? Nghe này, tôi đã nói với anh rồi, đừng làm phiền tôi."
+    },
+    {
+      "start": 315.59,
+      "end": 321.47,
+      "en": "One two eleven ninety two twelve fuzz don't be a moron",
+      "vi": "Một, hai, chín mươi hai, hai, hai, hai, không phải là một kẻ ngốc."
+    },
+    {
+      "start": 322.15,
+      "end": 323.39,
+      "en": "six",
+      "vi": "sáu"
+    },
+    {
+      "start": 323.39,
+      "end": 325.07,
+      "en": "seven eight",
+      "vi": "Bảy tám."
+    },
+    {
+      "start": 325.07,
+      "end": 327.07,
+      "en": "nine ten",
+      "vi": "chín mười"
+    },
+    {
+      "start": 327.27,
+      "end": 329.27,
+      "en": "Eleven, okay",
+      "vi": "Mười một, được rồi."
+    },
+    {
+      "start": 336.19,
+      "end": 345.57,
+      "en": "There's no way on earth we're gonna make this plane it leaves in 45 minutes think positive Frank you'd be positive I'll be realistic",
+      "vi": "Không đời nào chúng ta có thể làm chiếc máy bay này trong 45 phút nghĩ rằng Frank chắc chắn anh sẽ chắc chắn tôi sẽ là người thực tế"
+    },
+    {
+      "start": 346.49,
+      "end": 351.13,
+      "en": "Ma'am, excuse me. I just wanted to let you know that your powers fix but the phone lines are a mess",
+      "vi": "Xin lỗi cô, tôi chỉ muốn cho cô biết sức mạnh của cô đã được sửa chữa nhưng đường dây điện thoại là một mớ hỗn độn."
+    },
+    {
+      "start": 351.17,
+      "end": 354.71,
+      "en": "Nothing my bell a couple of days to patch them up, especially around the holidays",
+      "vi": "Không có gì tôi rung chuông trong vài ngày để băng bó chúng, đặc biệt là trong những ngày nghỉ."
+    },
+    {
+      "start": 356.17,
+      "end": 358.17,
+      "en": "Heather did you count heads?",
+      "vi": "Heather có đếm đầu người không?"
+    },
+    {
+      "start": 358.45,
+      "end": 364.29,
+      "en": "Eleven including me five boys six girls four parents two drivers and a partridge in a pear tree",
+      "vi": "11 trong số tôi 5 chàng trai 6 cô gái 4 cha mẹ lái xe và 1 con gà gô trong 1 cây lê"
+    },
+    {
+      "start": 423.87,
+      "end": 428.46,
+      "en": "Champagne, please. It's free in it. We made it",
+      "vi": "Sâm-banh miễn phí, chúng ta làm được rồi."
+    },
+    {
+      "start": 431.1,
+      "end": 433.1,
+      "en": "Hope we didn't forget anything",
+      "vi": "Hy vọng chúng ta không quên gì cả."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "home-alone-special-look",
+  "title": "Home Alone – Special Look",
+  "category": "PHIM SONG NGỮ · HOME ALONE",
+  "description": "",
+  "duration": "07:33",
+  "durationSeconds": 453.022,
+  "poster": "./media/home-alone-special-look/poster.jpg",
+  "source": {
+    "type": "url",
+    "url": "./media/home-alone-special-look/video.mp4"
+  },
+  "captions": "./captions/home-alone-special-look.json",
+  "subtitleStatus": "machine_transcript_bilingual_unreviewed",
+  "sourceLanguage": "en",
+  "englishMode": "transcribed",
+  "presentation": {
+    "hideSourceLink": true,
+    "background": "film-blur",
+    "layout": "video-left-captions-right"
+  },
+  "qa": {
+    "stage": "pending_human_review",
+    "rightsConfirmed": false,
+    "englishReviewed": false,
+    "vietnameseReviewed": false,
+    "timingsReviewed": false,
+    "desktopMobileTested": false,
+    "approvedAt": "",
+    "videoTechnicalChecked": false,
+    "publicPreviewExplicitlyApproved": false
+  }
+}
