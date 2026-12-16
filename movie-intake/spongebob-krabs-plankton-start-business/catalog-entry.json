@@ -1,0 +1,33 @@
+{
+  "id": "spongebob-krabs-plankton-start-business",
+  "title": "Mr. Krabs & Plankton Start a Business Together | SpongeBob",
+  "category": "PHIM SONG NGỮ · SPONGEBOB",
+  "description": "",
+  "duration": "04:49",
+  "durationSeconds": 289.135,
+  "poster": "./media/spongebob-krabs-plankton-start-business/poster.jpg",
+  "source": {
+    "type": "url",
+    "url": "./media/spongebob-krabs-plankton-start-business/video.mp4"
+  },
+  "captions": "./captions/spongebob-krabs-plankton-start-business.json",
+  "subtitleStatus": "machine_transcript_bilingual_unreviewed",
+  "sourceLanguage": "en",
+  "englishMode": "transcribed",
+  "presentation": {
+    "hideSourceLink": true,
+    "background": "film-blur",
+    "layout": "video-left-captions-right"
+  },
+  "qa": {
+    "stage": "pending_human_review",
+    "rightsConfirmed": false,
+    "englishReviewed": false,
+    "vietnameseReviewed": false,
+    "timingsReviewed": false,
+    "desktopMobileTested": false,
+    "approvedAt": "",
+    "videoTechnicalChecked": false,
+    "publicPreviewExplicitlyApproved": false
+  }
+}

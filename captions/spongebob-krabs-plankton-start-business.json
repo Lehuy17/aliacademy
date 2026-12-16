@@ -1,0 +1,600 @@
+{
+  "movieId": "spongebob-krabs-plankton-start-business",
+  "duration": 289.135,
+  "status": "machine_transcript_bilingual_unreviewed",
+  "sourceLanguage": "en",
+  "englishMode": "transcribed",
+  "source": "Whisper medium source transcription with VAD recovery and, for non-English audio, English speech translation; Marian EN-VI draft. Source-language transcript retained separately. Full contextual and source-audio review required.",
+  "translationReview": {
+    "stage": "draft",
+    "checkedCueCount": 0,
+    "audioVerified": false,
+    "unresolvedCueNumbers": [],
+    "reviewedBy": "",
+    "reviewedAt": ""
+  },
+  "cues": [
+    {
+      "start": 0.56,
+      "end": 3.56,
+      "en": "That doesn't look like goo.",
+      "vi": "Trông không giống goo."
+    },
+    {
+      "start": 3.7,
+      "end": 5.86,
+      "en": "It looks like oil.",
+      "vi": "Nó trông giống như dầu."
+    },
+    {
+      "start": 6.0,
+      "end": 10.5,
+      "en": "Holy moly, Karen, we're sitting on a mountain of moolahs!",
+      "vi": "Trời đất ơi, Karen, chúng ta đang ngồi trên một ngọn núi Moorelahs!"
+    },
+    {
+      "start": 10.64,
+      "end": 11.64,
+      "en": "Agh!",
+      "vi": "Agh!"
+    },
+    {
+      "start": 11.78,
+      "end": 13.34,
+      "en": "That oil's mine, you hear?",
+      "vi": "Dầu đó là của tôi, nghe chưa?"
+    },
+    {
+      "start": 13.48,
+      "end": 18.24,
+      "en": "My employee found it, and besides, it's on me property.",
+      "vi": "Nhân viên của tôi tìm thấy nó, và bên cạnh đó, nó là tài sản của tôi."
+    },
+    {
+      "start": 18.38,
+      "end": 20.58,
+      "en": "Not so fast, Krabs.",
+      "vi": "Đừng nhanh quá, Krabs."
+    },
+    {
+      "start": 20.72,
+      "end": 24.72,
+      "en": "That's my oil, and it's on my property!",
+      "vi": "Đó là dầu của tôi, và nó ở trên đất của tôi!"
+    },
+    {
+      "start": 24.72,
+      "end": 25.72,
+      "en": "Grr!",
+      "vi": "Grr!"
+    },
+    {
+      "start": 25.86,
+      "end": 26.86,
+      "en": "Grr!",
+      "vi": "Grr!"
+    },
+    {
+      "start": 27.0,
+      "end": 28.0,
+      "en": "Grr!",
+      "vi": "Grr!"
+    },
+    {
+      "start": 28.12,
+      "end": 29.12,
+      "en": "Grr!",
+      "vi": "Grr!"
+    },
+    {
+      "start": 29.26,
+      "end": 30.26,
+      "en": "Grr!",
+      "vi": "Grr!"
+    },
+    {
+      "start": 30.4,
+      "end": 31.4,
+      "en": "Grr!",
+      "vi": "Grr!"
+    },
+    {
+      "start": 31.52,
+      "end": 32.52,
+      "en": "Grr!",
+      "vi": "Grr!"
+    },
+    {
+      "start": 32.66,
+      "end": 33.66,
+      "en": "Grr!",
+      "vi": "Grr!"
+    },
+    {
+      "start": 33.8,
+      "end": 34.8,
+      "en": "Grr!",
+      "vi": "Grr!"
+    },
+    {
+      "start": 34.94,
+      "end": 36.94,
+      "en": "Actually, you're both wrong.",
+      "vi": "Thực ra, cả hai đều sai."
+    },
+    {
+      "start": 37.06,
+      "end": 39.06,
+      "en": "It's not oil at all.",
+      "vi": "Không phải dầu."
+    },
+    {
+      "start": 39.2,
+      "end": 40.2,
+      "en": "It's not?",
+      "vi": "Không à?"
+    },
+    {
+      "start": 40.34,
+      "end": 41.98,
+      "en": "According to my analysis,",
+      "vi": "Theo phân tích của tôi,"
+    },
+    {
+      "start": 42.1,
+      "end": 46.28,
+      "en": "it's a combination of Krabby Patty grease and chum runoff,",
+      "vi": "Đó là sự kết hợp giữa Krabby Patty mỡ và bạn thân,"
+    },
+    {
+      "start": 46.4,
+      "end": 48.64,
+      "en": "which your two restaurants have been leaking",
+      "vi": "Mà hai nhà hàng của bạn đã bị rò rỉ"
+    },
+    {
+      "start": 48.78,
+      "end": 50.94,
+      "en": "into the ground for decades.",
+      "vi": "xuống mặt đất hàng thập kỷ."
+    },
+    {
+      "start": 51.08,
+      "end": 54.38,
+      "en": "So it's just worthless, old grease?",
+      "vi": "Vậy là nó vô giá trị sao, ông già?"
+    },
+    {
+      "start": 54.38,
+      "end": 55.84,
+      "en": "I wouldn't call it worthless.",
+      "vi": "Tôi sẽ không gọi nó là vô giá trị."
+    },
+    {
+      "start": 55.98,
+      "end": 58.04,
+      "en": "It has a high viscosity index",
+      "vi": "Nó có một chỉ mục độ cao"
+    },
+    {
+      "start": 58.18,
+      "end": 61.28,
+      "en": "and impressive flavor and parting characteristics.",
+      "vi": "rất ấn tượng với mùi vị và những đặc điểm chia tay."
+    },
+    {
+      "start": 61.42,
+      "end": 63.78,
+      "en": "So, it's worth full?",
+      "vi": "Vậy, nó đáng giá không?"
+    },
+    {
+      "start": 63.92,
+      "end": 66.92,
+      "en": "Yes, however, the deposit appears to be",
+      "vi": "Vâng, tuy nhiên, tiền cọc dường như"
+    },
+    {
+      "start": 67.06,
+      "end": 70.16,
+      "en": "evenly split between your restaurants.",
+      "vi": "Chia đều giữa các nhà hàng của bạn."
+    },
+    {
+      "start": 70.3,
+      "end": 74.26,
+      "en": "Well, Plankton, looks like if we want to make a lot of money,",
+      "vi": "Well, Plankton, có vẻ như nếu chúng ta muốn kiếm thật nhiều tiền,"
+    },
+    {
+      "start": 74.4,
+      "end": 76.86,
+      "en": "we'll have to do it as...",
+      "vi": "Chúng ta sẽ phải làm như..."
+    },
+    {
+      "start": 77.0,
+      "end": 79.8,
+      "en": "real... partners.",
+      "vi": "Thật sự là... cộng sự."
+    },
+    {
+      "start": 81.2,
+      "end": 83.54,
+      "en": "Several long days later...",
+      "vi": "Vài ngày sau..."
+    },
+    {
+      "start": 83.84,
+      "end": 85.2,
+      "en": "Come on, Krabs.",
+      "vi": "Thôi nào, Krabs."
+    },
+    {
+      "start": 85.34,
+      "end": 88.48,
+      "en": "There's got to be some use for this stuff we can agree on.",
+      "vi": "Chắc phải có ích lợi gì đó cho những thứ chúng ta có thể thống nhất."
+    },
+    {
+      "start": 88.6,
+      "end": 90.64,
+      "en": "Let's sell it to the military.",
+      "vi": "Hãy bán nó cho quân đội."
+    },
+    {
+      "start": 90.78,
+      "end": 91.94,
+      "en": "Imagine.",
+      "vi": "Tưởng tượng đi."
+    },
+    {
+      "start": 92.08,
+      "end": 94.22,
+      "en": "Fuel for flamethrowers.",
+      "vi": "Nhiên liệu cho súng phun lửa."
+    },
+    {
+      "start": 94.34,
+      "end": 96.88,
+      "en": "Lubricant for killer robots.",
+      "vi": "Lubrirt cho robot sát thủ."
+    },
+    {
+      "start": 97.02,
+      "end": 100.22,
+      "en": "Bombs that smell like french fries!",
+      "vi": "Bom có mùi khoai tây chiên!"
+    },
+    {
+      "start": 100.36,
+      "end": 101.36,
+      "en": "Ha ha ha!",
+      "vi": "Ha ha ha!"
+    },
+    {
+      "start": 101.48,
+      "end": 102.98,
+      "en": "Mmm!",
+      "vi": "Mmm!"
+    },
+    {
+      "start": 103.12,
+      "end": 107.45,
+      "en": "We'll use it to boost business at the Krusty Krab.",
+      "vi": "Chúng ta sẽ dùng nó để tăng cường kinh doanh ở Krusty Krab."
+    },
+    {
+      "start": 107.59,
+      "end": 109.73,
+      "en": "A favorable new sandwich topping.",
+      "vi": "Một cái bánh sandwich mới ngon lành."
+    },
+    {
+      "start": 109.85,
+      "end": 111.83,
+      "en": "A savory new milkshake.",
+      "vi": "Một ly sữa lắc mới thơm ngon."
+    },
+    {
+      "start": 111.95,
+      "end": 114.59,
+      "en": "And a lovely set from the restrooms.",
+      "vi": "Và một bộ đáng yêu trong nhà vệ sinh."
+    },
+    {
+      "start": 116.98,
+      "end": 121.62,
+      "en": "We're not using my grease to drive customers to your restaurant.",
+      "vi": "Chúng tôi không dùng mỡ của tôi để chở khách đến nhà hàng của anh."
+    },
+    {
+      "start": 121.76,
+      "end": 123.9,
+      "en": "Why are you going...",
+      "vi": "Sao anh lại..."
+    },
+    {
+      "start": 127.02,
+      "end": 130.56,
+      "en": "Oh, gosh, I don't see why you need to find just one use for this stuff.",
+      "vi": "Chúa ơi, tôi không hiểu tại sao anh chỉ cần tìm một cái dùng cho thứ này."
+    },
+    {
+      "start": 130.7,
+      "end": 133.26,
+      "en": "I started using it for everything.",
+      "vi": "Tôi bắt đầu sử dụng nó cho tất cả mọi thứ."
+    },
+    {
+      "start": 133.9,
+      "end": 135.1,
+      "en": "What?",
+      "vi": "Cái gì?"
+    },
+    {
+      "start": 135.24,
+      "end": 136.94,
+      "en": "Toothpaste.",
+      "vi": "Kem đánh răng."
+    },
+    {
+      "start": 137.08,
+      "end": 140.38,
+      "en": "Body wash. Deodorant. Shoe polish.",
+      "vi": "Rửa xác, tẩy giày, rửa giày."
+    },
+    {
+      "start": 140.5,
+      "end": 142.02,
+      "en": "All my face mask.",
+      "vi": "Tất cả mặt nạ của tôi."
+    },
+    {
+      "start": 142.14,
+      "end": 144.98,
+      "en": "Gary's breakfast. My own breakfast.",
+      "vi": "Bữa sáng của Gary, bữa sáng của riêng tôi."
+    },
+    {
+      "start": 145.74,
+      "end": 148.04,
+      "en": "It even cured my bursitis.",
+      "vi": "Nó thậm chí còn chữa được bệnh viêm khớp của tôi."
+    },
+    {
+      "start": 148.18,
+      "end": 151.38,
+      "en": "What I mean is, if you can use it for anything,",
+      "vi": "Ý tôi là, nếu anh có thể sử dụng nó cho bất cứ điều gì,"
+    },
+    {
+      "start": 151.5,
+      "end": 154.08,
+      "en": "why not sell it for everything?",
+      "vi": "Tại sao không bán nó cho tất cả mọi thứ?"
+    },
+    {
+      "start": 157.92,
+      "end": 161.28,
+      "en": "Dr. Krabsen's miracle everything juice.",
+      "vi": "Điều kỳ diệu của bác sĩ Krabsen là mọi thứ đều có tác dụng."
+    },
+    {
+      "start": 161.42,
+      "end": 162.68,
+      "en": "Not bad.",
+      "vi": "Không tệ."
+    },
+    {
+      "start": 162.82,
+      "end": 165.42,
+      "en": "Well, we better get some customers here, Eugene.",
+      "vi": "Chúng ta nên tìm vài khách hàng ở đây, Eugene."
+    },
+    {
+      "start": 165.56,
+      "end": 167.66,
+      "en": "I was up all night painting that sign.",
+      "vi": "Tôi đã thức cả đêm để vẽ tấm biển đó."
+    },
+    {
+      "start": 167.8,
+      "end": 170.06,
+      "en": "Have a little faith, Plankton.",
+      "vi": "Tin tưởng chút đi, Plankton."
+    },
+    {
+      "start": 170.2,
+      "end": 174.16,
+      "en": "Oh! Behold, the lunch rush!",
+      "vi": "Ồ, nhìn kìa, ăn trưa vội vã!"
+    },
+    {
+      "start": 175.98,
+      "end": 177.64,
+      "en": "No!",
+      "vi": "Không!"
+    },
+    {
+      "start": 189.11,
+      "end": 191.57,
+      "en": "Hee-hee! Time to get to work.",
+      "vi": "Hee-hee, đến lúc làm việc rồi."
+    },
+    {
+      "start": 191.71,
+      "end": 193.17,
+      "en": "Hee-hee-hee.",
+      "vi": "Hee-hee-hee."
+    },
+    {
+      "start": 193.31,
+      "end": 195.91,
+      "en": "Ah! Ah!",
+      "vi": "Ah!"
+    },
+    {
+      "start": 196.05,
+      "end": 197.41,
+      "en": "Pardon me, ma'am,",
+      "vi": "Xin lỗi, thưa bà."
+    },
+    {
+      "start": 197.55,
+      "end": 201.71,
+      "en": "but how about some Dr. Krabsen's miracle everything juice",
+      "vi": "Nhưng còn về phép màu của bác sĩ Krabsen thì sao?"
+    },
+    {
+      "start": 201.85,
+      "end": 204.05,
+      "en": "to quiet the little angels?",
+      "vi": "để các thiên thần nhỏ im lặng?"
+    },
+    {
+      "start": 204.19,
+      "end": 205.45,
+      "en": "Yeah.",
+      "vi": "Ừ."
+    },
+    {
+      "start": 207.09,
+      "end": 216.37,
+      "en": "Why, Dr. Krabsen can fix up your boat for you.",
+      "vi": "Tại sao, bác sĩ Krabsen có thể sửa thuyền cho anh."
+    },
+    {
+      "start": 217.51,
+      "end": 220.17,
+      "en": "See? There you go. Good as new.",
+      "vi": "Thấy chưa? Tốt như mới vậy."
+    },
+    {
+      "start": 220.69,
+      "end": 222.65,
+      "en": "Say, it really winks.",
+      "vi": "Nói xem, nó thực sự nháy mắt."
+    },
+    {
+      "start": 222.79,
+      "end": 225.49,
+      "en": "Three cheers for everything juice.",
+      "vi": "Ba ly chúc mừng mọi thứ."
+    },
+    {
+      "start": 225.63,
+      "end": 226.93,
+      "en": "Hooray!",
+      "vi": "Hoan hô!"
+    },
+    {
+      "start": 227.07,
+      "end": 230.67,
+      "en": "Big one!",
+      "vi": "Đại ca!"
+    },
+    {
+      "start": 232.17,
+      "end": 241.56,
+      "en": "Look at all this cash, Krabs. We're rich.",
+      "vi": "Nhìn số tiền này xem, Krabs, chúng ta giàu rồi."
+    },
+    {
+      "start": 241.7,
+      "end": 243.4,
+      "en": "Not rich enough.",
+      "vi": "Vẫn chưa đủ giàu."
+    },
+    {
+      "start": 243.54,
+      "end": 246.2,
+      "en": "We gotta take our show on the road.",
+      "vi": "Chúng ta phải biểu diễn trên đường đi."
+    },
+    {
+      "start": 246.34,
+      "end": 250.4,
+      "en": "All right, Plankton.",
+      "vi": "Được rồi, Plankton."
+    },
+    {
+      "start": 250.54,
+      "end": 253.54,
+      "en": "Better real salesmen show you how it's done.",
+      "vi": "Những người bán hàng thực sự giỏi hơn đã chỉ cho anh cách làm."
+    },
+    {
+      "start": 255.4,
+      "end": 258.24,
+      "en": "Eugene, what a surprise.",
+      "vi": "Eugene, ngạc nhiên quá."
+    },
+    {
+      "start": 258.36,
+      "end": 260.82,
+      "en": "We don't have a lunch date today, do we?",
+      "vi": "Hôm nay chúng ta không có hẹn ăn trưa, phải không?"
+    },
+    {
+      "start": 260.96,
+      "end": 264.4,
+      "en": "Not with me. Your date today is with value.",
+      "vi": "Không phải với tôi, cuộc hẹn hôm nay của cô rất có giá trị."
+    },
+    {
+      "start": 264.54,
+      "end": 267.2,
+      "en": "Suppose I told you there was one product",
+      "vi": "Giả sử tôi nói với bạn có một sản phẩm"
+    },
+    {
+      "start": 267.34,
+      "end": 270.04,
+      "en": "that could fuel all your boats,",
+      "vi": "mà có thể cung cấp nhiên liệu cho tất cả thuyền của bạn,"
+    },
+    {
+      "start": 272.18,
+      "end": 275.08,
+      "en": "reinvigorate old lighthouse paint jobs,",
+      "vi": "Làm lại công việc sơn hải đăng cũ,"
+    },
+    {
+      "start": 275.72,
+      "end": 276.92,
+      "en": "make...",
+      "vi": "Làm..."
+    },
+    {
+      "start": 277.78,
+      "end": 279.04,
+      "en": "Blah, blah, blah, blah, blah, blah, blah.",
+      "vi": "Blah, blah, blah, blah, blah, blah, blah."
+    },
+    {
+      "start": 279.18,
+      "end": 280.28,
+      "en": "Boom!",
+      "vi": "Bùm!"
+    },
+    {
+      "start": 280.42,
+      "end": 282.08,
+      "en": "And even cover up those...",
+      "vi": "Và thậm chí còn che giấu những..."
+    },
+    {
+      "start": 282.22,
+      "end": 285.64,
+      "en": "ahem... maturation lines around your eyes.",
+      "vi": "Um... vết chấn động quanh mắt anh."
+    },
+    {
+      "start": 286.02,
+      "end": 287.02,
+      "en": "What?",
+      "vi": "Cái gì?"
+    }
+  ]
+}
