@@ -1,0 +1,540 @@
+{
+  "movieId": "adventure-time-hall-of-egress",
+  "duration": 678.837,
+  "status": "machine_transcript_bilingual_unreviewed",
+  "sourceLanguage": "en",
+  "englishMode": "transcribed",
+  "source": "Whisper medium source transcription with VAD recovery and, for non-English audio, English speech translation; Marian EN-VI draft. Source-language transcript retained separately. Full contextual and source-audio review required.",
+  "translationReview": {
+    "stage": "draft",
+    "checkedCueCount": 0,
+    "audioVerified": false,
+    "unresolvedCueNumbers": [],
+    "reviewedBy": "",
+    "reviewedAt": ""
+  },
+  "cues": [
+    {
+      "start": 58.06,
+      "end": 65.24,
+      "en": "I want to write all over the walls in there. What can't use that stuff in here. This is like an ancient sacred temple. Oh",
+      "vi": "Tôi muốn viết lên tường những thứ không thể sử dụng ở đây giống như một ngôi đền cổ xưa."
+    },
+    {
+      "start": 68.04,
+      "end": 70.04,
+      "en": "Well, now that's just great",
+      "vi": "Chà, giờ thì tuyệt quá rồi."
+    },
+    {
+      "start": 70.64,
+      "end": 74.7,
+      "en": "You don't put traps in the foyer. The foyer is a safe space",
+      "vi": "Anh không đặt bẫy ở tiền sảnh, tiền sảnh là nơi an toàn."
+    },
+    {
+      "start": 75.36,
+      "end": 76.7,
+      "en": "man",
+      "vi": "anh bạn"
+    },
+    {
+      "start": 76.7,
+      "end": 81.04,
+      "en": "Not even Jake could smash through this mess, but maybe there's a back door or something. Oh",
+      "vi": "Ngay cả Jake cũng không thể đập tan mớ hỗn độn này, nhưng có thể có cửa sau hay gì đó."
+    },
+    {
+      "start": 82.84,
+      "end": 87.48,
+      "en": "Options better leave a little trail in case I get lost breadcrumb style",
+      "vi": "Lựa chọn tốt hơn để lại dấu vết nhỏ trong trường hợp tôi bị mất dấu."
+    },
+    {
+      "start": 87.64,
+      "end": 88.88,
+      "en": "It",
+      "vi": "Nó"
+    },
+    {
+      "start": 92.46,
+      "end": 97.18,
+      "en": "Plus for if Jake gets in and tries to track me down too bad. I don't still have that sidewalk. Oh",
+      "vi": "Thêm nữa nếu Jake vào và cố gắng tìm kiếm tôi quá tệ, tôi vẫn chưa có vỉa hè đó."
+    },
+    {
+      "start": 102.98,
+      "end": 104.98,
+      "en": "Okay, we'll scratch that",
+      "vi": "Được rồi, chúng ta sẽ gãi nó."
+    },
+    {
+      "start": 105.66,
+      "end": 107.66,
+      "en": "Now I really hope there's another way out",
+      "vi": "Bây giờ tôi thực sự hy vọng có một lối thoát khác"
+    },
+    {
+      "start": 116.17,
+      "end": 118.17,
+      "en": "Hall of Egress",
+      "vi": "Name"
+    },
+    {
+      "start": 119.05,
+      "end": 121.05,
+      "en": "Egress egress",
+      "vi": "Name"
+    },
+    {
+      "start": 122.62,
+      "end": 124.82,
+      "en": "What's egress mean exit?",
+      "vi": "Ra ngoài nghĩa là sao?"
+    },
+    {
+      "start": 126.66,
+      "end": 128.66,
+      "en": "Egress means exit",
+      "vi": "Erag nghĩa là thoát ra"
+    },
+    {
+      "start": 131.42,
+      "end": 157.93,
+      "en": "What am I supposed to do now",
+      "vi": "Tôi phải làm gì bây giờ?"
+    },
+    {
+      "start": 157.97,
+      "end": 178.5,
+      "en": "Wait, hey, I just smashed you I magic door. Okay, right, but if I",
+      "vi": "Đợi đã, này, tôi vừa đập vỡ cửa ảo thuật của anh."
+    },
+    {
+      "start": 179.34,
+      "end": 182.94,
+      "en": "Huh?",
+      "vi": "Hả?"
+    },
+    {
+      "start": 182.94,
+      "end": 189.74,
+      "en": "Well done Finn you solve the magic door. I don't have done it",
+      "vi": "Finn, anh phá cánh cửa ma thuật giỏi lắm, tôi không làm đâu."
+    },
+    {
+      "start": 189.74,
+      "end": 201.38,
+      "en": "I guess this door is just too tricky for me because I better give up right wrong wrong",
+      "vi": "Tôi đoán cánh cửa này quá khó khăn đối với tôi bởi vì tôi tốt hơn nên từ bỏ đúng sai"
+    },
+    {
+      "start": 201.78,
+      "end": 211.57,
+      "en": "Let's try that again. It's smooth like metal",
+      "vi": "Hãy thử lại lần nữa, nó mịn như kim loại."
+    },
+    {
+      "start": 216.54,
+      "end": 218.54,
+      "en": "floor smooth, too, oh",
+      "vi": "sàn nhà cũng mịn, oh"
+    },
+    {
+      "start": 219.1,
+      "end": 221.1,
+      "en": "What have we here an?",
+      "vi": "Chúng ta có gì ở đây?"
+    },
+    {
+      "start": 221.58,
+      "end": 223.58,
+      "en": "Errant thread",
+      "vi": "Chỉ lang thang"
+    },
+    {
+      "start": 224.98,
+      "end": 226.98,
+      "en": "It must lead back out",
+      "vi": "Nó phải dẫn ra ngoài."
+    },
+    {
+      "start": 227.38,
+      "end": 229.38,
+      "en": "breadcrumb style",
+      "vi": "Kiểu vụn bánh mì"
+    },
+    {
+      "start": 229.38,
+      "end": 230.74,
+      "en": "trap door",
+      "vi": "Cửa sập."
+    },
+    {
+      "start": 230.74,
+      "end": 241.51,
+      "en": "better head back and regroup",
+      "vi": "Tốt hơn nên quay lại và tập hợp lại."
+    },
+    {
+      "start": 242.43,
+      "end": 243.99,
+      "en": "fiendish",
+      "vi": "Ma quỷ"
+    },
+    {
+      "start": 243.99,
+      "end": 258.96,
+      "en": "Anyway, don't let's do that again and right and straight and pay now hold the phone",
+      "vi": "Dù sao, đừng làm điều đó một lần nữa và phải và thẳng và trả tiền bây giờ giữ điện thoại"
+    },
+    {
+      "start": 259.18,
+      "end": 261.18,
+      "en": "There should be a left turn here",
+      "vi": "Phải có một cú rẽ trái ở đây."
+    },
+    {
+      "start": 261.46,
+      "end": 263.46,
+      "en": "letters",
+      "vi": "ký tự"
+    },
+    {
+      "start": 263.46,
+      "end": 264.74,
+      "en": "E",
+      "vi": "E"
+    },
+    {
+      "start": 264.74,
+      "end": 266.58,
+      "en": "G",
+      "vi": "G"
+    },
+    {
+      "start": 266.58,
+      "end": 269.42,
+      "en": "Egress spells egress this way",
+      "vi": "Eiger đánh vần ra hướng này."
+    },
+    {
+      "start": 270.5,
+      "end": 272.5,
+      "en": "Here's another one and another",
+      "vi": "Đây là một cái khác và một cái khác."
+    },
+    {
+      "start": 280.78,
+      "end": 281.98,
+      "en": "So",
+      "vi": "Vì vậy"
+    },
+    {
+      "start": 281.98,
+      "end": 289.06,
+      "en": "Every map I make is wrong all the exit signs led to traps plus the Braille the hieroglyphics and the tape recorder message, too",
+      "vi": "Mỗi bản đồ tôi làm là sai tất cả các dấu hiệu thoát ra dẫn đến cạm bẫy cộng với chữ Braille chữ tượng hình và ghi âm, quá"
+    },
+    {
+      "start": 289.18,
+      "end": 291.34,
+      "en": "It's almost like the maze is trying to tell me something",
+      "vi": "Nó gần như là mê cung đang cố gắng để cho tôi biết một cái gì đó"
+    },
+    {
+      "start": 292.06,
+      "end": 293.94,
+      "en": "something confusing",
+      "vi": "♪ Có gì đó mơ hồ ♪"
+    },
+    {
+      "start": 293.94,
+      "end": 300.66,
+      "en": "Whatever who need you anyway with your stupid signs and messages. I'm Finn Mertens. You heard I don't need no nothing",
+      "vi": "Bất cứ ai cần anh với những dấu hiệu và tin nhắn ngu ngốc của anh tôi là Finn Mertens anh nghe nói tôi không cần gì cả"
+    },
+    {
+      "start": 300.94,
+      "end": 302.94,
+      "en": "Watch me",
+      "vi": "Nhìn tôi đi."
+    },
+    {
+      "start": 319.97,
+      "end": 321.33,
+      "en": "Jake",
+      "vi": "Jake"
+    },
+    {
+      "start": 321.33,
+      "end": 323.33,
+      "en": "Jake I'm coming then",
+      "vi": "Jake, tôi đến đây."
+    },
+    {
+      "start": 323.81,
+      "end": 325.37,
+      "en": "Where are you buddy?",
+      "vi": "Anh bạn đâu rồi?"
+    },
+    {
+      "start": 325.37,
+      "end": 334.28,
+      "en": "Jake that's a little disappointing still though. I'm in the homestretch here",
+      "vi": "Jake, dù sao cũng hơi thất vọng."
+    },
+    {
+      "start": 334.88,
+      "end": 336.88,
+      "en": "Robo",
+      "vi": "Robo"
+    },
+    {
+      "start": 337.84,
+      "end": 338.88,
+      "en": "Jake",
+      "vi": "Jake"
+    },
+    {
+      "start": 338.88,
+      "end": 346.16,
+      "en": "Finn hey, there you are. Yeah. Sorry to pop up and disappear again like that again. You just got here son",
+      "vi": "Finn, anh đây rồi, xin lỗi đã xuất hiện và lại biến mất như thế này."
+    },
+    {
+      "start": 346.16,
+      "end": 353.24,
+      "en": "I did shoot man. This cave has got me straight scrambled up and down what cave what oh",
+      "vi": "Tôi đã bắn người đàn ông này hang động này đã làm cho tôi ngay lập tức lộn xộn lên và xuống những gì hang động oh"
+    },
+    {
+      "start": 354.6,
+      "end": 356.6,
+      "en": "Oh",
+      "vi": "Oh"
+    },
+    {
+      "start": 356.88,
+      "end": 362.32,
+      "en": "Well, well followed your map, but there's just a bunch of grass here what let me see",
+      "vi": "Vâng, theo bản đồ của bạn, nhưng chỉ có một bó cỏ ở đây những gì cho tôi thấy"
+    },
+    {
+      "start": 364.32,
+      "end": 366.32,
+      "en": "Dangit",
+      "vi": "Quỷ tha ma bắt"
+    },
+    {
+      "start": 367.0,
+      "end": 372.24,
+      "en": "So yeah, everything I did to try to make sense of the maze or to play it safe totally backfired",
+      "vi": "Vì vậy, yeah, tất cả những gì tôi đã làm để cố gắng để làm cho ý nghĩa của mê cung hoặc để chơi nó an toàn bị phản tác dụng hoàn toàn"
+    },
+    {
+      "start": 372.28,
+      "end": 375.16,
+      "en": "But when I got fed up and started just charging him willy-nilly",
+      "vi": "Nhưng khi tôi đã chán nản và bắt đầu chỉ cần buộc tội anh Willy-nilly"
+    },
+    {
+      "start": 375.16,
+      "end": 379.36,
+      "en": "I was able to get to the end and find you and then the whole thing disappeared",
+      "vi": "Tôi đã có thể đi đến cuối và tìm thấy bạn và sau đó tất cả mọi thứ biến mất"
+    },
+    {
+      "start": 379.76,
+      "end": 385.42,
+      "en": "But I wonder how come I don't remember any of it. I don't know. I'm just hoping maybe if I sleep it off",
+      "vi": "Nhưng tôi tự hỏi tại sao tôi lại không nhớ gì cả."
+    },
+    {
+      "start": 385.68,
+      "end": 388.18,
+      "en": "Maybe I'll be better in the morning. Okay. Well",
+      "vi": "Có lẽ sáng mai tôi sẽ khỏe hơn."
+    },
+    {
+      "start": 388.96,
+      "end": 390.96,
+      "en": "Good night, buddy",
+      "vi": "Chúc ngủ ngon, anh bạn."
+    },
+    {
+      "start": 391.24,
+      "end": 392.44,
+      "en": "Hmm",
+      "vi": "Hmm"
+    },
+    {
+      "start": 392.44,
+      "end": 397.48,
+      "en": "Thanks, Jake. Good night. Are you awake?",
+      "vi": "Cảm ơn Jake, ngủ ngon."
+    },
+    {
+      "start": 398.72,
+      "end": 401.48,
+      "en": "Yes, are you gonna open your eyes now?",
+      "vi": "Vâng, bây giờ anh có định mở mắt ra không?"
+    },
+    {
+      "start": 402.44,
+      "end": 404.44,
+      "en": "Maybe are you scared?",
+      "vi": "Có lẽ anh sợ?"
+    },
+    {
+      "start": 405.08,
+      "end": 407.08,
+      "en": "No, then do it",
+      "vi": "Không, vậy thì làm đi."
+    },
+    {
+      "start": 408.52,
+      "end": 412.4,
+      "en": "On three one two three",
+      "vi": "Ba, một, hai, ba."
+    },
+    {
+      "start": 416.73,
+      "end": 422.75,
+      "en": "So been almost a month now, what do you think you want to try opening them? It's a beautiful day",
+      "vi": "Vậy đã gần một tháng rồi, anh nghĩ anh muốn mở chúng ra sao?"
+    },
+    {
+      "start": 423.07,
+      "end": 426.95,
+      "en": "Plus I need someone to tell me if this hat looks cool, man. I told you",
+      "vi": "Thêm nữa, tôi cần ai đó nói cho tôi biết xem cái mũ này có ngầu không."
+    },
+    {
+      "start": 428.15,
+      "end": 431.79,
+      "en": "If I open them now, it'll just be the same. I gotta wait till something's different",
+      "vi": "Nếu tôi mở ra bây giờ, nó sẽ vẫn như cũ, tôi phải đợi cho đến khi có gì đó khác biệt."
+    },
+    {
+      "start": 432.83,
+      "end": 434.91,
+      "en": "Yeah, that makes sense. I guess",
+      "vi": "Yeah, nghe có lý đấy."
+    },
+    {
+      "start": 435.99,
+      "end": 443.87,
+      "en": "So, um, I got you a little something a little present Wow. Thanks, man. You're really gonna thank me. Gotcha. Oh",
+      "vi": "Tôi có một món quà nhỏ cho anh Cám ơn anh bạn anh sẽ cảm ơn tôi"
+    },
+    {
+      "start": 445.11,
+      "end": 448.37,
+      "en": "Yeah, you've done it like 30 times now. Yeah",
+      "vi": "Yeah, anh đã làm thế hơn 30 lần rồi."
+    },
+    {
+      "start": 448.93,
+      "end": 450.77,
+      "en": "Yeah",
+      "vi": "Yeah"
+    },
+    {
+      "start": 450.77,
+      "end": 451.89,
+      "en": "Yeah",
+      "vi": "Yeah"
+    },
+    {
+      "start": 451.89,
+      "end": 454.57,
+      "en": "It's like programmed into your DNA or something",
+      "vi": "Nó giống như được lập trình trong DNA của bạn hoặc một cái gì đó"
+    },
+    {
+      "start": 455.41,
+      "end": 459.45,
+      "en": "Shoot man, if I want to do it that bad, it must be kind of right, right?",
+      "vi": "Bắn người, nếu tôi muốn làm điều đó xấu, nó phải là loại đúng, phải không?"
+    },
+    {
+      "start": 460.57,
+      "end": 467.05,
+      "en": "Look at it from where I'm sitting all this funky pizzazz that only you can see that's like the literal definition of a hallucination",
+      "vi": "Hãy nhìn nó từ nơi tôi đang ngồi tất cả các pizzazz này mà chỉ có bạn có thể nhìn thấy đó là định nghĩa theo nghĩa đen của một ảo giác"
+    },
+    {
+      "start": 467.81,
+      "end": 474.57,
+      "en": "Either all that stuff is a dream or like I'm a dream and I ain't no dream you heard. Yeah, I know I heard",
+      "vi": "Hoặc tất cả những thứ đó chỉ là một giấc mơ hoặc như tôi là một giấc mơ và tôi không phải là giấc mơ bạn nghe thấy."
+    },
+    {
+      "start": 474.97,
+      "end": 476.97,
+      "en": "It's just that well",
+      "vi": "Chỉ là vậy thôi."
+    },
+    {
+      "start": 483.92,
+      "end": 486.28,
+      "en": "Jake I know you mean well",
+      "vi": "Jake, tôi biết anh rất có ý tốt."
+    },
+    {
+      "start": 487.08,
+      "end": 520.43,
+      "en": "But I guess I got to see this one through on my own. I'll see you around buddy. What the this been going on",
+      "vi": "Nhưng tôi đoán tôi phải tự mình vượt qua chuyện này, tôi sẽ gặp lại anh sau."
+    },
+    {
+      "start": 521.93,
+      "end": 527.51,
+      "en": "Someone's apt to track me down breadcrumb style eg Jake can't let him catch me",
+      "vi": "Ai đó thích đuổi theo tôi theo phong cách vụn bánh mì như Jake không thể để hắn bắt được tôi."
+    },
+    {
+      "start": 528.77,
+      "end": 530.77,
+      "en": "No more threads to follow",
+      "vi": "Không có chỉ cần theo"
+    },
+    {
+      "start": 531.49,
+      "end": 573.15,
+      "en": "No more egress. It's cool in here. Ain't nothing wrong with that",
+      "vi": "Ở đây không có gì đâu, không có gì đâu."
+    },
+    {
+      "start": 574.07,
+      "end": 576.07,
+      "en": "Deep to that's good",
+      "vi": "Sâu đến đó là tốt"
+    },
+    {
+      "start": 578.11,
+      "end": 580.11,
+      "en": "Ain't nobody gonna be looking for me down",
+      "vi": "Không có ai tìm tôi đâu."
+    },
+    {
+      "start": 602.12,
+      "end": 646.83,
+      "en": "Different at the seashells centralized the cornucopia's smallest door",
+      "vi": "Khác nhau ở vỏ sò tập trung cánh cửa nhỏ nhất của ngô"
+    },
+    {
+      "start": 647.67,
+      "end": 668.33,
+      "en": "That must have been some cave",
+      "vi": "Đó chắc hẳn là một hang động nào đó."
+    },
+    {
+      "start": 669.61,
+      "end": 675.26,
+      "en": "No comment",
+      "vi": "Miễn bình luận"
+    }
+  ]
+}

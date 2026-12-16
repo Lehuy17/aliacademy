@@ -1,0 +1,33 @@
+{
+  "id": "adventure-time-hall-of-egress",
+  "title": "Hall of Egress | Adventure Time",
+  "category": "PHIM SONG NGỮ · ADVENTURE TIME",
+  "description": "",
+  "duration": "11:19",
+  "durationSeconds": 678.837,
+  "poster": "./media/adventure-time-hall-of-egress/poster.jpg",
+  "source": {
+    "type": "url",
+    "url": "./media/adventure-time-hall-of-egress/video.mp4"
+  },
+  "captions": "./captions/adventure-time-hall-of-egress.json",
+  "subtitleStatus": "machine_transcript_bilingual_unreviewed",
+  "sourceLanguage": "en",
+  "englishMode": "transcribed",
+  "presentation": {
+    "hideSourceLink": true,
+    "background": "film-blur",
+    "layout": "video-left-captions-right"
+  },
+  "qa": {
+    "stage": "pending_human_review",
+    "rightsConfirmed": false,
+    "englishReviewed": false,
+    "vietnameseReviewed": false,
+    "timingsReviewed": false,
+    "desktopMobileTested": false,
+    "approvedAt": "",
+    "videoTechnicalChecked": false,
+    "publicPreviewExplicitlyApproved": false
+  }
+}
