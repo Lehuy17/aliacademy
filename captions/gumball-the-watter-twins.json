@@ -1,0 +1,336 @@
+{
+  "movieId": "gumball-the-watter-twins",
+  "duration": 260.435,
+  "status": "machine_transcript_bilingual_unreviewed",
+  "sourceLanguage": "en",
+  "englishMode": "transcribed",
+  "source": "Whisper medium source transcription with VAD recovery and, for non-English audio, English speech translation; Marian EN-VI draft. Source-language transcript retained separately. Full contextual and source-audio review required.",
+  "translationReview": {
+    "stage": "draft",
+    "checkedCueCount": 0,
+    "audioVerified": false,
+    "unresolvedCueNumbers": [],
+    "reviewedBy": "",
+    "reviewedAt": ""
+  },
+  "cues": [
+    {
+      "start": 7.31,
+      "end": 9.31,
+      "en": "Wait a minute, how could they copy that?",
+      "vi": "Khoan đã, làm sao họ có thể sao chép nó?"
+    },
+    {
+      "start": 9.31,
+      "end": 11.31,
+      "en": "It literally just happened!",
+      "vi": "Nó đã xảy ra theo nghĩa đen!"
+    },
+    {
+      "start": 11.31,
+      "end": 13.31,
+      "en": "It literally just happened!",
+      "vi": "Nó đã xảy ra theo nghĩa đen!"
+    },
+    {
+      "start": 13.31,
+      "end": 17.71,
+      "en": "What the what?!",
+      "vi": "Cái gì?"
+    },
+    {
+      "start": 17.71,
+      "end": 22.11,
+      "en": "Alright.",
+      "vi": "Được rồi."
+    },
+    {
+      "start": 22.11,
+      "end": 24.11,
+      "en": "Let's settle this in a civilized manner.",
+      "vi": "Hãy giải quyết chuyện này một cách văn minh."
+    },
+    {
+      "start": 24.11,
+      "end": 26.11,
+      "en": "Hi, my name is Gumball.",
+      "vi": "Xin chào, tên tôi là Gumball."
+    },
+    {
+      "start": 26.11,
+      "end": 27.11,
+      "en": "Hi, my name is Chi-",
+      "vi": "Xin chào, tên tôi là Chi..."
+    },
+    {
+      "start": 27.11,
+      "end": 29.11,
+      "en": "Stop repeating everything I say!",
+      "vi": "Đừng có lặp lại những gì tôi nói!"
+    },
+    {
+      "start": 29.11,
+      "end": 34.48,
+      "en": "But when someone says I'm guilty, I do!",
+      "vi": "Nhưng khi ai đó nói tôi có tội, thì đúng vậy!"
+    },
+    {
+      "start": 39.17,
+      "end": 70.06,
+      "en": "You coward!",
+      "vi": "Đồ hèn!"
+    },
+    {
+      "start": 70.06,
+      "end": 74.53,
+      "en": "Yeah, I think she is.",
+      "vi": "Phải, tôi nghĩ vậy."
+    },
+    {
+      "start": 74.53,
+      "end": 76.53,
+      "en": "Okay, fighting clearly isn't working.",
+      "vi": "Được rồi, chiến đấu rõ ràng không có tác dụng."
+    },
+    {
+      "start": 76.53,
+      "end": 78.53,
+      "en": "We should help them find their own identities.",
+      "vi": "Chúng ta nên giúp họ tìm ra danh tính của họ."
+    },
+    {
+      "start": 78.53,
+      "end": 80.53,
+      "en": "Why should we help those bootleg butt clowns?",
+      "vi": "Tại sao chúng ta phải giúp mấy thằng hề đó?"
+    },
+    {
+      "start": 80.53,
+      "end": 82.53,
+      "en": "Because...",
+      "vi": "Bởi vì..."
+    },
+    {
+      "start": 82.53,
+      "end": 84.53,
+      "en": "In the end, isn't identity theft",
+      "vi": "Cuối cùng, không phải là ăn cắp danh tính"
+    },
+    {
+      "start": 84.53,
+      "end": 86.53,
+      "en": "the most sincere form of flattery?",
+      "vi": "Kiểu tâng bốc chân thành nhất?"
+    },
+    {
+      "start": 86.53,
+      "end": 88.53,
+      "en": "You know, Anais is right.",
+      "vi": "Anais nói đúng."
+    },
+    {
+      "start": 88.53,
+      "end": 90.53,
+      "en": "Maybe they just need a little push",
+      "vi": "Có lẽ họ chỉ cần đẩy một chút thôi."
+    },
+    {
+      "start": 90.53,
+      "end": 92.53,
+      "en": "in the right direction.",
+      "vi": "đúng hướng."
+    },
+    {
+      "start": 92.53,
+      "end": 94.53,
+      "en": "What you are doing",
+      "vi": "Anh đang làm gì vậy?"
+    },
+    {
+      "start": 94.53,
+      "end": 96.53,
+      "en": "is straight up criminal.",
+      "vi": "là tội phạm thẳng thắn."
+    },
+    {
+      "start": 96.53,
+      "end": 98.53,
+      "en": "So just try",
+      "vi": "Vì vậy, chỉ cần cố gắng"
+    },
+    {
+      "start": 98.53,
+      "end": 100.53,
+      "en": "and be original.",
+      "vi": "và trở thành nguyên bản."
+    },
+    {
+      "start": 100.53,
+      "end": 102.53,
+      "en": "Be your own you.",
+      "vi": "Hãy là chính mình."
+    },
+    {
+      "start": 102.53,
+      "end": 110.67,
+      "en": "Be yourself and copy",
+      "vi": "Hãy là chính mình và sao chép"
+    },
+    {
+      "start": 110.67,
+      "end": 112.67,
+      "en": "everybody else.",
+      "vi": "Những người khác."
+    },
+    {
+      "start": 112.67,
+      "end": 117.74,
+      "en": "Try something new.",
+      "vi": "Thử cái gì mới đi."
+    },
+    {
+      "start": 117.74,
+      "end": 119.74,
+      "en": "Find your own things to do.",
+      "vi": "Tự tìm việc của mình mà làm đi."
+    },
+    {
+      "start": 119.74,
+      "end": 121.74,
+      "en": "Copying is clearly theft.",
+      "vi": "Bản sao rõ ràng là trộm cắp."
+    },
+    {
+      "start": 121.74,
+      "end": 132.42,
+      "en": "It's gone in such a derpy car",
+      "vi": "Nó đã đi trong một chiếc xe xì hơi như vậy"
+    },
+    {
+      "start": 132.42,
+      "end": 147.41,
+      "en": "and don't come back.",
+      "vi": "và đừng quay lại."
+    },
+    {
+      "start": 147.41,
+      "end": 149.41,
+      "en": "Wait a minute. They copy literally",
+      "vi": "Chờ một chút, họ sao chép theo nghĩa đen."
+    },
+    {
+      "start": 149.41,
+      "end": 151.41,
+      "en": "everything.",
+      "vi": "mọi thứ."
+    },
+    {
+      "start": 151.41,
+      "end": 153.41,
+      "en": "Gumball, are you thinking what I'm thinking?",
+      "vi": "Kẹo cao su, anh có nghĩ em đang nghĩ gì không?"
+    },
+    {
+      "start": 153.41,
+      "end": 155.41,
+      "en": "No, Chi-Chi's thinking what I'm thinking.",
+      "vi": "Không, Chi-Chi đang nghĩ điều tôi đang nghĩ."
+    },
+    {
+      "start": 155.41,
+      "end": 157.41,
+      "en": "Exactly!",
+      "vi": "Chính xác!"
+    },
+    {
+      "start": 157.41,
+      "end": 159.41,
+      "en": "Let them copy you at their own risk.",
+      "vi": "Hãy để họ bắt chước anh với những rủi ro của họ."
+    },
+    {
+      "start": 168.61,
+      "end": 170.61,
+      "en": "You guys still don't get it, do you?",
+      "vi": "Các cậu vẫn chưa hiểu, phải không?"
+    },
+    {
+      "start": 170.61,
+      "end": 172.61,
+      "en": "Just live your life as dangerously as possible",
+      "vi": "Chỉ cần sống cuộc sống của bạn một cách nguy hiểm nhất có thể"
+    },
+    {
+      "start": 172.61,
+      "end": 174.61,
+      "en": "and hope they off themselves trying to copy you.",
+      "vi": "Và hy vọng họ cố gắng bắt chước anh."
+    },
+    {
+      "start": 176.61,
+      "end": 178.61,
+      "en": "How delightfully malicious.",
+      "vi": "Thật là hiểm độc thú vị làm sao."
+    },
+    {
+      "start": 182.61,
+      "end": 184.61,
+      "en": "The moment's passed now.",
+      "vi": "Thời khắc đó đã qua rồi."
+    },
+    {
+      "start": 213.68,
+      "end": 215.68,
+      "en": "Aren't you forgetting something?",
+      "vi": "Anh có quên gì không?"
+    },
+    {
+      "start": 215.68,
+      "end": 217.68,
+      "en": "I left the iron on and left the candle burning next to the curtains.",
+      "vi": "Tôi để sắt lại và để nến cháy bên cạnh rèm cửa."
+    },
+    {
+      "start": 217.68,
+      "end": 219.68,
+      "en": "I forgot to leave the stove on!",
+      "vi": "Tôi quên tắt lò rồi!"
+    },
+    {
+      "start": 219.68,
+      "end": 234.03,
+      "en": "To the hospital!",
+      "vi": "Tới bệnh viện!"
+    },
+    {
+      "start": 234.03,
+      "end": 236.03,
+      "en": "I'm going to donate an organ of their choice.",
+      "vi": "Tôi sẽ quyên góp một bộ phận trong sự lựa chọn của họ."
+    },
+    {
+      "start": 244.91,
+      "end": 246.91,
+      "en": "What?",
+      "vi": "Cái gì?"
+    },
+    {
+      "start": 252.77,
+      "end": 254.77,
+      "en": "They gave him my kidney",
+      "vi": "Họ cho anh ta thận của tôi."
+    },
+    {
+      "start": 254.77,
+      "end": 256.77,
+      "en": "and then he donated it to someone else?",
+      "vi": "Và rồi anh ta tặng nó cho người khác?"
+    },
+    {
+      "start": 256.77,
+      "end": 258.77,
+      "en": "I guess we're going to have to take this one step further.",
+      "vi": "Tôi nghĩ chúng ta phải tiến thêm một bước nữa."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "gumball-the-watter-twins",
+  "title": "The Watter-Twins | Gumball",
+  "category": "PHIM SONG NGỮ · GUMBALL",
+  "description": "",
+  "duration": "04:20",
+  "durationSeconds": 260.435,
+  "poster": "./media/gumball-the-watter-twins/poster.jpg",
+  "source": {
+    "type": "url",
+    "url": "./media/gumball-the-watter-twins/video.mp4"
+  },
+  "captions": "./captions/gumball-the-watter-twins.json",
+  "subtitleStatus": "machine_transcript_bilingual_unreviewed",
+  "sourceLanguage": "en",
+  "englishMode": "transcribed",
+  "presentation": {
+    "hideSourceLink": true,
+    "background": "film-blur",
+    "layout": "video-left-captions-right"
+  },
+  "qa": {
+    "stage": "pending_human_review",
+    "rightsConfirmed": false,
+    "englishReviewed": false,
+    "vietnameseReviewed": false,
+    "timingsReviewed": false,
+    "desktopMobileTested": false,
+    "approvedAt": "",
+    "videoTechnicalChecked": false,
+    "publicPreviewExplicitlyApproved": false
+  }
+}
