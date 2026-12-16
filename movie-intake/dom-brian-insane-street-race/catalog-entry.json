@@ -1,0 +1,33 @@
+{
+  "id": "dom-brian-insane-street-race",
+  "title": "Dom and Brian's Insane Street Race (Full Scene)",
+  "category": "PHIM SONG NGỮ · FAST & FURIOUS",
+  "description": "",
+  "duration": "09:27",
+  "durationSeconds": 566.986,
+  "poster": "./media/dom-brian-insane-street-race/poster.jpg",
+  "source": {
+    "type": "url",
+    "url": "./media/dom-brian-insane-street-race/video.mp4"
+  },
+  "captions": "./captions/dom-brian-insane-street-race.json",
+  "subtitleStatus": "machine_transcript_bilingual_unreviewed",
+  "sourceLanguage": "en",
+  "englishMode": "transcribed",
+  "presentation": {
+    "hideSourceLink": true,
+    "background": "film-blur",
+    "layout": "video-left-captions-right"
+  },
+  "qa": {
+    "stage": "pending_human_review",
+    "rightsConfirmed": false,
+    "englishReviewed": false,
+    "vietnameseReviewed": false,
+    "timingsReviewed": false,
+    "desktopMobileTested": false,
+    "approvedAt": "",
+    "videoTechnicalChecked": false,
+    "publicPreviewExplicitlyApproved": false
+  }
+}

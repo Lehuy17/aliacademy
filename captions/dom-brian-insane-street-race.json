@@ -1,0 +1,288 @@
+{
+  "movieId": "dom-brian-insane-street-race",
+  "duration": 566.986,
+  "status": "machine_transcript_bilingual_unreviewed",
+  "sourceLanguage": "en",
+  "englishMode": "transcribed",
+  "source": "Whisper medium source transcription with VAD recovery and, for non-English audio, English speech translation; Marian EN-VI draft. Source-language transcript retained separately. Full contextual and source-audio review required.",
+  "translationReview": {
+    "stage": "draft",
+    "checkedCueCount": 0,
+    "audioVerified": false,
+    "unresolvedCueNumbers": [],
+    "reviewedBy": "",
+    "reviewedAt": ""
+  },
+  "cues": [
+    {
+      "start": 2.22,
+      "end": 3.62,
+      "en": "Go, Duro!",
+      "vi": "Tiến lên, Duro!"
+    },
+    {
+      "start": 9.82,
+      "end": 10.82,
+      "en": "Hey, man.",
+      "vi": "Này, anh bạn."
+    },
+    {
+      "start": 12.02,
+      "end": 13.02,
+      "en": "Hey.",
+      "vi": "Này."
+    },
+    {
+      "start": 13.52,
+      "end": 15.02,
+      "en": "What you looking at, nut sack?",
+      "vi": "Mày nhìn gì thế, thằng điên?"
+    },
+    {
+      "start": 16.02,
+      "end": 17.02,
+      "en": "I don't know. You told me.",
+      "vi": "Tôi không biết, anh đã nói với tôi."
+    },
+    {
+      "start": 17.12,
+      "end": 19.52,
+      "en": "Oh, the ricer wants what Dwight's got.",
+      "vi": "Ồ, gã cầm gạo muốn những gì Dwight có."
+    },
+    {
+      "start": 20.12,
+      "end": 22.92,
+      "en": "See, but ladies, Dwight's already on the team.",
+      "vi": "Thấy chưa, nhưng các quý cô, Dwight đã vào đội rồi."
+    },
+    {
+      "start": 23.22,
+      "end": 25.12,
+      "en": "He's gotta be fast if he wanna drive for bragging.",
+      "vi": "Anh ta phải nhanh nếu muốn lái xe để khoe khoang."
+    },
+    {
+      "start": 25.22,
+      "end": 26.52,
+      "en": "Is there a problem here?",
+      "vi": "Có vấn đề gì ở đây à?"
+    },
+    {
+      "start": 27.52,
+      "end": 30.57,
+      "en": "No.",
+      "vi": "Không."
+    },
+    {
+      "start": 30.67,
+      "end": 32.47,
+      "en": "You wanna fox guys, blondie?",
+      "vi": "Cô muốn gặp cáo không, tóc vàng?"
+    },
+    {
+      "start": 32.57,
+      "end": 34.07,
+      "en": "Yeah. Yeah, yeah.",
+      "vi": "Yeah, yeah, yeah."
+    },
+    {
+      "start": 34.97,
+      "end": 35.97,
+      "en": "Follow me.",
+      "vi": "Theo tôi."
+    },
+    {
+      "start": 39.62,
+      "end": 40.62,
+      "en": "Is he like a punk?",
+      "vi": "Anh ta có giống như một thằng du côn không?"
+    },
+    {
+      "start": 42.32,
+      "end": 43.32,
+      "en": "You too, punk.",
+      "vi": "Mày nữa, thằng khốn."
+    },
+    {
+      "start": 43.42,
+      "end": 57.43,
+      "en": "Bullseye, boys. Come on.",
+      "vi": "Các cậu, đi nào."
+    },
+    {
+      "start": 70.51,
+      "end": 72.01,
+      "en": "You all know why you're here.",
+      "vi": "Mọi người đều biết tại sao mình ở đây."
+    },
+    {
+      "start": 73.51,
+      "end": 77.95,
+      "en": "Good drivers are a dime a dozen.",
+      "vi": "Tài xế giỏi là một xu một tá."
+    },
+    {
+      "start": 78.95,
+      "end": 82.95,
+      "en": "Man, every corner's got a chingadera tuner racing for pinks.",
+      "vi": "Mọi ngóc ngách đều có một nhạc sĩ chỉnh âm cho màu hồng."
+    },
+    {
+      "start": 83.95,
+      "end": 86.35,
+      "en": "That's not what Draga's got me looking for.",
+      "vi": "Đó không phải điều Draga bắt tôi tìm kiếm."
+    },
+    {
+      "start": 87.65,
+      "end": 91.55,
+      "en": "Draga wants someone that would sell their abuelita to be behind the wheel.",
+      "vi": "Draga muốn ai đó có thể bán quả abuelita để ngồi sau vô lăng."
+    },
+    {
+      "start": 93.84,
+      "end": 97.04,
+      "en": "Someone that drives their 10-second car is not in the straight line,",
+      "vi": "Ai đó lái chiếc xe 10 giây của họ không đi thẳng,"
+    },
+    {
+      "start": 98.04,
+      "end": 101.84,
+      "en": "but to push it and make it through places no one else would take it.",
+      "vi": "Nhưng để đẩy nó và đi qua những nơi không ai có thể lấy nó."
+    },
+    {
+      "start": 102.94,
+      "end": 104.54,
+      "en": "Real drivers, ¿entiendes?",
+      "vi": "Tài xế thật hả?"
+    },
+    {
+      "start": 106.54,
+      "end": 107.94,
+      "en": "So, what are we hauling?",
+      "vi": "Vậy, chúng ta đang chở cái gì đây?"
+    },
+    {
+      "start": 109.34,
+      "end": 111.84,
+      "en": "Oh, yeah, for the money Draga's paying, you don't need to know.",
+      "vi": "Oh, yeah, vì số tiền mà Draga trả, cậu không cần biết đâu."
+    },
+    {
+      "start": 113.14,
+      "end": 115.14,
+      "en": "You just said you wanted real drivers.",
+      "vi": "Anh vừa nói là anh muốn tài xế thật mà."
+    },
+    {
+      "start": 117.85,
+      "end": 120.35,
+      "en": "A real driver knows exactly what's in his car.",
+      "vi": "Một tài xế thật sự biết chính xác có gì trong xe."
+    },
+    {
+      "start": 122.94,
+      "end": 123.94,
+      "en": "Idiot, man.",
+      "vi": "Đồ ngốc."
+    },
+    {
+      "start": 126.07,
+      "end": 127.87,
+      "en": "Mira, real driver.",
+      "vi": "Mira, tài xế thật sự."
+    },
+    {
+      "start": 128.27,
+      "end": 131.57,
+      "en": "Nobody's forcing you to race.",
+      "vi": "Không ai ép cậu đua cả."
+    },
+    {
+      "start": 132.37,
+      "end": 137.7,
+      "en": "You the boss, or am I talking to the boss?",
+      "vi": "Anh là sếp hay tôi đang nói chuyện với sếp?"
+    },
+    {
+      "start": 141.2,
+      "end": 142.8,
+      "en": "Well, I look like a boss.",
+      "vi": "Trông tôi giống ông chủ."
+    },
+    {
+      "start": 144.1,
+      "end": 148.3,
+      "en": "Abhi, my job is to find the best drivers, period.",
+      "vi": "Abhi, nhiệm vụ của tôi là tìm những tay đua giỏi nhất, chấm hết."
+    },
+    {
+      "start": 148.8,
+      "end": 150.8,
+      "en": "Whoever wins the race gets the info.",
+      "vi": "Bất cứ ai thắng cuộc đua đều có được thông tin."
+    },
+    {
+      "start": 151.6,
+      "end": 158.33,
+      "en": "We cool? Are we cool?",
+      "vi": "Chúng ta ổn chứ?"
+    },
+    {
+      "start": 163.1,
+      "end": 164.7,
+      "en": "No, we ain't cool, man.",
+      "vi": "Không, không hay đâu."
+    },
+    {
+      "start": 165.0,
+      "end": 167.3,
+      "en": "Uh, who's closing these streets?",
+      "vi": "Uh, ai đang đóng cửa mấy con phố này?"
+    },
+    {
+      "start": 170.53,
+      "end": 172.13,
+      "en": "No one, that's the point.",
+      "vi": "Không ai cả, đó mới là vấn đề."
+    },
+    {
+      "start": 184.5,
+      "end": 187.1,
+      "en": "These way to claw directions are downloaded.",
+      "vi": "Những cách này để tải về các hướng móng vuốt."
+    },
+    {
+      "start": 193.32,
+      "end": 195.32,
+      "en": "Proceed to the highlighted route.",
+      "vi": "Đi đến con đường được đánh dấu."
+    },
+    {
+      "start": 196.62,
+      "end": 224.68,
+      "en": "Ten, five, four, two, one, go.",
+      "vi": "Mười, năm, bốn, hai, một, đi."
+    },
+    {
+      "start": 233.3,
+      "end": 234.9,
+      "en": "Right turn ahead.",
+      "vi": "Rẽ phải phía trước."
+    },
+    {
+      "start": 238.41,
+      "end": 241.41,
+      "en": "You are now five miles from your destination.",
+      "vi": "Bây giờ bạn còn cách điểm đến 5 dặm."
+    },
+    {
+      "start": 379.57,
+      "end": 556.76,
+      "en": "Six miles have reached your destination.",
+      "vi": "6 dặm đã đến nơi."
+    }
+  ]
+}
