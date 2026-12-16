@@ -1,0 +1,366 @@
+{
+  "movieId": "lego-ninjago-vengeance-is-mine",
+  "duration": 631.305,
+  "status": "machine_transcript_bilingual_unreviewed",
+  "sourceLanguage": "en",
+  "englishMode": "transcribed",
+  "source": "Whisper medium source transcription with VAD recovery and, for non-English audio, English speech translation; Marian EN-VI draft. Source-language transcript retained separately. Full contextual and source-audio review required.",
+  "translationReview": {
+    "stage": "draft",
+    "checkedCueCount": 0,
+    "audioVerified": false,
+    "unresolvedCueNumbers": [],
+    "reviewedBy": "",
+    "reviewedAt": ""
+  },
+  "cues": [
+    {
+      "start": 20.98,
+      "end": 28.32,
+      "en": "Again. Again!",
+      "vi": "Lại lần nữa!"
+    },
+    {
+      "start": 28.32,
+      "end": 66.32,
+      "en": "It's the sound of hatred and anger. So much anger.",
+      "vi": "Đó là âm thanh của hận thù và tức giận."
+    },
+    {
+      "start": 66.32,
+      "end": 67.98,
+      "en": "We won't let her get you, Master.",
+      "vi": "Chúng tôi sẽ không để cô ấy bắt được ông đâu, Sư phụ."
+    },
+    {
+      "start": 67.98,
+      "end": 70.86,
+      "en": "Yeah. She'll have to go through us first.",
+      "vi": "Phải, cô ấy sẽ phải thông qua chúng ta trước."
+    },
+    {
+      "start": 70.86,
+      "end": 72.24,
+      "en": "Affirmative.",
+      "vi": "Chắc chắn rồi."
+    },
+    {
+      "start": 72.24,
+      "end": 75.08,
+      "en": "Pixel, come in! Pixel?",
+      "vi": "Điểm ảnh, trả lời đi!"
+    },
+    {
+      "start": 76.7,
+      "end": 78.04,
+      "en": "Nia, where are you?",
+      "vi": "Nia, em ở đâu?"
+    },
+    {
+      "start": 78.04,
+      "end": 83.37,
+      "en": "I'm with Zane and Lloyd. We have to...",
+      "vi": "Tôi đang ở với Zane và Lloyd, chúng ta phải..."
+    },
+    {
+      "start": 83.37,
+      "end": 84.21,
+      "en": "Yes!",
+      "vi": "Phải!"
+    },
+    {
+      "start": 84.21,
+      "end": 85.13,
+      "en": "About time!",
+      "vi": "Đúng lúc lắm!"
+    },
+    {
+      "start": 85.13,
+      "end": 87.17,
+      "en": "That is most welcome news.",
+      "vi": "Đó là tin tốt nhất."
+    },
+    {
+      "start": 87.17,
+      "end": 90.09,
+      "en": "Nia, tell Lloyd to be careful with the scroll.",
+      "vi": "Nia, bảo Lloyd cẩn thận với cuộn giấy."
+    },
+    {
+      "start": 90.17,
+      "end": 93.89,
+      "en": "It is very dangerous. The less he handles it, the better.",
+      "vi": "Nó rất nguy hiểm. càng ít giải quyết nó càng tốt."
+    },
+    {
+      "start": 93.89,
+      "end": 96.21,
+      "en": "I understand. We'll be careful.",
+      "vi": "Tôi hiểu, chúng tôi sẽ cẩn thận."
+    },
+    {
+      "start": 96.21,
+      "end": 106.78,
+      "en": "Great, Nia.",
+      "vi": "Tuyệt, Nia."
+    },
+    {
+      "start": 106.78,
+      "end": 127.97,
+      "en": "I said to be careful with that scroll. It's dangerous!",
+      "vi": "Tôi đã bảo cẩn thận với cuộn giấy, nguy hiểm lắm mà!"
+    },
+    {
+      "start": 128.93,
+      "end": 129.85,
+      "en": "I'll be careful.",
+      "vi": "Tôi sẽ cẩn thận."
+    },
+    {
+      "start": 129.85,
+      "end": 134.15,
+      "en": "Maybe you should wrap it up again, just to be safe.",
+      "vi": "Có lẽ anh nên gói nó lại, chỉ để được an toàn."
+    },
+    {
+      "start": 134.15,
+      "end": 138.47,
+      "en": "I said I'll be careful!",
+      "vi": "Tôi đã nói là tôi sẽ cẩn thận mà!"
+    },
+    {
+      "start": 138.47,
+      "end": 141.71,
+      "en": "Nia, I'm sorry.",
+      "vi": "Nia, anh xin lỗi."
+    },
+    {
+      "start": 141.71,
+      "end": 143.63,
+      "en": "I don't know what came over me.",
+      "vi": "Tôi không biết mình bị sao nữa."
+    },
+    {
+      "start": 143.63,
+      "end": 146.09,
+      "en": "It's the scroll, Lloyd. Put it down.",
+      "vi": "Đó là cuộn giấy, Lloyd, bỏ nó xuống."
+    },
+    {
+      "start": 156.12,
+      "end": 157.44,
+      "en": "Again!",
+      "vi": "Lần nữa!"
+    },
+    {
+      "start": 157.44,
+      "end": 225.61,
+      "en": "What trick is this?",
+      "vi": "Trò lừa gì đây?"
+    },
+    {
+      "start": 225.61,
+      "end": 227.37,
+      "en": "Tricky tink!",
+      "vi": "Đồ lừa đảo!"
+    },
+    {
+      "start": 227.37,
+      "end": 229.25,
+      "en": "Where are they?",
+      "vi": "Họ đâu rồi?"
+    },
+    {
+      "start": 229.25,
+      "end": 231.35,
+      "en": "Show yourself, Wu!",
+      "vi": "Ra mặt đi Wu!"
+    },
+    {
+      "start": 231.35,
+      "end": 246.17,
+      "en": "Face me, if you have the courage.",
+      "vi": "Hãy đối mặt với ta, nếu ngươi có can đảm."
+    },
+    {
+      "start": 246.17,
+      "end": 250.53,
+      "en": "I dreamed of this moment, Wu. I dreamed of it!",
+      "vi": "Tôi mơ về khoảnh khắc này, Wu."
+    },
+    {
+      "start": 250.53,
+      "end": 251.61,
+      "en": "Keep dreaming.",
+      "vi": "Cứ mơ đi."
+    },
+    {
+      "start": 252.61,
+      "end": 254.61,
+      "en": "Get away from them, you witch!",
+      "vi": "Tránh xa chúng ra, đồ phù thủy!"
+    },
+    {
+      "start": 259.73,
+      "end": 261.69,
+      "en": "Who are you?",
+      "vi": "Anh là ai?"
+    },
+    {
+      "start": 261.69,
+      "end": 265.53,
+      "en": "Pixel. And you should step away from my friends.",
+      "vi": "Điểm ảnh, và anh nên tránh xa bạn tôi ra."
+    },
+    {
+      "start": 265.53,
+      "end": 270.7,
+      "en": "Have it, Pixel!",
+      "vi": "Ăn đi, điểm ảnh!"
+    },
+    {
+      "start": 282.11,
+      "end": 283.29,
+      "en": "What are we waiting for?",
+      "vi": "Chúng ta còn chờ gì nữa?"
+    },
+    {
+      "start": 283.29,
+      "end": 284.89,
+      "en": "Let's get out there and help.",
+      "vi": "Hãy ra ngoài đó và giúp đỡ."
+    },
+    {
+      "start": 286.37,
+      "end": 380.11,
+      "en": "Second scroll?",
+      "vi": "Cuộn thứ hai?"
+    },
+    {
+      "start": 380.11,
+      "end": 380.95,
+      "en": "Phroisis!",
+      "vi": "Phroisis!"
+    },
+    {
+      "start": 380.95,
+      "end": 475.05,
+      "en": "Roll the Forbidden Spinjitzu.",
+      "vi": "Cầu nguyện đi Spinjitzu."
+    },
+    {
+      "start": 475.05,
+      "end": 545.78,
+      "en": "Zane, give it to me. Zane!",
+      "vi": "Zane, đưa nó cho tôi."
+    },
+    {
+      "start": 545.78,
+      "end": 548.54,
+      "en": "Fitting. Here we are again.",
+      "vi": "Chúng ta lại ở đây."
+    },
+    {
+      "start": 548.54,
+      "end": 552.78,
+      "en": "You are free and I am unjustly imprisoned.",
+      "vi": "Anh được tự do và tôi bị giam cầm một cách bất công."
+    },
+    {
+      "start": 552.78,
+      "end": 556.18,
+      "en": "Unjustly? Zane was innocent.",
+      "vi": "Zane vô tội."
+    },
+    {
+      "start": 556.18,
+      "end": 558.26,
+      "en": "He had no part in this.",
+      "vi": "Anh ta không liên quan gì đến chuyện này."
+    },
+    {
+      "start": 558.26,
+      "end": 563.26,
+      "en": "He was one of the kindest, bravest souls I have ever known.",
+      "vi": "Ông ấy là một trong những người tốt bụng, dũng cảm nhất mà tôi từng biết."
+    },
+    {
+      "start": 564.18,
+      "end": 566.7,
+      "en": "And you destroyed him.",
+      "vi": "Và anh đã hủy hoại anh ta."
+    },
+    {
+      "start": 567.94,
+      "end": 569.38,
+      "en": "Destroyed?",
+      "vi": "Phá hủy?"
+    },
+    {
+      "start": 569.38,
+      "end": 571.74,
+      "en": "You think I wanted to destroy you?",
+      "vi": "Ngươi nghĩ ta muốn tiêu diệt ngươi sao?"
+    },
+    {
+      "start": 574.54,
+      "end": 577.22,
+      "en": "I didn't want to destroy you.",
+      "vi": "Ta không muốn tiêu diệt ngươi."
+    },
+    {
+      "start": 577.22,
+      "end": 581.7,
+      "en": "I wanted you to suffer, as I did.",
+      "vi": "Anh muốn em đau khổ, như anh đã làm."
+    },
+    {
+      "start": 581.7,
+      "end": 583.86,
+      "en": "Only worse.",
+      "vi": "Chỉ tệ hơn thôi."
+    },
+    {
+      "start": 583.86,
+      "end": 585.38,
+      "en": "What do you mean?",
+      "vi": "Ý anh là sao?"
+    },
+    {
+      "start": 585.38,
+      "end": 587.78,
+      "en": "I didn't destroy your friend.",
+      "vi": "Tôi không tiêu diệt bạn anh."
+    },
+    {
+      "start": 587.78,
+      "end": 590.86,
+      "en": "I banished him to the one place",
+      "vi": "Ta đã trục xuất hắn đến một nơi."
+    },
+    {
+      "start": 590.86,
+      "end": 593.94,
+      "en": "where you cannot help him.",
+      "vi": "nơi anh không thể giúp anh ta."
+    },
+    {
+      "start": 593.94,
+      "end": 595.42,
+      "en": "To the Netherrealm.",
+      "vi": "Vì Netherrem."
+    },
+    {
+      "start": 598.66,
+      "end": 600.9,
+      "en": "What will you do now?",
+      "vi": "Bây giờ anh sẽ làm gì?"
+    },
+    {
+      "start": 600.9,
+      "end": 602.54,
+      "en": "What will you do now?",
+      "vi": "Bây giờ anh sẽ làm gì?"
+    }
+  ]
+}

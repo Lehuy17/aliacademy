@@ -1,0 +1,33 @@
+{
+  "id": "lego-ninjago-vengeance-is-mine",
+  "title": "Vengeance Is Mine! | LEGO Ninjago",
+  "category": "PHIM SONG NGỮ · LEGO NINJAGO",
+  "description": "",
+  "duration": "10:31",
+  "durationSeconds": 631.305,
+  "poster": "./media/lego-ninjago-vengeance-is-mine/poster.jpg",
+  "source": {
+    "type": "url",
+    "url": "./media/lego-ninjago-vengeance-is-mine/video.mp4"
+  },
+  "captions": "./captions/lego-ninjago-vengeance-is-mine.json",
+  "subtitleStatus": "machine_transcript_bilingual_unreviewed",
+  "sourceLanguage": "en",
+  "englishMode": "transcribed",
+  "presentation": {
+    "hideSourceLink": true,
+    "background": "film-blur",
+    "layout": "video-left-captions-right"
+  },
+  "qa": {
+    "stage": "pending_human_review",
+    "rightsConfirmed": false,
+    "englishReviewed": false,
+    "vietnameseReviewed": false,
+    "timingsReviewed": false,
+    "desktopMobileTested": false,
+    "approvedAt": "",
+    "videoTechnicalChecked": false,
+    "publicPreviewExplicitlyApproved": false
+  }
+}
