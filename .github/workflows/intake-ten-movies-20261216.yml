@@ -1,0 +1,323 @@
+name: ALI v1.1 - Prepare ten movies December 16
+
+on:
+  push:
+    paths:
+      - '.github/workflows/intake-ten-movies-20261216.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ali-intake-ten-20261216
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        include:
+          - slug: loud-house-lincoln-zombie-sisters
+            drive: 1F7iGPvF9A8TvYlMxwc0v8eLsRdO3I70p
+            bytes: 173688922
+            md5: "4bd2adaa7a4e784c954e1ad619807c3a"
+            title: "Lincoln Gets Attacked by Zombie Sisters! | The Loud House"
+            category: "THE LOUD HOUSE"
+          - slug: spongebob-krabs-plankton-start-business
+            drive: 1W4RPuFMRd9TfzA97jBhkL5bV7N_aOPpu
+            bytes: 159034769
+            md5: "675819460a5b39a109087f46d95c961b"
+            title: "Mr. Krabs & Plankton Start a Business Together | SpongeBob"
+            category: "SPONGEBOB"
+          - slug: home-alone-special-look
+            drive: 1D1H_cqkNPAaInZvc1hwNt0ZcGbnVFI3S
+            bytes: 378379674
+            md5: "da3620ff1cc78c2173bc179b9e427ae3"
+            title: "Home Alone – Special Look"
+            category: "HOME ALONE"
+          - slug: adventure-time-hall-of-egress
+            drive: 1sJCZIzC0848DqGPqVZfyDVE4sW_wvya9
+            bytes: 202986664
+            md5: "2f8f1fdaa3593389fc3cd87029e44d1d"
+            title: "Hall of Egress | Adventure Time"
+            category: "ADVENTURE TIME"
+          - slug: lego-ninjago-vengeance-is-mine
+            drive: 1oAYOyi68_ZNwoRONZW80RCnB8rfxlKtZ
+            bytes: 519915815
+            md5: "f8b38467ab2bef602c639df5ca6eacce"
+            title: "Vengeance Is Mine! | LEGO Ninjago"
+            category: "LEGO NINJAGO"
+          - slug: dom-brian-insane-street-race
+            drive: 1BzmQJmaU_X7KKAJrqT5zNXLMMQdrAlUu
+            bytes: 492309522
+            md5: "2bbbb8195f4aefdf930862995774760f"
+            title: "Dom and Brian's Insane Street Race (Full Scene)"
+            category: "FAST & FURIOUS"
+          - slug: teen-titans-robin-new-girlfriend
+            drive: 1kO-2XQrfTvd0x5cRIRIrGRYSMO85i7ym
+            bytes: 307035104
+            md5: "7c5822075b2599e0bba1f5bb020bf4bc"
+            title: "Robin's New Girlfriend | Teen Titans"
+            category: "TEEN TITANS"
+          - slug: pokemon-journeys-ash-goh-battle-mewtwo
+            drive: 1mGq6VUpR4u4cSkI_Js8Kwgcwlb1YgIi_
+            bytes: 253829894
+            md5: "810f8d8b57c6d13b3f4b1c3913e1ef88"
+            title: "Ash & Goh Battle Mewtwo | Pokémon Journeys"
+            category: "POKÉMON JOURNEYS"
+          - slug: teen-titans-go-vs-teen-titans-two-teams
+            drive: 18jWQLf2T98F_90EnlqF3A08nX-LorPUQ
+            bytes: 314760636
+            md5: "e494e71ca5844049d55e44302c0b0265"
+            title: "Two Teams, One Mission | Teen Titans Go! vs. Teen Titans"
+            category: "TEEN TITANS GO! VS. TEEN TITANS"
+          - slug: gumball-the-watter-twins
+            drive: 18ceWl_useuUQoYWXIgHblYV-4Tx5Sjk5
+            bytes: 188979311
+            md5: "671b45a1ffa569197449283eb18e0614"
+            title: "The Watter-Twins | Gumball"
+            category: "GUMBALL"
+    env:
+      MOVIE_SLUG: ${{ matrix.slug }}
+      MOVIE_TITLE: ${{ matrix.title }}
+      MOVIE_CATEGORY: ${{ matrix.category }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install transcription and offline translation tools
+        run: |
+          set -euo pipefail
+          python3 -m venv /tmp/ali-intake-env
+          /tmp/ali-intake-env/bin/pip install --no-cache-dir 'gdown>=5,<6'
+          if ! command -v ffmpeg >/dev/null 2>&1 || ! command -v ffprobe >/dev/null 2>&1; then
+            sudo apt-get update -qq
+            sudo DEBIAN_FRONTEND=noninteractive apt-get install -y ffmpeg
+          fi
+          ffmpeg -version
+          ffprobe -version
+
+      - name: Retrieve the exact user-supplied Google Drive video
+        env:
+          DRIVE_FILE_ID: ${{ matrix.drive }}
+          SOURCE_BYTES: ${{ matrix.bytes }}
+          SOURCE_MD5: ${{ matrix.md5 }}
+        run: |
+          set -euo pipefail
+          for attempt in 1 2 3; do
+            if /tmp/ali-intake-env/bin/gdown --id "$DRIVE_FILE_ID" \
+                 --output /tmp/ali-intake-original.mp4; then break; fi
+            rm -f /tmp/ali-intake-original.mp4
+            sleep 10
+          done
+          test -s /tmp/ali-intake-original.mp4
+          python3 - <<'PY'
+          import json, subprocess, pathlib
+          p=pathlib.Path('/tmp/ali-intake-original.mp4')
+          info=json.loads(subprocess.check_output([
+            'ffprobe','-v','error','-show_entries',
+            'format=duration:stream=codec_type,width,height,avg_frame_rate',
+            '-of','json',str(p)]))
+          sec=float(info['format']['duration'])
+          assert 10 < sec < 1500, f'Unexpected original length: {sec:.3f}s'
+          import os, hashlib
+          assert p.stat().st_size == int(os.environ['SOURCE_BYTES']), 'Wrong source size'
+          with p.open('rb') as source:
+              assert hashlib.file_digest(source, 'md5').hexdigest() == os.environ['SOURCE_MD5'], 'Wrong source checksum'
+          root=pathlib.Path("intake-output")/os.environ["MOVIE_SLUG"]
+          root.mkdir(parents=True,exist_ok=True)
+          (root/"source-provenance.json").write_text(json.dumps({"driveId":os.environ["DRIVE_FILE_ID"],"md5":os.environ["SOURCE_MD5"],"size":p.stat().st_size,"duration":sec},indent=2))
+          streams=info['streams']
+          video=next(v for v in streams if v['codec_type']=='video')
+          assert video['width']>=854 and video['height']>=480, (
+            f'Source below ALI minimum 480p: {video["width"]}x{video["height"]}') 
+          # Never upscale the source. Retain 1080p where actually available.
+          src_w,src_h=video['width'],video['height']
+          scale=min(1.0,1920/src_w,1080/src_h)
+          out_w=max(2,int(src_w*scale)//2*2)
+          out_h=max(2,int(src_h*scale)//2*2)
+          pathlib.Path('/tmp/ali-intake-size').write_text(f'{out_w}x{out_h}')
+          pathlib.Path('/tmp/ali-intake-scale').write_text(f'scale={out_w}:{out_h}:force_divisible_by=2')
+          from fractions import Fraction
+          src_fps=Fraction(video['avg_frame_rate'])
+          assert src_fps>0
+          out_fps=str(min(src_fps,Fraction(30,1)))
+          pathlib.Path('/tmp/ali-intake-fps').write_text(out_fps)
+          print(f'ALI encoding target: {out_w}x{out_h} @ {out_fps} fps (no upscaling)',flush=True)
+          video_kbps=min(5500,int((82*1048576*8)/(sec*1000)-128-35))
+          assert video_kbps >= 550, f'Clip too long for useful playback within 90 MiB ({video_kbps}kbps); use video CDN'
+          maxrate_kbps=int(min(5800,video_kbps*1.65))
+          pathlib.Path('/tmp/ali-intake-vrate').write_text(str(video_kbps)+'k')
+          pathlib.Path('/tmp/ali-intake-maxrate').write_text(str(maxrate_kbps)+'k')
+          pathlib.Path('/tmp/ali-intake-bufsize').write_text(str(maxrate_kbps*2)+'k')
+          print(f'Confirmed source: {sec:.3f}s, {p.stat().st_size} bytes, {video["width"]}x{video["height"]}, {video["avg_frame_rate"]}')
+          print(f'Source-compatible two-pass target video bitrate: {video_kbps} kbps; audio 128 kbps')
+          PY
+
+      - name: Verify audible source before encoding or downloading ASR models
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import array,json,math,os,pathlib,subprocess,sys,wave
+          source="/tmp/ali-intake-original.mp4"
+          root=pathlib.Path("intake-output")/os.environ["MOVIE_SLUG"]
+          root.mkdir(parents=True,exist_ok=True)
+          streams=json.loads(subprocess.check_output(["ffprobe","-v","error","-select_streams","a","-show_streams","-of","json",source]))["streams"]
+          report=[]
+          chosen=None
+          for idx,stream in enumerate(streams):
+              modes=[("mix","anull")]+[(f"channel{n}",f"pan=mono|c0=c{n}") for n in range(stream.get("channels",0))]
+              for label,af in modes:
+                  dest="/tmp/ali-intake-audio-candidate.wav"
+                  subprocess.run(["ffmpeg","-v","error","-y","-i",source,"-map",f"0:a:{idx}","-vn","-af",af,"-ac","1","-ar","16000","-c:a","pcm_s16le",dest],check=True)
+                  with wave.open(dest,"rb") as wav:
+                      a=array.array("h",wav.readframes(wav.getnframes()))
+                  if sys.byteorder!="little": a.byteswap()
+                  rms=math.sqrt(sum(x*x for x in a)/max(1,len(a)))/32768
+                  peak=max((abs(x) for x in a),default=0)/32768
+                  report.append({"track":idx,"mode":label,"rms":rms,"peak":peak})
+                  if rms>=0.0001 and peak>=0.001:
+                      chosen=(idx,af)
+                      pathlib.Path(dest).replace("/tmp/ali-intake-audio.wav")
+                      break
+              if chosen: break
+          (root/"audio-diagnostics.json").write_text(json.dumps(report,indent=2))
+          print(json.dumps(report),flush=True)
+          if not chosen:
+              raise SystemExit("No usable audio signal. Replace the source; no fabricated subtitles.")
+          pathlib.Path("/tmp/ali-intake-audio-map").write_text(f"0:a:{chosen[0]}")
+          pathlib.Path("/tmp/ali-intake-audio-filter").write_text(chosen[1])
+          PY
+      - name: Install ASR and translation after audio passes
+        run: |
+          set -euo pipefail
+          /tmp/ali-intake-env/bin/pip install --no-cache-dir \
+            'gdown>=5.0,<6' 'faster-whisper>=1.1,<2' \
+            'transformers>=4.44,<5' 'sentencepiece>=0.2,<1'
+          /tmp/ali-intake-env/bin/pip install --no-cache-dir \
+            --index-url https://download.pytorch.org/whl/cpu 'torch>=2.6,<3'
+      - name: Produce same-origin, seekable H264/AAC movie and film poster
+        run: |
+          set -euo pipefail
+          target='intake-output/${{ matrix.slug }}'
+          mkdir -p "$target"
+          # Dynamic bitrate preserves source dimensions and targets <90 MiB for GitHub Pages.
+          v_rate="$(cat /tmp/ali-intake-vrate)"
+          v_maxrate="$(cat /tmp/ali-intake-maxrate)"
+          v_bufsize="$(cat /tmp/ali-intake-bufsize)"
+          v_scale="$(cat /tmp/ali-intake-scale)"
+          v_fps="$(cat /tmp/ali-intake-fps)"
+          ffmpeg -hide_banner -loglevel error -stats -nostdin -y \
+            -i /tmp/ali-intake-original.mp4 \
+            -map 0:v:0 -an \
+            -vf "$v_scale" \
+            -c:v libx264 -preset medium -profile:v high -level 4.1 \
+            -pix_fmt yuv420p -r "$v_fps" -b:v "$v_rate" -maxrate "$v_maxrate" -bufsize "$v_bufsize" -g 60 \
+            -pass 1 -passlogfile /tmp/ali-intake-x264 -f null /dev/null
+          ffmpeg -hide_banner -loglevel error -stats -nostdin -y \
+            -i /tmp/ali-intake-original.mp4 \
+            -map 0:v:0 -map "$(cat /tmp/ali-intake-audio-map)" -af "$(cat /tmp/ali-intake-audio-filter)" \
+            -vf "$v_scale" \
+            -c:v libx264 -preset medium -profile:v high -level 4.1 \
+            -pix_fmt yuv420p -r "$v_fps" -b:v "$v_rate" -maxrate "$v_maxrate" -bufsize "$v_bufsize" -g 60 \
+            -pass 2 -passlogfile /tmp/ali-intake-x264 \
+            -c:a aac -b:a 128k -ar 48000 -ac 2 -movflags +faststart \
+            "$target/video.mp4"
+          test "$(stat -c%s "$target/video.mp4")" -lt $((90*1024*1024))
+
+      - name: Select a visible, detailed frame from the middle of the prepared movie
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, subprocess, pathlib, statistics, os
+          video=pathlib.Path("intake-output")/os.environ["MOVIE_SLUG"]/"video.mp4"
+          duration=float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","default=noprint_wrappers=1:nokey=1",str(video)],text=True))
+          assert duration>10
+          candidates=[]
+          for i in range(25,76,2):
+              t=duration*i/100
+              raw=subprocess.check_output(["ffmpeg","-v","error","-ss",f"{t:.3f}","-i",str(video),"-frames:v","1","-vf","scale=160:90:force_original_aspect_ratio=decrease,pad=160:90:(ow-iw)/2:(oh-ih)/2","-pix_fmt","rgb24","-f","rawvideo","-"])
+              if len(raw)!=160*90*3: continue
+              pixels=[(raw[k]*0.2126+raw[k+1]*0.7152+raw[k+2]*0.0722) for k in range(0,len(raw),3)]
+              # Exclude outer edges and letterboxing when assessing visible content.
+              center=[pixels[y*160+x] for y in range(12,78) for x in range(12,148)]
+              mean=statistics.mean(center)
+              contrast=statistics.pstdev(center)
+              dark=sum(v<24 for v in center)/len(center)
+              bright=sum(v>245 for v in center)/len(center)
+              edge=statistics.mean(abs(pixels[y*160+x]-pixels[y*160+x-1])+abs(pixels[y*160+x]-pixels[(y-1)*160+x]) for y in range(13,78) for x in range(13,148))
+              if 45<=mean<=220 and contrast>=22 and dark<0.30 and bright<0.35 and edge>=8:
+                  score=min(contrast,65)+min(edge,35)*1.4-dark*45-bright*20-abs(i-50)*0.12
+                  candidates.append((score,t,mean,contrast,dark,edge))
+          if not candidates:
+              raise RuntimeError("No suitable non-black frame; manual visual review required")
+          score,t,mean,contrast,dark,edge=max(candidates)
+          print(f"Selected frame at {t:.3f}s / {duration:.3f}s; mean={mean:.1f}, contrast={contrast:.1f}, dark={dark:.3f}, edge={edge:.1f}")
+          subprocess.run(["ffmpeg","-v","error","-y","-ss",f"{t:.3f}","-i",str(video),"-frames:v","1","-vf","scale=960:-2:force_original_aspect_ratio=decrease","-q:v","2",str(video.parent/"poster.jpg")],check=True)
+          assert pathlib.Path(str(video.parent/"poster.jpg")).stat().st_size>2000
+          (video.parent/"poster-selection.json").write_text(json.dumps({"timestampSeconds":round(t,3),"durationSeconds":duration,"meanLuma":mean,"contrast":contrast,"darkFraction":dark,"edgeScore":edge},indent=2))
+          PY
+
+      # ASR uses WAV PCM decoding to avoid PyAV compatibility issues on Python 3.14.
+      # Script verifies source-compatible video quality before exporting timed bilingual subtitles.
+      - name: Create real timed English dialogue and provisional Vietnamese translation
+        run: |
+          set -euo pipefail
+          /tmp/ali-intake-env/bin/python scripts/recover-dragon-ball-intake-v11.py '${{ matrix.slug }}'
+
+      - name: Upload workflow draft for editorial review (no catalog changes)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ali-draft-${{ matrix.slug }}
+          path: intake-output/${{ matrix.slug }}/
+          if-no-files-found: warn
+          retention-days: 7
+
+      - name: Stage reviewable captions and media on isolated branch
+        if: success()
+        run: |
+          set -euo pipefail
+          branch="review/$MOVIE_SLUG-v11"
+          if git ls-remote --exit-code --heads origin "$branch" >/dev/null 2>&1; then
+            echo "Review branch exists; preserve editorial work."
+            exit 0
+          fi
+          git switch -c "$branch"
+          python3 - <<'PY'
+          import json,pathlib,shutil,os
+          slug=os.environ["MOVIE_SLUG"]
+          src=pathlib.Path("intake-output")/slug
+          draft=json.loads((src/"captions.json").read_text(encoding="utf-8"))
+          assert draft["movieId"]==slug and draft["cues"]
+          assert all(c["en"].strip() and c["vi"].strip() and 0<=c["start"]<c["end"]<=draft["duration"]+1 for c in draft["cues"])
+          media=pathlib.Path("media")/slug
+          media.mkdir(parents=True,exist_ok=True)
+          for file in ("video.mp4","poster.jpg"):
+              shutil.copy2(src/file,media/file)
+          shutil.copy2(src/"captions.json",pathlib.Path("captions")/(slug+".json"))
+          intake=pathlib.Path("movie-intake")/slug
+          intake.mkdir(parents=True,exist_ok=True)
+          for file in ("source-transcript.json","poster-selection.json","audio-diagnostics.json","source-provenance.json"):
+              if (src/file).exists(): shutil.copy2(src/file,intake/file)
+          duration=draft["duration"]
+          secs=int(duration+0.5)
+          entry={"id":slug,"title":os.environ["MOVIE_TITLE"],"category":"PHIM SONG NGỮ · "+os.environ["MOVIE_CATEGORY"],"description":"","duration":f"{secs//60:02d}:{secs%60:02d}","durationSeconds":duration,"poster":f"./media/{slug}/poster.jpg","source":{"type":"url","url":f"./media/{slug}/video.mp4"},"captions":f"./captions/{slug}.json","subtitleStatus":"machine_transcript_bilingual_unreviewed","sourceLanguage":draft.get("sourceLanguage"),"englishMode":draft.get("englishMode"),"presentation":{"hideSourceLink":True,"background":"film-blur","layout":"video-left-captions-right"},"qa":{"stage":"pending_human_review","rightsConfirmed":False,"englishReviewed":False,"vietnameseReviewed":False,"timingsReviewed":False,"desktopMobileTested":False,"approvedAt":"","videoTechnicalChecked":False,"publicPreviewExplicitlyApproved":False}}
+          (intake/"catalog-entry.json").write_text(json.dumps(entry,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+          print(f"Staged {len(draft['cues'])} cues. No public catalog modification.")
+          PY
+          git config user.name 'ALI Academy Website Bot'
+          git config user.email 'ali-website-bot@users.noreply.github.com'
+          git add "media/$MOVIE_SLUG" "captions/$MOVIE_SLUG.json" "movie-intake/$MOVIE_SLUG"
+          git commit -m "Stage $MOVIE_SLUG media and captions for v1.1 review"
+          git push origin HEAD:"$branch"
