@@ -1,0 +1,360 @@
+{
+  "movieId": "loud-house-lincoln-zombie-sisters",
+  "duration": 294.174,
+  "status": "machine_transcript_bilingual_unreviewed",
+  "sourceLanguage": "en",
+  "englishMode": "transcribed",
+  "source": "Whisper medium source transcription with VAD recovery and, for non-English audio, English speech translation; Marian EN-VI draft. Source-language transcript retained separately. Full contextual and source-audio review required.",
+  "translationReview": {
+    "stage": "draft",
+    "checkedCueCount": 0,
+    "audioVerified": false,
+    "unresolvedCueNumbers": [],
+    "reviewedBy": "",
+    "reviewedAt": ""
+  },
+  "cues": [
+    {
+      "start": 6.77,
+      "end": 9.84,
+      "en": "Uh, hello?",
+      "vi": "Xin chào?"
+    },
+    {
+      "start": 9.96,
+      "end": 10.96,
+      "en": "Hey, guys.",
+      "vi": "Chào mọi người."
+    },
+    {
+      "start": 15.46,
+      "end": 17.58,
+      "en": "Lori, I think something's wrong with the...",
+      "vi": "Lori, anh nghĩ có gì đó không ổn với..."
+    },
+    {
+      "start": 18.26,
+      "end": 29.5,
+      "en": "It looks OK, but we better check him.",
+      "vi": "Có vẻ ổn, nhưng chúng ta nên kiểm tra hắn."
+    },
+    {
+      "start": 31.61,
+      "end": 35.03,
+      "en": "986 degrees. He's good. Let him go.",
+      "vi": "986 độ, anh ta ổn, thả anh ta ra."
+    },
+    {
+      "start": 35.83,
+      "end": 38.49,
+      "en": "Will someone please tell me what the heck is going on?",
+      "vi": "Ai đó làm ơn cho tôi biết chuyện gì đang xảy ra được không?"
+    },
+    {
+      "start": 38.57,
+      "end": 39.57,
+      "en": "Haven't you heard?",
+      "vi": "Anh chưa nghe sao?"
+    },
+    {
+      "start": 39.65,
+      "end": 44.29,
+      "en": "This morning our house became infested with an acute febrile contagious virus.",
+      "vi": "Sáng nay nhà chúng tôi bị nhiễm vi khuẩn truyền nhiễm cấp tính."
+    },
+    {
+      "start": 44.37,
+      "end": 47.79,
+      "en": "Or as it's known on the street, the flu.",
+      "vi": "Hoặc được biết đến trên đường phố, bệnh cúm."
+    },
+    {
+      "start": 48.45,
+      "end": 51.33,
+      "en": "With 13 louts pecked into 1,200 square feet,",
+      "vi": "Với 13 đồng vàng mổ thành 1200 mét vuông,"
+    },
+    {
+      "start": 51.35,
+      "end": 53.77,
+      "en": "when someone gets sick, it spreads like the plague.",
+      "vi": "Khi ai đó bị bệnh, nó lây lan như dịch bệnh."
+    },
+    {
+      "start": 53.85,
+      "end": 58.65,
+      "en": "We're not just talking the flu, we're talking a zombie apocalypse!",
+      "vi": "Chúng ta không chỉ nói về bệnh cúm, mà còn nói đến sự tận thế của thây ma nữa!"
+    },
+    {
+      "start": 58.91,
+      "end": 61.37,
+      "en": "The first virus sighting was in Lori's room.",
+      "vi": "Dấu hiệu đầu tiên của virus là trong phòng Lori."
+    },
+    {
+      "start": 65.38,
+      "end": 69.38,
+      "en": "You have got a fever, young lady. You need to get right back in bed.",
+      "vi": "Cô cần phải trở lại giường ngay."
+    },
+    {
+      "start": 102.32,
+      "end": 106.66,
+      "en": "The only survivors are you, me, Lenny, Luan, Luna and Lucy.",
+      "vi": "Những người sống sót duy nhất là anh, tôi, Lenny, Luan, Luna và Lucy."
+    },
+    {
+      "start": 106.74,
+      "end": 108.82,
+      "en": "Wait! Lucy's infected!",
+      "vi": "Lucy bị nhiễm rồi!"
+    },
+    {
+      "start": 108.9,
+      "end": 111.24,
+      "en": "Incorrect. I always look like this.",
+      "vi": "Không chính xác, tôi luôn trông như thế này."
+    },
+    {
+      "start": 111.5,
+      "end": 113.2,
+      "en": "If we want to live to see another day,",
+      "vi": "Nếu chúng ta muốn sống để nhìn thấy một ngày khác,"
+    },
+    {
+      "start": 113.28,
+      "end": 116.86,
+      "en": "I suggest we initiate escape protocol ASAP.",
+      "vi": "Tôi đề nghị chúng ta bắt đầu thủ tục tẩu thoát càng sớm càng tốt."
+    },
+    {
+      "start": 116.94,
+      "end": 119.24,
+      "en": "I'm on it! Healthy loud to save, Haven.",
+      "vi": "Tôi đang làm đây, để tiết kiệm sức khỏe, Haven."
+    },
+    {
+      "start": 119.32,
+      "end": 120.9,
+      "en": "We've got a level four outbreak.",
+      "vi": "Chúng ta có một đợt bùng phát cấp độ bốn."
+    },
+    {
+      "start": 121.74,
+      "end": 124.12,
+      "en": "The flu? Lincoln, give it to me straight.",
+      "vi": "Lincoln, nói thẳng ra đi."
+    },
+    {
+      "start": 124.36,
+      "end": 125.36,
+      "en": "Did Lori make it?",
+      "vi": "Lori có làm được không?"
+    },
+    {
+      "start": 126.16,
+      "end": 127.16,
+      "en": "Negative.",
+      "vi": "Không."
+    },
+    {
+      "start": 132.25,
+      "end": 135.33,
+      "en": "Sorry, I know we can't afford the luxury of grief right now.",
+      "vi": "Xin lỗi, tôi biết bây giờ chúng ta không thể chịu nổi sự xa hoa của nỗi đau."
+    },
+    {
+      "start": 136.25,
+      "end": 137.59,
+      "en": "Ah, everything ready.",
+      "vi": "À, mọi thứ đã sẵn sàng."
+    },
+    {
+      "start": 137.67,
+      "end": 141.01,
+      "en": "Cots, medical supplies and my patented heel meals.",
+      "vi": "Cots, thuốc men và những bữa ăn bằng sáng chế."
+    },
+    {
+      "start": 141.09,
+      "end": 142.09,
+      "en": "How many survivors?",
+      "vi": "Bao nhiêu người sống sót?"
+    },
+    {
+      "start": 142.17,
+      "end": 143.17,
+      "en": "Six.",
+      "vi": "Sáu."
+    },
+    {
+      "start": 143.59,
+      "end": 146.22,
+      "en": "Get that five.",
+      "vi": "Lấy 5 cái đó."
+    },
+    {
+      "start": 146.3,
+      "end": 147.3,
+      "en": "Guys, no!",
+      "vi": "Mọi người, không!"
+    },
+    {
+      "start": 147.38,
+      "end": 159.66,
+      "en": "It's... don't you think we should take care of the sick?",
+      "vi": "Anh không nghĩ chúng ta nên chăm sóc người bệnh sao?"
+    },
+    {
+      "start": 159.74,
+      "end": 161.54,
+      "en": "After all, they're still our family.",
+      "vi": "Dù sao, họ vẫn là gia đình của chúng ta."
+    },
+    {
+      "start": 161.62,
+      "end": 164.92,
+      "en": "No, dude, it's too late for them, but not for us.",
+      "vi": "Không, anh bạn, đã quá muộn cho họ, nhưng không phải cho chúng ta."
+    },
+    {
+      "start": 165.0,
+      "end": 167.24,
+      "en": "Everyone, out of the house! Let's move!",
+      "vi": "Mọi người ra khỏi nhà mau!"
+    },
+    {
+      "start": 167.34,
+      "end": 171.34,
+      "en": "Wait, we can't just go out there with our proverbial keisters hanging out.",
+      "vi": "Chờ đã, chúng ta không thể cứ thế mà ra ngoài đó với mấy câu chuyện nhảm nhí của chúng ta được."
+    },
+    {
+      "start": 175.31,
+      "end": 179.03,
+      "en": "In case we're attacked, this concoction will slow down the infected.",
+      "vi": "Trong trường hợp chúng ta bị tấn công, sự pha chế này sẽ làm giảm sự nhiễm trùng."
+    },
+    {
+      "start": 181.44,
+      "end": 182.86,
+      "en": "Tastes like chicken soup.",
+      "vi": "Vị như súp gà."
+    },
+    {
+      "start": 182.94,
+      "end": 184.82,
+      "en": "That's because it is chicken soup.",
+      "vi": "Đó là vì nó là súp gà."
+    },
+    {
+      "start": 185.32,
+      "end": 193.12,
+      "en": "I don't know if we should...",
+      "vi": "Tôi không biết liệu chúng ta có nên..."
+    },
+    {
+      "start": 193.2,
+      "end": 194.54,
+      "en": "Stock and load, people!",
+      "vi": "Hàng và hàng, mọi người!"
+    },
+    {
+      "start": 198.46,
+      "end": 200.3,
+      "en": "Look sharp, they could be anywhere.",
+      "vi": "Nhìn cho kỹ, chúng có thể ở bất cứ đâu."
+    },
+    {
+      "start": 200.5,
+      "end": 213.14,
+      "en": "Lisa, six o'clock!",
+      "vi": "Lisa, hướng 6 giờ!"
+    },
+    {
+      "start": 213.38,
+      "end": 229.26,
+      "en": "Want a tissue?",
+      "vi": "Muốn lấy khăn giấy không?"
+    },
+    {
+      "start": 230.6,
+      "end": 232.8,
+      "en": "Lincoln, where is your heart?",
+      "vi": "Lincoln, trái tim anh đâu?"
+    },
+    {
+      "start": 232.9,
+      "end": 236.06,
+      "en": "Where is your brain? We're trying to stay alive here!",
+      "vi": "Chúng tôi đang cố sống sót ở đây!"
+    },
+    {
+      "start": 236.14,
+      "end": 256.21,
+      "en": "Dude, you've seen a million zombie movies.",
+      "vi": "Anh bạn, cậu đã xem cả triệu bộ phim thây ma rồi đấy."
+    },
+    {
+      "start": 256.29,
+      "end": 257.63,
+      "en": "Wait, I've got it!",
+      "vi": "Chờ đã, tôi có nó rồi!"
+    },
+    {
+      "start": 259.71,
+      "end": 261.79,
+      "en": "Whoa, Lincoln's one of them now.",
+      "vi": "Whoa, Lincoln giờ là một trong số đó."
+    },
+    {
+      "start": 261.87,
+      "end": 262.87,
+      "en": "In that case...",
+      "vi": "Trong trường hợp đó..."
+    },
+    {
+      "start": 263.09,
+      "end": 265.55,
+      "en": "Hold your fire! I'm just trying to blend in.",
+      "vi": "Đừng bắn, tôi chỉ cố hòa nhập thôi."
+    },
+    {
+      "start": 265.63,
+      "end": 267.39,
+      "en": "Come on, it's our ticket to freedom.",
+      "vi": "Thôi nào, đây là vé đi tự do của chúng ta."
+    },
+    {
+      "start": 267.79,
+      "end": 279.67,
+      "en": "Sounds so sick. Do you guys need a cough drop?",
+      "vi": "Nghe bệnh quá, các cậu có cần thuốc ho không?"
+    },
+    {
+      "start": 282.45,
+      "end": 285.59,
+      "en": "Lenny, you're putting the squad in jeopardy and I won't have it.",
+      "vi": "Lenny, anh đang đẩy cả đội vào nguy hiểm và tôi sẽ không có nó."
+    },
+    {
+      "start": 286.13,
+      "end": 287.47,
+      "en": "Wait, where's Lucy?",
+      "vi": "Đợi đã, Lucy đâu rồi?"
+    },
+    {
+      "start": 290.89,
+      "end": 292.93,
+      "en": "Dang it, we lost another one.",
+      "vi": "Chết tiệt, chúng ta lại mất thêm một người nữa."
+    },
+    {
+      "start": 293.01,
+      "end": 294.174,
+      "en": "She was so young.",
+      "vi": "Nó còn quá trẻ."
+    }
+  ]
+}

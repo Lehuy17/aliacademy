@@ -1,0 +1,33 @@
+{
+  "id": "loud-house-lincoln-zombie-sisters",
+  "title": "Lincoln Gets Attacked by Zombie Sisters! | The Loud House",
+  "category": "PHIM SONG NGỮ · THE LOUD HOUSE",
+  "description": "",
+  "duration": "04:54",
+  "durationSeconds": 294.174,
+  "poster": "./media/loud-house-lincoln-zombie-sisters/poster.jpg",
+  "source": {
+    "type": "url",
+    "url": "./media/loud-house-lincoln-zombie-sisters/video.mp4"
+  },
+  "captions": "./captions/loud-house-lincoln-zombie-sisters.json",
+  "subtitleStatus": "machine_transcript_bilingual_unreviewed",
+  "sourceLanguage": "en",
+  "englishMode": "transcribed",
+  "presentation": {
+    "hideSourceLink": true,
+    "background": "film-blur",
+    "layout": "video-left-captions-right"
+  },
+  "qa": {
+    "stage": "pending_human_review",
+    "rightsConfirmed": false,
+    "englishReviewed": false,
+    "vietnameseReviewed": false,
+    "timingsReviewed": false,
+    "desktopMobileTested": false,
+    "approvedAt": "",
+    "videoTechnicalChecked": false,
+    "publicPreviewExplicitlyApproved": false
+  }
+}
