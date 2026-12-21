@@ -1,0 +1,5 @@
+import {readFile,writeFile} from 'node:fs/promises';
+let html=await readFile(new URL('./dist/index.html',import.meta.url),'utf8');
+html=await (async()=>{for(const match of [...html.matchAll(/<script\b[^>]*src="([^"]+)"[^>]*><\/script>/g)]){const js=await readFile(new URL('./dist/'+match[1],import.meta.url),'utf8');html=html.replace(match[0],()=>'<script type="module">'+js.replace(/<\/script/gi,'<\\/script')+'</script>');}for(const match of [...html.matchAll(/<link\b[^>]*rel="stylesheet"[^>]*href="([^"]+)"[^>]*>/g)]){const css=await readFile(new URL('./dist/'+match[1],import.meta.url),'utf8');html=html.replace(match[0],()=>'<style>'+css+'</style>');}return html;})();
+if(/<script\b[^>]*src=|<link\b[^>]*rel="stylesheet"/.test(html))throw Error('Non-inline assets remain');
+await writeFile(new URL('../404.html',import.meta.url),html);
