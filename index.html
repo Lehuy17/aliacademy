@@ -1366,6 +1366,21 @@ body{width:100%;min-width:0}
 .ali-story-active .ali-world-art{translate:0 calc(var(--ali-drift,0) * 12px)}
 @media(max-width:760px){.ali-story-active .section-heading .body,.ali-story-active .section-heading .text-link,.ali-story-active .ali-world-art{translate:none}#community.ali-story-active .ali-polaroid-card{translate:0 calc(var(--ali-enter,0) * 8px);rotate:none}}
 }
+</style><style id="ali-stable-zoom">
+/* Stable reading surfaces; motion stays on decorative layers. */
+.scroll-reveal{transform:translate3d(0,18px,0);filter:none;transition:opacity .65s ease,transform .75s cubic-bezier(.22,1,.36,1)}.scroll-reveal.visible{transform:translate3d(0,0,0);filter:none}
+@keyframes heroPicture{from{opacity:0;filter:none;scale:1}to{opacity:1;filter:none;scale:1}}
+#home .agv-copy,#home .agv-scene,#home .agv-quiz{scale:1!important}
+#home .ali-panorama{transform:translate3d(0,var(--skyline-scroll,0px),0);scale:1!important}
+#story .j-card:hover,#story .j-card:focus-within{transform:translateY(-4px)!important}
+#story .j-card:hover .j-orb,#story .j-card:focus-within .j-orb{scale:1!important}
+#map .ali-island:hover .island-float,#map .ali-island:focus-visible .island-float{transform:translateY(-4px) scale(1)!important}
+#map .ali-island[aria-pressed=true] .island-float{transform:translateY(-6px) scale(1)!important;filter:drop-shadow(0 6px 12px #f8a13d70)}
+#path .pj-frame .route-photo{transform:none!important;transition:opacity .48s ease}
+#cinema .cinema-card:hover .cinema-cover img,#cinema .cinema-cover:hover img,#teachers .photo-card:hover img,#community .ali-life-photo:hover img,#community .community-card:hover img,#events .ali-event-tile:hover img,#partners .partner-logo:hover img{transform:none!important}
+#cinema .cinema-card:hover .cinema-play{transform:translate(-50%,-50%)!important}
+@media(max-width:760px){.scroll-reveal{transform:translate3d(0,10px,0)}#home .ali-panorama{transform:none!important}}
+@media(prefers-reduced-motion:reduce){.scroll-reveal,.scroll-reveal.visible{opacity:1!important;transform:none!important;transition:none!important}#home .ali-panorama{transform:none!important}}
 </style></head>
 <body>
 
