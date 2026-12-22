@@ -62,7 +62,7 @@ a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}button:f
 .street-tab{font:850 12px 'Nunito Sans',sans-serif;padding:10px 20px;color:#536270;border:0;background:transparent;border-radius:50px;transition:background .2s,color .2s,box-shadow .2s}
 .street-tab:hover{background:#FFF9F3}
 .street-tab[aria-selected="true"]{background:#FF742E;color:#FFF;box-shadow:0 4px 12px #E9672D44}
-.street-world-viewport{height:auto;aspect-ratio:1400/760;position:relative;overflow:hidden;isolation:isolate;background:#BCE8F2;touch-action:pan-y;cursor:grab}
+.street-world-viewport{height:auto;aspect-ratio:1400/760;position:relative;overflow:hidden;isolation:isolate;background:#BCE8F2;touch-action:pan-y pinch-zoom;cursor:grab}
 .street-world-viewport:active{cursor:grabbing}
 .street-stage{position:absolute;left:0;top:0;width:1400px;height:760px;transform-origin:top left;will-change:transform;user-select:none}
 .street-illustration{width:1400px;height:760px;display:block;pointer-events:none;object-fit:fill;user-select:none;-webkit-user-drag:none}
@@ -767,7 +767,7 @@ body{width:100%;min-width:0}
 #partners .partners{grid-template-columns:repeat(5,minmax(0,1fr))}
 #teachers .photos{grid-template-columns:repeat(3,minmax(0,1fr))}
 #community .community{grid-template-columns:repeat(4,minmax(0,1fr))}
-#cinema .cinema-rail{max-width:100%;min-width:0;touch-action:pan-x pan-y;overscroll-behavior-x:contain}
+#cinema .cinema-rail{max-width:100%;min-width:0;touch-action:pan-x pan-y pinch-zoom;overscroll-behavior-x:contain}
 #cinema .cinema-card{flex-basis:clamp(215px,24%,320px)}
 #cinema .cinema-stage{min-width:0;max-width:100%}
 #map.ali-island-world .street-intro,#map .island-details{max-width:var(--ali-content);margin-left:auto;margin-right:auto;width:calc(100% - 2 * var(--ali-gutter))}
@@ -905,7 +905,7 @@ body{width:100%;min-width:0}
 #story .j-card{display:flex;text-align:center}
 #story .j-card a{align-self:center}
 @media(min-width:1600px){
- :root{--ali-wide-unit:.0625vw;--ali-content:88vw;--ali-gutter:6vw;--ali-inset:6vw}
+ :root{--ali-wide-unit:1px;--ali-content:88vw;--ali-gutter:6vw;--ali-inset:6vw}
  .shell main{--ali-seam-height:calc(65 * var(--ali-wide-unit));--ali-edge-blend:calc(118 * var(--ali-wide-unit))}
  .shell main>section.section:not(#map){padding-inline:6vw}
  .shell main>section.section:not(#home):not(#story):not(#map){padding-block:calc(78 * var(--ali-wide-unit))}
