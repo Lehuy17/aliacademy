@@ -1381,7 +1381,55 @@ body{width:100%;min-width:0}
 #cinema .cinema-card:hover .cinema-play{transform:translate(-50%,-50%)!important}
 @media(max-width:760px){.scroll-reveal{transform:translate3d(0,10px,0)}#home .ali-panorama{transform:none!important}}
 @media(prefers-reduced-motion:reduce){.scroll-reveal,.scroll-reveal.visible{opacity:1!important;transform:none!important;transition:none!important}#home .ali-panorama{transform:none!important}}
-</style><style>#consultation{background:#fff5e8;padding:64px 24px;color:#24364a}#consultation .ali-consult{max-width:1100px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}#consultation .ali-consult-kicker{color:#b94e10;font-weight:800;letter-spacing:.12em}#consultation h2{font-size:clamp(28px,4vw,48px);line-height:1.15;margin:12px 0}#consultation form{background:white;padding:28px;border:1px solid #f1d7bc;border-radius:24px;display:grid;gap:14px}#consultation label{display:grid;gap:6px;font-size:14px;font-weight:600}#consultation input,#consultation select{box-sizing:border-box;width:100%;min-width:0;min-height:48px;border:1px solid #d9dce1;border-radius:10px;padding:10px 12px;background:white;color:#24364a;font:inherit}#consultation button{border:0;border-radius:10px;background:#f97316;color:#172331;padding:14px;font-weight:800}#consultation button:disabled{opacity:.65;cursor:not-allowed}#consultation small{font-size:12px;color:#596474}#consultation small a{text-decoration:underline}@media(max-width:760px){#consultation .ali-consult{grid-template-columns:1fr;gap:24px}#consultation form{padding:20px}}</style></head>
+</style><style>#consultation{background:#fff5e8;padding:64px 24px;color:#24364a}#consultation .ali-consult{max-width:1100px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}#consultation .ali-consult-kicker{color:#b94e10;font-weight:800;letter-spacing:.12em}#consultation h2{font-size:clamp(28px,4vw,48px);line-height:1.15;margin:12px 0}#consultation form{background:white;padding:28px;border:1px solid #f1d7bc;border-radius:24px;display:grid;gap:14px}#consultation label{display:grid;gap:6px;font-size:14px;font-weight:600}#consultation input,#consultation select{box-sizing:border-box;width:100%;min-width:0;min-height:48px;border:1px solid #d9dce1;border-radius:10px;padding:10px 12px;background:white;color:#24364a;font:inherit}#consultation button{border:0;border-radius:10px;background:#f97316;color:#172331;padding:14px;font-weight:800}#consultation button:disabled{opacity:.65;cursor:not-allowed}#consultation small{font-size:12px;color:#596474}#consultation small a{text-decoration:underline}@media(max-width:760px){#consultation .ali-consult{grid-template-columns:1fr;gap:24px}#consultation form{padding:20px}}</style><style id="ali-fixed-canvas">
+html[data-ali-canvas]{overflow-x:auto!important}
+html[data-ali-canvas] body{overflow-x:visible!important;min-width:0!important}
+html[data-ali-canvas] .page{width:var(--ali-canvas-width)!important;min-width:var(--ali-canvas-width)!important;max-width:none!important;margin-inline:auto!important;box-sizing:border-box}
+html[data-ali-canvas] .page .shell{width:100%;min-width:0}
+</style><script id="ali-canvas-layout">
+(function(){
+ 'use strict';
+ // Homepage only. Keep native browser zoom; freeze the layout width for this page session.
+ const root=document.documentElement;
+ const source=Array.from(document.querySelectorAll('head style:not(#ali-fixed-canvas)')).map(el=>({el,css:el.textContent}));
+ function baseWidth(){
+  const w=Number(screen.width)||1440;
+  if(w<=540)return Math.max(320,Math.round(w));
+  if(w<=1050)return 768;
+  return 1440;
+ }
+ function compile(css,width){
+  css=css.replace(/@media\s*((?:\(\s*(?:min|max)-width\s*:\s*\d+px\s*\)\s*)(?:and\s*\(\s*(?:min|max)-width\s*:\s*\d+px\s*\)\s*)*)\{/gi,
+   (_,condition)=>{const tests=Array.from(condition.matchAll(/(min|max)-width\s*:\s*(\d+)px/gi));return '@media '+(tests.every(t=>t[1].toLowerCase()==='min'?width>=Number(t[2]):width<=Number(t[2]))?'all':'not all')+' {'});
+  // Keep modal and lightbox dimensions tied to the visible viewport.
+  return css.replace(/([^{}]*?)\{([^{}]*)\}/g,(whole,selector,body)=>{
+   if(/(?:dialog|lightbox|modal)/i.test(selector))return whole;
+   return selector+'{'+body.replace(/(-?(?:\d*\.)?\d+)vw\b/gi,(_,n)=>String(Math.round(Number(n)*width)/100)+'px')+'}';
+  });
+ }
+ function apply(){
+  const width=baseWidth();
+  if(window.aliCanvasWidth===width)return;
+  try{
+   const compiled=source.map(x=>compile(x.css,width));
+   source.forEach((x,i)=>{x.el.textContent=compiled[i]});
+   root.style.setProperty('--ali-canvas-width',width+'px');
+   root.setAttribute('data-ali-canvas','');
+   window.aliCanvasWidth=width;
+   window.dispatchEvent(new Event('ali-canvas-change'));
+  }catch(error){
+   source.forEach(x=>{x.el.textContent=x.css});
+   root.removeAttribute('data-ali-canvas');
+   root.style.removeProperty('--ali-canvas-width');
+   delete window.aliCanvasWidth;
+  }
+ }
+ apply();
+ // Ordinary window resizes include browser zoom; don't reclassify the device then.
+ if(screen.orientation&&screen.orientation.addEventListener)screen.orientation.addEventListener('change',apply);
+ else window.addEventListener('orientationchange',apply,{passive:true});
+})();
+</script></head>
 <body>
 
 <div class="page">
@@ -1589,11 +1637,11 @@ body{width:100%;min-width:0}
 <script id="ali-journey-flight-script">(function(){
  const root=document.getElementById('story');if(!root)return;
  const grid=root.querySelector('.j-stairs'),svg=root.querySelector('.j-flight'),base=svg.querySelector('.j-route-base'),progress=svg.querySelector('.j-route-progress'),plane=svg.querySelector('.j-plane'),dots=svg.querySelector('.j-waypoints'),stations=Array.from(root.querySelectorAll('.j-station')),list=root.querySelector('.j-station-list');
- const reduce=matchMedia('(prefers-reduced-motion: reduce)'),narrow=matchMedia('(max-width:820px)'),fine=matchMedia('(hover:hover) and (pointer:fine)');
+ const reduce=matchMedia('(prefers-reduced-motion: reduce)'),narrow={get matches(){return window.aliCanvasWidth?window.aliCanvasWidth<=820:matchMedia('(max-width:820px)').matches}},fine=matchMedia('(hover:hover) and (pointer:fine)');
  let length=0,stops=[],visible=true,frame=0,visualScale=1;
  function geometry(){
   const box=grid.getBoundingClientRect();if(!box.width||!box.height)return;
-  svg.setAttribute('viewBox','0 0 '+box.width+' '+box.height); visualScale=Math.max(1,document.documentElement.clientWidth/1600); base.setAttribute('stroke-width',String(2.5*visualScale)); base.setAttribute('stroke-dasharray',String(7*visualScale)+' '+String(9*visualScale)); progress.setAttribute('stroke-width',String(3.5*visualScale));
+  svg.setAttribute('viewBox','0 0 '+box.width+' '+box.height); visualScale=Math.max(1,(window.aliCanvasWidth||document.documentElement.clientWidth)/1600); base.setAttribute('stroke-width',String(2.5*visualScale)); base.setAttribute('stroke-dasharray',String(7*visualScale)+' '+String(9*visualScale)); progress.setAttribute('stroke-width',String(3.5*visualScale));
   // Use layout offsets, unaffected by card hover transforms or reveal transitions.
   const points=stations.map(st=>{const c=st.querySelector('.j-card'),orb=st.querySelector('.j-orb');return {x:list.offsetLeft+st.offsetLeft+c.offsetLeft+c.offsetWidth/2,y:list.offsetTop+st.offsetTop+c.offsetTop-orb.offsetHeight*.06};});
   let d='',way=[];
@@ -1620,9 +1668,9 @@ body{width:100%;min-width:0}
   const ob=new IntersectionObserver(es=>{visible=es[0].isIntersecting;root.classList.toggle('j-paused',!visible);if(visible)queue()},{rootMargin:'120px'});ob.observe(root);
  }else stations.forEach(st=>st.classList.add('j-in'));
  stations.forEach(st=>{const c=st.querySelector('.j-card');c.addEventListener('pointermove',e=>{if(!fine.matches||reduce.matches)return;const b=c.getBoundingClientRect();c.style.setProperty('--j-x',((.5-(e.clientY-b.top)/b.height)*5).toFixed(2)+'deg');c.style.setProperty('--j-y',(((e.clientX-b.left)/b.width-.5)*6).toFixed(2)+'deg')});c.addEventListener('pointerleave',()=>{c.style.setProperty('--j-x','0deg');c.style.setProperty('--j-y','0deg')});});
- window.addEventListener('scroll',queue,{passive:true});window.addEventListener('resize',reflow,{passive:true});if('ResizeObserver' in window)new ResizeObserver(reflow).observe(list);if(document.fonts)document.fonts.ready.then(reflow);reflow();
+ window.addEventListener('scroll',queue,{passive:true});window.addEventListener('resize',reflow,{passive:true});window.addEventListener('ali-canvas-change',reflow);if('ResizeObserver' in window)new ResizeObserver(reflow).observe(list);if(document.fonts)document.fonts.ready.then(reflow);reflow();
 })();</script>
-<script id="ali-responsive-nav">(function(){const m=document.getElementById('menu-toggle'),n=document.getElementById('navlinks');if(!m||!n)return;const q=matchMedia('(max-width:1050px)');function close(){n.classList.remove('open');m.setAttribute('aria-expanded','false');m.setAttribute('aria-label','Mở menu');m.textContent='☰'}if(q.addEventListener)q.addEventListener('change',close);else if(q.addListener)q.addListener(close);document.addEventListener('pointerdown',e=>{if(n.classList.contains('open')&&!e.target.closest('.navbar'))close()});})();</script>
+<script id="ali-responsive-nav">(function(){const m=document.getElementById('menu-toggle'),n=document.getElementById('navlinks');if(!m||!n)return;const q=matchMedia('(max-width:1050px)');function close(){n.classList.remove('open');m.setAttribute('aria-expanded','false');m.setAttribute('aria-label','Mở menu');m.textContent='☰'}window.addEventListener('ali-canvas-change',close);if(!window.aliCanvasWidth){if(q.addEventListener)q.addEventListener('change',close);else if(q.addListener)q.addListener(close);}document.addEventListener('pointerdown',e=>{if(n.classList.contains('open')&&!e.target.closest('.navbar'))close()});})();</script>
 <script id="ali-cinema-art-layout">(function(){const root=document.getElementById('cinema');if(!root)return;const heading=root.querySelector('.cinema-heading'),body=heading&&heading.querySelector('.body');if(!body)return;function place(){const a=root.getBoundingClientRect(),b=body.getBoundingClientRect();root.style.setProperty('--ali-cinema-art-top',Math.round(b.bottom-a.top+12)+'px')}if('ResizeObserver'in window)new ResizeObserver(place).observe(body);window.addEventListener('resize',place,{passive:true});if(document.fonts)document.fonts.ready.then(place);place();})();</script>
 <script id="ali-partner-marquee-script">(function(){const root=document.getElementById('partners');const box=root&&root.querySelector('.partner-marquee');if(!box)return;const track=box.querySelector('.partner-marquee-track'),group=track.firstElementChild,copy=group.cloneNode(true);copy.setAttribute('aria-hidden','true');copy.removeAttribute('role');copy.querySelectorAll('[role]').forEach(el=>el.removeAttribute('role'));track.appendChild(copy);box.classList.add('is-ready');box.addEventListener('keydown',e=>{if(e.target!==box||(e.key!==' '&&e.key!=='Enter')||matchMedia('(prefers-reduced-motion: reduce)').matches)return;e.preventDefault();const paused=box.classList.toggle('is-paused');box.setAttribute('aria-label','Danh sách đơn vị giáo dục và kết nối. '+(paused?'Đang tạm dừng. Nhấn Space hoặc Enter để tiếp tục.':'Đang tự chạy. Nhấn Space hoặc Enter để tạm dừng.'));});if('IntersectionObserver'in window)new IntersectionObserver(es=>box.classList.toggle('is-offscreen',!es[0].isIntersecting),{rootMargin:'80px'}).observe(box);})();</script>
 <script>(()=>{const wall=document.querySelector('.ali-event-wall');if(!wall)return;const dialog=wall.querySelector('dialog'),pause=wall.querySelector('.ali-wall-pause');let paused=false;pause.onclick=()=>{paused=!paused;wall.classList.toggle('is-paused',paused);pause.textContent=paused?'▶':'Ⅱ';pause.setAttribute('aria-label',paused?'Tiếp tục ảnh cuộn':'Tạm dừng ảnh cuộn');pause.blur()};wall.querySelectorAll('.ali-event-tile').forEach(btn=>btn.onclick=()=>{dialog.querySelector('img').src=btn.querySelector('img').src;dialog.showModal()});dialog.querySelector('button').onclick=()=>dialog.close();dialog.onclick=e=>{if(e.target===dialog)dialog.close()};dialog.addEventListener('close',()=>{if(document.activeElement instanceof HTMLElement)document.activeElement.blur()})})();</script><script>(()=>{const root=document.querySelector('#community'),dialog=root?.querySelector('.ali-life-dialog');if(!dialog)return;root.querySelectorAll('.ali-life-photo').forEach(b=>b.addEventListener('click',()=>{dialog.querySelector('img').src=b.querySelector('img').src;dialog.showModal()}));dialog.querySelector('button').onclick=()=>dialog.close();dialog.onclick=e=>{if(e.target===dialog)dialog.close()}})();</script><script id="ali-micro-story-controls">(()=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;const sections=[...document.querySelectorAll('section[id]')];const active=new Set();const clamp=n=>Math.max(0,Math.min(1,n));let pending=false;function frame(){pending=false;const h=innerHeight;active.forEach(el=>{const r=el.getBoundingClientRect();const enter=clamp((r.top-h*.48)/(h*.48));el.style.setProperty('--ali-enter',enter.toFixed(3));el.style.setProperty('--ali-drift',(clamp((h-r.top)/(h+r.height))*2-1).toFixed(3));});}function queue(){if(!pending){pending=true;requestAnimationFrame(frame)}}sections.forEach(el=>el.classList.add('ali-story-active'));document.querySelectorAll('#community .ali-polaroid-card').forEach((el,i)=>{el.style.setProperty('--ali-fan-x',((i%3-1)*-12)+'px');el.style.setProperty('--ali-fan-r',((i%3-1)*-4)+'deg')});if('IntersectionObserver'in window){const ob=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)active.add(e.target);else{active.delete(e.target);e.target.style.setProperty('--ali-enter','0');e.target.style.setProperty('--ali-drift','0')}});queue()},{rootMargin:'100px'});sections.forEach(el=>ob.observe(el))}else sections.forEach(el=>active.add(el));addEventListener('scroll',queue,{passive:true});addEventListener('resize',queue,{passive:true});queue()})();</script></body>
